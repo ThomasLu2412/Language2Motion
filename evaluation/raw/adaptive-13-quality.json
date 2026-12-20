@@ -1,0 +1,2523 @@
+[
+  {
+    "case": "start-hands",
+    "mode": "both",
+    "instruction": "Replace the first 2 seconds with a person raising both hands.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "prompt": "a person raising both hands"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        0.0,
+        2.0
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        60
+      ],
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 6.973926067352365e-05,
+      "anchor_position_roundtrip_error_m": 1.2962009819522358e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.4156197506689554e-05,
+      "raw_root_error_m": [
+        0.0010876131834392673,
+        0.017360525979359248
+      ],
+      "joint_change_rms_rad": 0.11339232844736509,
+      "generation_ms": 2006,
+      "source_frames": [
+        0,
+        100
+      ],
+      "source_seconds": [
+        0.0,
+        2.0
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0005755830038818797,
+        0.010128390415360868
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "start-hands-both.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.003877101218342549,
+      "ground_foot_penetration_frames": 51,
+      "ground_foot_max_penetration_m": 0.003877101218342549,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 194,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.08550660085007027,
+            "rms": 0.23294642719247177,
+            "p95": 0.5757176517721667,
+            "max": 1.2083219555854974
+          },
+          "ankle_xy_distance_m": 0.33176561129827264
+        },
+        "0.035": {
+          "sample_count": 197,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.09426740515430135,
+            "rms": 0.24525987556951015,
+            "p95": 0.6543234620005152,
+            "max": 1.2083219555854974
+          },
+          "ankle_xy_distance_m": 0.3714135763079473
+        },
+        "0.05": {
+          "sample_count": 197,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.09426740515430135,
+            "rms": 0.24525987556951015,
+            "p95": 0.6543234620005152,
+            "max": 1.2083219555854974
+          },
+          "ankle_xy_distance_m": 0.3714135763079473
+        }
+      },
+      "joint_limit_frames": 0,
+      "joint_limit_samples": 0,
+      "joint_limit_max_excess_rad": 0.0,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.3555966102009024,
+          -0.3581514257553313
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          0,
+          73
+        ],
+        "heading_min_max_end_rad": [
+          -0.05039011541089389,
+          0.01453620068723449,
+          0.01453620068723449
+        ],
+        "pelvis_z_min_m": 0.755697,
+        "knee_flexion_max_rad": [
+          0.304267,
+          0.719999
+        ],
+        "torso_tilt_max_rad": 0.34849070393251935,
+        "root_path_m": 0.21063481975988932
+      }
+    },
+    "seams": [
+      null,
+      {
+        "external_step_root_m": 0.010600906140514595,
+        "external_step_rotation_rad": 0.003869893385088923,
+        "root_linear": {
+          "dv": 0.09369478373954464,
+          "accel_window_max": 4.6847391869772315,
+          "external_speed": 0.5300453070257298
+        },
+        "root_angular": {
+          "dv": 0.19226531338341166,
+          "accel_window_max": 14.996308689369167,
+          "external_speed": 0.19349466925444617
+        },
+        "joint": {
+          "dv": 0.5067441158666943,
+          "accel_window_max": 25.33720579333471,
+          "external_speed": 1.013759372889193
+        }
+      }
+    ]
+  },
+  {
+    "case": "start-hands",
+    "mode": "auto",
+    "instruction": "Replace the first 2 seconds with a person raising both hands.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "prompt": "a person raising both hands"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        0.0,
+        2.0
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        60
+      ],
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 5.1684479713404174e-06,
+      "anchor_position_roundtrip_error_m": 1.1947631883835186e-08,
+      "anchor_orientation_roundtrip_error_rad": 2.6484707007810508e-05,
+      "raw_root_error_m": [
+        0.20022866068979991,
+        0.0032339627021959827
+      ],
+      "joint_change_rms_rad": 0.20537068976461723,
+      "generation_ms": 1917,
+      "source_frames": [
+        0,
+        100
+      ],
+      "source_seconds": [
+        0.0,
+        2.0
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.015422302606059486,
+        0.009406507283521997
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.20022881897469205,
+        "root_angle_rad": 0.1468581597769097,
+        "joint_rms_rad": 0.22026478626009854,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "start-hands-auto.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.0038995593377859654,
+      "ground_foot_penetration_frames": 6,
+      "ground_foot_max_penetration_m": 0.0038995593377859654,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 200,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.022771267858204814,
+            "rms": 0.04194064859548828,
+            "p95": 0.11007136103080911,
+            "max": 0.203724717060779
+          },
+          "ankle_xy_distance_m": 0.09108507143281926
+        },
+        "0.035": {
+          "sample_count": 200,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.022771267858204814,
+            "rms": 0.04194064859548828,
+            "p95": 0.11007136103080911,
+            "max": 0.203724717060779
+          },
+          "ankle_xy_distance_m": 0.09108507143281926
+        },
+        "0.05": {
+          "sample_count": 200,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.022771267858204814,
+            "rms": 0.04194064859548828,
+            "p95": 0.11007136103080911,
+            "max": 0.203724717060779
+          },
+          "ankle_xy_distance_m": 0.09108507143281926
+        }
+      },
+      "joint_limit_frames": 0,
+      "joint_limit_samples": 0,
+      "joint_limit_max_excess_rad": 0.0,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.35693340522669637,
+          -0.3614531659605993
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          100,
+          95
+        ],
+        "heading_min_max_end_rad": [
+          -0.015515666528869376,
+          0.0076385889468078005,
+          0.006230996225586205
+        ],
+        "pelvis_z_min_m": 0.754236,
+        "knee_flexion_max_rad": [
+          0.33618,
+          0.524726
+        ],
+        "torso_tilt_max_rad": 0.3588591659486219,
+        "root_path_m": 0.11838915364462935
+      }
+    },
+    "seams": [
+      null,
+      {
+        "external_step_root_m": 0.010600906140514595,
+        "external_step_rotation_rad": 0.003869893385088923,
+        "root_linear": {
+          "dv": 0.08054044015275758,
+          "accel_window_max": 4.193788561670761,
+          "external_speed": 0.5300453070257298
+        },
+        "root_angular": {
+          "dv": 0.2146944181095742,
+          "accel_window_max": 14.996308689369167,
+          "external_speed": 0.19349466925444617
+        },
+        "joint": {
+          "dv": 0.5193257587554242,
+          "accel_window_max": 25.966287937771213,
+          "external_speed": 1.013759372889193
+        }
+      }
+    ]
+  },
+  {
+    "case": "start-hands",
+    "mode": "end",
+    "instruction": "Replace the first 2 seconds with a person raising both hands.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "prompt": "a person raising both hands"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        0.0,
+        2.0
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "end",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        60
+      ],
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 5.1684479713404174e-06,
+      "anchor_position_roundtrip_error_m": 1.1947631883835186e-08,
+      "anchor_orientation_roundtrip_error_rad": 2.6484707007810508e-05,
+      "raw_root_error_m": [
+        0.20022866068979991,
+        0.0032339627021959827
+      ],
+      "joint_change_rms_rad": 0.20537068976461723,
+      "generation_ms": 1896,
+      "source_frames": [
+        0,
+        100
+      ],
+      "source_seconds": [
+        0.0,
+        2.0
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "end",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.015422302606059486,
+        0.009406507283521997
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.20022881897469205,
+        "root_angle_rad": 0.1468581597769097,
+        "joint_rms_rad": 0.22026478626009854,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "start-hands-end.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.0038995593377859654,
+      "ground_foot_penetration_frames": 6,
+      "ground_foot_max_penetration_m": 0.0038995593377859654,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 200,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.022771267858204814,
+            "rms": 0.04194064859548828,
+            "p95": 0.11007136103080911,
+            "max": 0.203724717060779
+          },
+          "ankle_xy_distance_m": 0.09108507143281926
+        },
+        "0.035": {
+          "sample_count": 200,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.022771267858204814,
+            "rms": 0.04194064859548828,
+            "p95": 0.11007136103080911,
+            "max": 0.203724717060779
+          },
+          "ankle_xy_distance_m": 0.09108507143281926
+        },
+        "0.05": {
+          "sample_count": 200,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.022771267858204814,
+            "rms": 0.04194064859548828,
+            "p95": 0.11007136103080911,
+            "max": 0.203724717060779
+          },
+          "ankle_xy_distance_m": 0.09108507143281926
+        }
+      },
+      "joint_limit_frames": 0,
+      "joint_limit_samples": 0,
+      "joint_limit_max_excess_rad": 0.0,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.35693340522669637,
+          -0.3614531659605993
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          100,
+          95
+        ],
+        "heading_min_max_end_rad": [
+          -0.015515666528869376,
+          0.0076385889468078005,
+          0.006230996225586205
+        ],
+        "pelvis_z_min_m": 0.754236,
+        "knee_flexion_max_rad": [
+          0.33618,
+          0.524726
+        ],
+        "torso_tilt_max_rad": 0.3588591659486219,
+        "root_path_m": 0.11838915364462935
+      }
+    },
+    "seams": [
+      null,
+      {
+        "external_step_root_m": 0.010600906140514595,
+        "external_step_rotation_rad": 0.003869893385088923,
+        "root_linear": {
+          "dv": 0.08054044015275758,
+          "accel_window_max": 4.193788561670761,
+          "external_speed": 0.5300453070257298
+        },
+        "root_angular": {
+          "dv": 0.2146944181095742,
+          "accel_window_max": 14.996308689369167,
+          "external_speed": 0.19349466925444617
+        },
+        "joint": {
+          "dv": 0.5193257587554242,
+          "accel_window_max": 25.966287937771213,
+          "external_speed": 1.013759372889193
+        }
+      }
+    ]
+  },
+  {
+    "case": "end-sit",
+    "mode": "both",
+    "instruction": "Replace the last 3 seconds with a person sitting down.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person sitting down"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.1,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        89
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 2.926478245232064e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.0018418989091557952,
+        0.009055736820046192
+      ],
+      "joint_change_rms_rad": 0.20666580382179695,
+      "generation_ms": 1952,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.003890071993910381,
+        0.005717221287481476
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "end-sit-both.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.02863502973649478,
+      "ground_foot_penetration_frames": 115,
+      "ground_foot_max_penetration_m": 0.02863502973649478,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 218,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.16617771450576324,
+            "rms": 0.4766157855670012,
+            "p95": 0.6413072571005203,
+            "max": 2.7044735186869655
+          },
+          "ankle_xy_distance_m": 0.7245348352451277
+        },
+        "0.035": {
+          "sample_count": 224,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.18488870024479476,
+            "rms": 0.5025109218608225,
+            "p95": 1.077679742096089,
+            "max": 2.7044735186869655
+          },
+          "ankle_xy_distance_m": 0.8283013770966805
+        },
+        "0.05": {
+          "sample_count": 224,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.18488870024479476,
+            "rms": 0.5025109218608225,
+            "p95": 1.077679742096089,
+            "max": 2.7044735186869655
+          },
+          "ankle_xy_distance_m": 0.8283013770966805
+        }
+      },
+      "joint_limit_frames": 0,
+      "joint_limit_samples": 0,
+      "joint_limit_max_excess_rad": 0.0,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.30401424527365717,
+          -0.3279490710903106
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          18,
+          54
+        ],
+        "heading_min_max_end_rad": [
+          -0.0877508159334155,
+          0.09679922332960778,
+          0.02628006935007643
+        ],
+        "pelvis_z_min_m": 0.748519,
+        "knee_flexion_max_rad": [
+          1.389824,
+          1.575248
+        ],
+        "torso_tilt_max_rad": 0.21657082534134495,
+        "root_path_m": 1.4475128681636122
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.016263487479627713,
+        "external_step_rotation_rad": 0.004400156069502308,
+        "root_linear": {
+          "dv": 0.05552229282008354,
+          "accel_window_max": 4.735759574767466,
+          "external_speed": 0.8131743739813857
+        },
+        "root_angular": {
+          "dv": 0.23046718994967,
+          "accel_window_max": 14.926070864539124,
+          "external_speed": 0.22000780347511542
+        },
+        "joint": {
+          "dv": 0.7270132731914539,
+          "accel_window_max": 36.350663659572696,
+          "external_speed": 1.517916843248418
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "end-sit",
+    "mode": "auto",
+    "instruction": "Replace the last 3 seconds with a person sitting down.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person sitting down"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.1,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 1.8741607710204278e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.004938224963284734,
+        1.80711738654032
+      ],
+      "joint_change_rms_rad": 0.5209124184660697,
+      "generation_ms": 1942,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0140072671653575,
+        0.05597888120272873
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 1.8071177316182254,
+        "root_angle_rad": 0.5945066644694967,
+        "joint_rms_rad": 0.5654585673537832,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-sit-auto.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.015018477708847414,
+      "ground_foot_penetration_frames": 35,
+      "ground_foot_max_penetration_m": 0.015018477708847414,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 264,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.06274512172741421,
+            "rms": 0.1730850372939986,
+            "p95": 0.13157679630825506,
+            "max": 1.7824769947775736
+          },
+          "ankle_xy_distance_m": 0.3312942427207471
+        },
+        "0.035": {
+          "sample_count": 285,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.08243169172435032,
+            "rms": 0.20726925162326837,
+            "p95": 0.27295315451040136,
+            "max": 1.7824769947775736
+          },
+          "ankle_xy_distance_m": 0.4698606428287968
+        },
+        "0.05": {
+          "sample_count": 285,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.08243169172435032,
+            "rms": 0.20726925162326837,
+            "p95": 0.27295315451040136,
+            "max": 1.7824769947775736
+          },
+          "ankle_xy_distance_m": 0.4698606428287968
+        }
+      },
+      "joint_limit_frames": 28,
+      "joint_limit_samples": 28,
+      "joint_limit_max_excess_rad": 0.004773000000000027,
+      "self_collision_frames": 101,
+      "self_collision_contact_points_by_body_pair": {
+        "left_hip_roll_link vs left_wrist_pitch_link": 101,
+        "left_hip_yaw_link vs left_wrist_pitch_link": 12,
+        "left_hip_yaw_link vs left_wrist_yaw_link": 14,
+        "left_hip_roll_link vs left_wrist_yaw_link": 17
+      },
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.2527742882236521,
+          -0.24148104744053156
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          74,
+          69
+        ],
+        "heading_min_max_end_rad": [
+          -0.10102298850931235,
+          0.026098810913708803,
+          0.004475054405638668
+        ],
+        "pelvis_z_min_m": 0.48549,
+        "knee_flexion_max_rad": [
+          1.68875,
+          2.309699
+        ],
+        "torso_tilt_max_rad": 0.4412342580783557,
+        "root_path_m": 0.6533344949499631
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.016263487479627713,
+        "external_step_rotation_rad": 0.004400156069502308,
+        "root_linear": {
+          "dv": 0.05295493367005345,
+          "accel_window_max": 6.7234817059323815,
+          "external_speed": 0.8131743739813857
+        },
+        "root_angular": {
+          "dv": 0.22831103853691076,
+          "accel_window_max": 14.926070864539124,
+          "external_speed": 0.22000780347511542
+        },
+        "joint": {
+          "dv": 0.7280063029639039,
+          "accel_window_max": 36.4003151481952,
+          "external_speed": 1.517916843248418
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "end-sit",
+    "mode": "start",
+    "instruction": "Replace the last 3 seconds with a person sitting down.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person sitting down"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.1,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "start",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 1.8741607710204278e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.004938224963284734,
+        1.80711738654032
+      ],
+      "joint_change_rms_rad": 0.5209124184660697,
+      "generation_ms": 1918,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "start",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0140072671653575,
+        0.05597888120272873
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 1.8071177316182254,
+        "root_angle_rad": 0.5945066644694967,
+        "joint_rms_rad": 0.5654585673537832,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-sit-start.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.015018477708847414,
+      "ground_foot_penetration_frames": 35,
+      "ground_foot_max_penetration_m": 0.015018477708847414,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 264,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.06274512172741421,
+            "rms": 0.1730850372939986,
+            "p95": 0.13157679630825506,
+            "max": 1.7824769947775736
+          },
+          "ankle_xy_distance_m": 0.3312942427207471
+        },
+        "0.035": {
+          "sample_count": 285,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.08243169172435032,
+            "rms": 0.20726925162326837,
+            "p95": 0.27295315451040136,
+            "max": 1.7824769947775736
+          },
+          "ankle_xy_distance_m": 0.4698606428287968
+        },
+        "0.05": {
+          "sample_count": 285,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.08243169172435032,
+            "rms": 0.20726925162326837,
+            "p95": 0.27295315451040136,
+            "max": 1.7824769947775736
+          },
+          "ankle_xy_distance_m": 0.4698606428287968
+        }
+      },
+      "joint_limit_frames": 28,
+      "joint_limit_samples": 28,
+      "joint_limit_max_excess_rad": 0.004773000000000027,
+      "self_collision_frames": 101,
+      "self_collision_contact_points_by_body_pair": {
+        "left_hip_roll_link vs left_wrist_pitch_link": 101,
+        "left_hip_yaw_link vs left_wrist_pitch_link": 12,
+        "left_hip_yaw_link vs left_wrist_yaw_link": 14,
+        "left_hip_roll_link vs left_wrist_yaw_link": 17
+      },
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.2527742882236521,
+          -0.24148104744053156
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          74,
+          69
+        ],
+        "heading_min_max_end_rad": [
+          -0.10102298850931235,
+          0.026098810913708803,
+          0.004475054405638668
+        ],
+        "pelvis_z_min_m": 0.48549,
+        "knee_flexion_max_rad": [
+          1.68875,
+          2.309699
+        ],
+        "torso_tilt_max_rad": 0.4412342580783557,
+        "root_path_m": 0.6533344949499631
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.016263487479627713,
+        "external_step_rotation_rad": 0.004400156069502308,
+        "root_linear": {
+          "dv": 0.05295493367005345,
+          "accel_window_max": 6.7234817059323815,
+          "external_speed": 0.8131743739813857
+        },
+        "root_angular": {
+          "dv": 0.22831103853691076,
+          "accel_window_max": 14.926070864539124,
+          "external_speed": 0.22000780347511542
+        },
+        "joint": {
+          "dv": 0.7280063029639039,
+          "accel_window_max": 36.4003151481952,
+          "external_speed": 1.517916843248418
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "end-turn",
+    "mode": "both",
+    "instruction": "Change the ending so that the person stops walking and turns around.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "default_last_three_seconds",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "stops walking and turns around"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        89
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 2.926478245232064e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.001894936355903106,
+        0.011528948567145373
+      ],
+      "joint_change_rms_rad": 0.21736687693054693,
+      "generation_ms": 2147,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0010105604693343127,
+        0.006527840402411595
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "end-turn-both.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.03266381843922607,
+      "ground_foot_penetration_frames": 99,
+      "ground_foot_max_penetration_m": 0.03266381843922607,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 225,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.236773746811434,
+            "rms": 0.5157983351705739,
+            "p95": 0.9569211827985376,
+            "max": 3.262960289506425
+          },
+          "ankle_xy_distance_m": 1.0654818606514531
+        },
+        "0.035": {
+          "sample_count": 240,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.37946764688421164,
+            "rms": 0.8243604838803072,
+            "p95": 2.562047844099956,
+            "max": 3.262960289506425
+          },
+          "ankle_xy_distance_m": 1.8214447050442157
+        },
+        "0.05": {
+          "sample_count": 241,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.3897139070662396,
+            "rms": 0.8428675722101991,
+            "p95": 2.6493847463055187,
+            "max": 3.262960289506425
+          },
+          "ankle_xy_distance_m": 1.878421032059275
+        }
+      },
+      "joint_limit_frames": 3,
+      "joint_limit_samples": 3,
+      "joint_limit_max_excess_rad": 0.004498000000000002,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.3075164661230124,
+          -0.3176241095591432
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          17,
+          38
+        ],
+        "heading_min_max_end_rad": [
+          -6.323558535923201,
+          0.20341800058211712,
+          -6.2569052378295105
+        ],
+        "pelvis_z_min_m": 0.747892,
+        "knee_flexion_max_rad": [
+          1.323647,
+          1.36123
+        ],
+        "torso_tilt_max_rad": 0.28737475436412446,
+        "root_path_m": 1.5106721347639964
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.016263487479627713,
+        "external_step_rotation_rad": 0.004400156069502308,
+        "root_linear": {
+          "dv": 0.0580922111818694,
+          "accel_window_max": 4.735759574767466,
+          "external_speed": 0.8131743739813857
+        },
+        "root_angular": {
+          "dv": 0.22549945969049506,
+          "accel_window_max": 14.926070864539124,
+          "external_speed": 0.22000780347511542
+        },
+        "joint": {
+          "dv": 0.7249468311062781,
+          "accel_window_max": 36.24734155531391,
+          "external_speed": 1.517916843248418
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "end-turn",
+    "mode": "auto",
+    "instruction": "Change the ending so that the person stops walking and turns around.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "default_last_three_seconds",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "stops walking and turns around"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 1.8741607710204278e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.0024837303561846104,
+        0.672162018019166
+      ],
+      "joint_change_rms_rad": 0.23637425917840027,
+      "generation_ms": 1971,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0008344471719463979,
+        0.0444206255688895
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.6721619638108068,
+        "root_angle_rad": 3.001339594999447,
+        "joint_rms_rad": 0.4426598261855103,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-turn-auto.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.012605063841529037,
+      "ground_foot_penetration_frames": 108,
+      "ground_foot_max_penetration_m": 0.012605063841529037,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 248,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.13992635716612145,
+            "rms": 0.3423261867188604,
+            "p95": 0.8567480647308955,
+            "max": 3.083316809406751
+          },
+          "ankle_xy_distance_m": 0.6940347315439623
+        },
+        "0.035": {
+          "sample_count": 272,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.23043184136300854,
+            "rms": 0.5648631687860088,
+            "p95": 0.9003964651832587,
+            "max": 3.083316809406751
+          },
+          "ankle_xy_distance_m": 1.2535492170147664
+        },
+        "0.05": {
+          "sample_count": 272,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.23043184136300854,
+            "rms": 0.5648631687860088,
+            "p95": 0.9003964651832587,
+            "max": 3.083316809406751
+          },
+          "ankle_xy_distance_m": 1.2535492170147664
+        }
+      },
+      "joint_limit_frames": 5,
+      "joint_limit_samples": 5,
+      "joint_limit_max_excess_rad": 0.009774000000000005,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          0.024152090546704752,
+          0.018509441911395363
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          149,
+          149
+        ],
+        "heading_min_max_end_rad": [
+          -3.280127940270186,
+          0.08509064065108007,
+          -3.255718208522669
+        ],
+        "pelvis_z_min_m": 0.754316,
+        "knee_flexion_max_rad": [
+          1.392529,
+          1.36123
+        ],
+        "torso_tilt_max_rad": 0.29649624183276774,
+        "root_path_m": 1.1353025157964105
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.016263487479627713,
+        "external_step_rotation_rad": 0.004400156069502308,
+        "root_linear": {
+          "dv": 0.05805878486498633,
+          "accel_window_max": 4.735759574767466,
+          "external_speed": 0.8131743739813857
+        },
+        "root_angular": {
+          "dv": 0.22786563020919628,
+          "accel_window_max": 14.926070864539124,
+          "external_speed": 0.22000780347511542
+        },
+        "joint": {
+          "dv": 0.7246867192342369,
+          "accel_window_max": 36.23433596171184,
+          "external_speed": 1.517916843248418
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "end-squat",
+    "mode": "both",
+    "instruction": "Replace the last 2.5 seconds with a person doing a shallow squat.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person doing a shallow squat"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.6,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        74
+      ],
+      "model_frames": 75,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 9.612641716003067e-05,
+      "anchor_position_roundtrip_error_m": 2.922087003711135e-08,
+      "anchor_orientation_roundtrip_error_rad": 6.828350854648385e-06,
+      "raw_root_error_m": [
+        0.001410587724810992,
+        0.007964377110531108
+      ],
+      "joint_change_rms_rad": 0.1568066386174741,
+      "generation_ms": 2308,
+      "source_frames": [
+        330,
+        454
+      ],
+      "source_seconds": [
+        6.6,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0019498346846067761,
+        0.004675516842343632
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 4.2146848510894035e-08,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "end-squat-both.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.023691510654637857,
+      "ground_foot_penetration_frames": 114,
+      "ground_foot_max_penetration_m": 0.023691510654637857,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 185,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.11611357951820513,
+            "rms": 0.33590346084474787,
+            "p95": 0.7587466562564931,
+            "max": 1.9279684404737283
+          },
+          "ankle_xy_distance_m": 0.42962024421735895
+        },
+        "0.035": {
+          "sample_count": 196,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.18124593305892986,
+            "rms": 0.5198978979285674,
+            "p95": 1.3579987978007226,
+            "max": 2.5615873123683253
+          },
+          "ankle_xy_distance_m": 0.7104840575910051
+        },
+        "0.05": {
+          "sample_count": 196,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.18124593305892986,
+            "rms": 0.5198978979285674,
+            "p95": 1.3579987978007226,
+            "max": 2.5615873123683253
+          },
+          "ankle_xy_distance_m": 0.7104840575910051
+        }
+      },
+      "joint_limit_frames": 0,
+      "joint_limit_samples": 0,
+      "joint_limit_max_excess_rad": 0.0,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.28508171523842596,
+          -0.2586451783370812
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          54,
+          18
+        ],
+        "heading_min_max_end_rad": [
+          -0.34926736422048066,
+          0.05380500066723326,
+          -0.07839625946103679
+        ],
+        "pelvis_z_min_m": 0.748952,
+        "knee_flexion_max_rad": [
+          1.293576,
+          1.437502
+        ],
+        "torso_tilt_max_rad": 0.22445094630465556,
+        "root_path_m": 1.0105994078455676
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.01768260642552413,
+        "external_step_rotation_rad": 0.009186383931357333,
+        "root_linear": {
+          "dv": 0.09260070194117906,
+          "accel_window_max": 4.630035097058953,
+          "external_speed": 0.8841303212762064
+        },
+        "root_angular": {
+          "dv": 0.32568662787597646,
+          "accel_window_max": 16.284331393798823,
+          "external_speed": 0.45931919656786674
+        },
+        "joint": {
+          "dv": 0.6487791212652069,
+          "accel_window_max": 33.07800632074385,
+          "external_speed": 1.3678799051817372
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "end-squat",
+    "mode": "auto",
+    "instruction": "Replace the last 2.5 seconds with a person doing a shallow squat.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person doing a shallow squat"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.6,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 75,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 9.612641716003067e-05,
+      "anchor_position_roundtrip_error_m": 1.323699927446853e-09,
+      "anchor_orientation_roundtrip_error_rad": 6.104109770329287e-06,
+      "raw_root_error_m": [
+        0.004266943476047286,
+        1.030641304925776
+      ],
+      "joint_change_rms_rad": 0.33063939634103945,
+      "generation_ms": 1916,
+      "source_frames": [
+        330,
+        454
+      ],
+      "source_seconds": [
+        6.6,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.008714180851046407,
+        0.019930619943397662
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 4.2146848510894035e-08,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 1.030641220660711,
+        "root_angle_rad": 0.09144705924936733,
+        "joint_rms_rad": 0.4413896377199535,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-squat-auto.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.00747433602404698,
+      "ground_foot_penetration_frames": 15,
+      "ground_foot_max_penetration_m": 0.00747433602404698,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 125,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.03329102923529473,
+            "rms": 0.09888927782664649,
+            "p95": 0.08069515519555634,
+            "max": 1.0455291398741715
+          },
+          "ankle_xy_distance_m": 0.08322757308823682
+        },
+        "0.035": {
+          "sample_count": 127,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.04834334206344439,
+            "rms": 0.16123478750692283,
+            "p95": 0.09818232124009207,
+            "max": 1.2366008825390633
+          },
+          "ankle_xy_distance_m": 0.12279208884114876
+        },
+        "0.05": {
+          "sample_count": 237,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.041401513938552646,
+            "rms": 0.12157274569279784,
+            "p95": 0.0640002524670177,
+            "max": 1.2366008825390633
+          },
+          "ankle_xy_distance_m": 0.19624317606873956
+        }
+      },
+      "joint_limit_frames": 1,
+      "joint_limit_samples": 1,
+      "joint_limit_max_excess_rad": 0.0002550000000000052,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.3021636529571682,
+          -0.3544891898524134
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          109,
+          6
+        ],
+        "heading_min_max_end_rad": [
+          -0.08382310702903673,
+          0.0,
+          -0.014068844546650583
+        ],
+        "pelvis_z_min_m": 0.656094,
+        "knee_flexion_max_rad": [
+          1.734687,
+          1.215979
+        ],
+        "torso_tilt_max_rad": 0.5564120205801695,
+        "root_path_m": 0.25505576112278816
+      }
+    },
+    "seams": [
+      {
+        "external_step_root_m": 0.01768260642552413,
+        "external_step_rotation_rad": 0.009186383931357333,
+        "root_linear": {
+          "dv": 0.09598522021642893,
+          "accel_window_max": 4.799261010821446,
+          "external_speed": 0.8841303212762064
+        },
+        "root_angular": {
+          "dv": 0.31558386099452157,
+          "accel_window_max": 15.779193049726079,
+          "external_speed": 0.45931919656786674
+        },
+        "joint": {
+          "dv": 0.6521212816250321,
+          "accel_window_max": 33.07800632074385,
+          "external_speed": 1.3678799051817372
+        }
+      },
+      null
+    ]
+  },
+  {
+    "case": "whole-dance",
+    "mode": "both",
+    "instruction": "Replace the entire motion with a person dancing.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person dancing"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        272
+      ],
+      "model_frames": 273,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 6.973926067352365e-05,
+      "anchor_position_roundtrip_error_m": 8.35018980081056e-08,
+      "anchor_orientation_roundtrip_error_rad": 5.752495012601552e-06,
+      "raw_root_error_m": [
+        0.0008756378574860512,
+        0.10288154743978536
+      ],
+      "joint_change_rms_rad": 0.44875685251121994,
+      "generation_ms": 2686,
+      "source_frames": [
+        0,
+        454
+      ],
+      "source_seconds": [
+        0.0,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.000194723391488504,
+        0.06107030094878774
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "whole-dance-both.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.029561841194465387,
+      "ground_foot_penetration_frames": 262,
+      "ground_foot_max_penetration_m": 0.029561841194465387,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 623,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.15731695922970795,
+            "rms": 0.35718555841641575,
+            "p95": 0.5813864506807555,
+            "max": 2.876847049703948
+          },
+          "ankle_xy_distance_m": 1.960169312002161
+        },
+        "0.035": {
+          "sample_count": 648,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.19645863492125706,
+            "rms": 0.4559413456166625,
+            "p95": 0.7626388754081707,
+            "max": 2.876847049703948
+          },
+          "ankle_xy_distance_m": 2.546103908579491
+        },
+        "0.05": {
+          "sample_count": 654,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.2117350912289286,
+            "rms": 0.48801443577014425,
+            "p95": 1.0986423146150368,
+            "max": 2.876847049703948
+          },
+          "ankle_xy_distance_m": 2.769494993274386
+        }
+      },
+      "joint_limit_frames": 1,
+      "joint_limit_samples": 1,
+      "joint_limit_max_excess_rad": 0.0033090000000000064,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.12266616533228025,
+          -0.11288854497640954
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          291,
+          295
+        ],
+        "heading_min_max_end_rad": [
+          -0.6466723227784559,
+          0.4371335477890723,
+          0.0036523306968407887
+        ],
+        "pelvis_z_min_m": 0.740457,
+        "knee_flexion_max_rad": [
+          1.493437,
+          1.504254
+        ],
+        "torso_tilt_max_rad": 0.30574918114273225,
+        "root_path_m": 5.110853627451787
+      }
+    },
+    "seams": [
+      null,
+      null
+    ]
+  },
+  {
+    "case": "whole-dance",
+    "mode": "auto",
+    "instruction": "Replace the entire motion with a person dancing.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person dancing"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [],
+      "model_frames": 273,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": null,
+      "anchor_position_roundtrip_error_m": null,
+      "anchor_orientation_roundtrip_error_rad": null,
+      "raw_root_error_m": [
+        0.017775051227569616,
+        5.0837585284694455
+      ],
+      "joint_change_rms_rad": 0.5692055712242529,
+      "generation_ms": 2038,
+      "source_frames": [
+        0,
+        454
+      ],
+      "source_seconds": [
+        0.0,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.09146756759468819,
+        0.048756013274696974
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.017774999999999985,
+        "root_angle_rad": 0.037492141833341285,
+        "joint_rms_rad": 0.3286167888312968,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 5.083758465567577,
+        "root_angle_rad": 0.08154679238927284,
+        "joint_rms_rad": 0.14314249012651933,
+        "exact": false
+      }
+    ],
+    "trajectory": "whole-dance-auto.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.012825004923434365,
+      "ground_foot_penetration_frames": 273,
+      "ground_foot_max_penetration_m": 0.012825004923434365,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 649,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.19997346838790495,
+            "rms": 0.38778051518142626,
+            "p95": 0.8907885537163261,
+            "max": 2.1209126230170363
+          },
+          "ankle_xy_distance_m": 2.5956556196750062
+        },
+        "0.035": {
+          "sample_count": 658,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.2002406898675902,
+            "rms": 0.38599979507970816,
+            "p95": 0.8877495352502813,
+            "max": 2.1209126230170363
+          },
+          "ankle_xy_distance_m": 2.635167478657487
+        },
+        "0.05": {
+          "sample_count": 662,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.20243951757409903,
+            "rms": 0.3878733455555348,
+            "p95": 0.8861303992139903,
+            "max": 2.1209126230170363
+          },
+          "ankle_xy_distance_m": 2.680299212681071
+        }
+      },
+      "joint_limit_frames": 47,
+      "joint_limit_samples": 47,
+      "joint_limit_max_excess_rad": 0.14347500000000002,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.050095947085220915,
+          -0.03984634908282825
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          312,
+          290
+        ],
+        "heading_min_max_end_rad": [
+          -0.6050501918908768,
+          0.9350139514983393,
+          0.0975733300091215
+        ],
+        "pelvis_z_min_m": 0.727263,
+        "knee_flexion_max_rad": [
+          1.51568,
+          1.943871
+        ],
+        "torso_tilt_max_rad": 0.37068293822044135,
+        "root_path_m": 2.2051907682084346
+      }
+    },
+    "seams": [
+      null,
+      null
+    ]
+  },
+  {
+    "case": "whole-dance",
+    "mode": "free",
+    "instruction": "Replace the entire motion with a person dancing.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person dancing"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "free",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [],
+      "model_frames": 273,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": null,
+      "anchor_position_roundtrip_error_m": null,
+      "anchor_orientation_roundtrip_error_rad": null,
+      "raw_root_error_m": [
+        0.017775051227569616,
+        5.0837585284694455
+      ],
+      "joint_change_rms_rad": 0.5692055712242529,
+      "generation_ms": 2062,
+      "source_frames": [
+        0,
+        454
+      ],
+      "source_seconds": [
+        0.0,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "free",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.09146756759468819,
+        0.048756013274696974
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.017774999999999985,
+        "root_angle_rad": 0.037492141833341285,
+        "joint_rms_rad": 0.3286167888312968,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 5.083758465567577,
+        "root_angle_rad": 0.08154679238927284,
+        "joint_rms_rad": 0.14314249012651933,
+        "exact": false
+      }
+    ],
+    "trajectory": "whole-dance-free.npz",
+    "kinematics": {
+      "ground_z_m": 0.0,
+      "ground_min_sole_height_m": -0.012825004923434365,
+      "ground_foot_penetration_frames": 273,
+      "ground_foot_max_penetration_m": 0.012825004923434365,
+      "contact_proxy": {
+        "0.02": {
+          "sample_count": 649,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.19997346838790495,
+            "rms": 0.38778051518142626,
+            "p95": 0.8907885537163261,
+            "max": 2.1209126230170363
+          },
+          "ankle_xy_distance_m": 2.5956556196750062
+        },
+        "0.035": {
+          "sample_count": 658,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.2002406898675902,
+            "rms": 0.38599979507970816,
+            "p95": 0.8877495352502813,
+            "max": 2.1209126230170363
+          },
+          "ankle_xy_distance_m": 2.635167478657487
+        },
+        "0.05": {
+          "sample_count": 662,
+          "ankle_xy_speed_m_s": {
+            "mean": 0.20243951757409903,
+            "rms": 0.3878733455555348,
+            "p95": 0.8861303992139903,
+            "max": 2.1209126230170363
+          },
+          "ankle_xy_distance_m": 2.680299212681071
+        }
+      },
+      "joint_limit_frames": 47,
+      "joint_limit_samples": 47,
+      "joint_limit_max_excess_rad": 0.14347500000000002,
+      "self_collision_frames": 0,
+      "self_collision_contact_points_by_body_pair": {},
+      "motion_proxies": {
+        "max_wrist_above_shoulder_m": [
+          -0.050095947085220915,
+          -0.03984634908282825
+        ],
+        "fraction_both_wrists_10cm_above_shoulders": 0.0,
+        "wrist_peak_frames": [
+          312,
+          290
+        ],
+        "heading_min_max_end_rad": [
+          -0.6050501918908768,
+          0.9350139514983393,
+          0.0975733300091215
+        ],
+        "pelvis_z_min_m": 0.727263,
+        "knee_flexion_max_rad": [
+          1.51568,
+          1.943871
+        ],
+        "torso_tilt_max_rad": 0.37068293822044135,
+        "root_path_m": 2.2051907682084346
+      }
+    },
+    "seams": [
+      null,
+      null
+    ]
+  }
+]

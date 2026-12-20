@@ -1,0 +1,5979 @@
+{
+  "training_size": 12800,
+  "validation_size": 420,
+  "candidates": [
+    {
+      "tuned_layers": 4,
+      "seed": 19,
+      "selected_epoch": 3,
+      "threshold": 0.65,
+      "confidence_floor": 0.75,
+      "validation": {
+        "correct": 349,
+        "total": 420,
+        "accuracy": 0.830952380952381,
+        "incorrect_plan": 18,
+        "accepted": 259,
+        "groups": {
+          "generated": {
+            "total": 420,
+            "accepted": 259,
+            "correct": 349,
+            "incorrect_plan": 18
+          }
+        },
+        "precision": 0.9305019305019305
+      }
+    },
+    {
+      "tuned_layers": 2,
+      "seed": 19,
+      "selected_epoch": 2,
+      "threshold": 0.65,
+      "confidence_floor": 0.55,
+      "validation": {
+        "correct": 318,
+        "total": 420,
+        "accuracy": 0.7571428571428571,
+        "incorrect_plan": 29,
+        "accepted": 239,
+        "groups": {
+          "generated": {
+            "total": 420,
+            "accepted": 239,
+            "correct": 318,
+            "incorrect_plan": 29
+          }
+        },
+        "precision": 0.8786610878661087
+      }
+    },
+    {
+      "tuned_layers": 0,
+      "seed": 19,
+      "selected_epoch": 6,
+      "threshold": 0.65,
+      "confidence_floor": 0.65,
+      "validation": {
+        "correct": 303,
+        "total": 420,
+        "accuracy": 0.7214285714285714,
+        "incorrect_plan": 28,
+        "accepted": 224,
+        "groups": {
+          "generated": {
+            "total": 420,
+            "accepted": 224,
+            "correct": 303,
+            "incorrect_plan": 28
+          }
+        },
+        "precision": 0.875
+      }
+    }
+  ],
+  "selected": {
+    "tuned_layers": 4,
+    "seed": 19,
+    "selected_epoch": 3,
+    "threshold": 0.65,
+    "confidence_floor": 0.75,
+    "validation": {
+      "correct": 349,
+      "total": 420,
+      "accuracy": 0.830952380952381,
+      "incorrect_plan": 18,
+      "accepted": 259,
+      "groups": {
+        "generated": {
+          "total": 420,
+          "accepted": 259,
+          "correct": 349,
+          "incorrect_plan": 18
+        }
+      },
+      "precision": 0.9305019305019305
+    }
+  },
+  "splits": {
+    "fresh_test": {
+      "metrics": {
+        "rules": {
+          "correct": 32,
+          "total": 88,
+          "accuracy": 0.36363636363636365,
+          "incorrect_plan": 0,
+          "accepted": 8,
+          "groups": {
+            "canonical": {
+              "total": 8,
+              "accepted": 8,
+              "correct": 8,
+              "incorrect_plan": 0
+            },
+            "crop": {
+              "total": 15,
+              "accepted": 0,
+              "correct": 0,
+              "incorrect_plan": 0
+            },
+            "retime": {
+              "total": 26,
+              "accepted": 0,
+              "correct": 0,
+              "incorrect_plan": 0
+            },
+            "replace": {
+              "total": 15,
+              "accepted": 0,
+              "correct": 0,
+              "incorrect_plan": 0
+            },
+            "abstain": {
+              "total": 24,
+              "accepted": 0,
+              "correct": 24,
+              "incorrect_plan": 0
+            }
+          },
+          "precision": 1.0
+        },
+        "previous_hybrid": {
+          "correct": 52,
+          "total": 88,
+          "accuracy": 0.5909090909090909,
+          "incorrect_plan": 6,
+          "accepted": 36,
+          "groups": {
+            "canonical": {
+              "total": 8,
+              "accepted": 8,
+              "correct": 8,
+              "incorrect_plan": 0
+            },
+            "crop": {
+              "total": 15,
+              "accepted": 6,
+              "correct": 4,
+              "incorrect_plan": 2
+            },
+            "retime": {
+              "total": 26,
+              "accepted": 16,
+              "correct": 14,
+              "incorrect_plan": 2
+            },
+            "replace": {
+              "total": 15,
+              "accepted": 4,
+              "correct": 4,
+              "incorrect_plan": 0
+            },
+            "abstain": {
+              "total": 24,
+              "accepted": 2,
+              "correct": 22,
+              "incorrect_plan": 2
+            }
+          },
+          "precision": 0.8333333333333334
+        },
+        "optimized_neural": {
+          "correct": 72,
+          "total": 88,
+          "accuracy": 0.8181818181818182,
+          "incorrect_plan": 8,
+          "accepted": 57,
+          "groups": {
+            "canonical": {
+              "total": 8,
+              "accepted": 5,
+              "correct": 5,
+              "incorrect_plan": 0
+            },
+            "crop": {
+              "total": 15,
+              "accepted": 12,
+              "correct": 9,
+              "incorrect_plan": 3
+            },
+            "retime": {
+              "total": 26,
+              "accepted": 26,
+              "correct": 23,
+              "incorrect_plan": 3
+            },
+            "replace": {
+              "total": 15,
+              "accepted": 13,
+              "correct": 12,
+              "incorrect_plan": 1
+            },
+            "abstain": {
+              "total": 24,
+              "accepted": 1,
+              "correct": 23,
+              "incorrect_plan": 1
+            }
+          },
+          "precision": 0.8596491228070176
+        },
+        "optimized_hybrid": {
+          "correct": 72,
+          "total": 88,
+          "accuracy": 0.8181818181818182,
+          "incorrect_plan": 8,
+          "accepted": 57,
+          "groups": {
+            "canonical": {
+              "total": 8,
+              "accepted": 8,
+              "correct": 8,
+              "incorrect_plan": 0
+            },
+            "crop": {
+              "total": 15,
+              "accepted": 12,
+              "correct": 9,
+              "incorrect_plan": 3
+            },
+            "retime": {
+              "total": 26,
+              "accepted": 25,
+              "correct": 22,
+              "incorrect_plan": 3
+            },
+            "replace": {
+              "total": 15,
+              "accepted": 11,
+              "correct": 10,
+              "incorrect_plan": 1
+            },
+            "abstain": {
+              "total": 24,
+              "accepted": 1,
+              "correct": 23,
+              "incorrect_plan": 1
+            }
+          },
+          "precision": 0.8596491228070176
+        }
+      },
+      "examples": [
+        {
+          "instruction": "Extract from 0.5 to 1.75 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Crop this section.",
+          "group": "canonical",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Speed up by 35% from 3 to 6 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Reduce the speed by 30% between 1.2 and 4.8 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.2,
+              "end_s": 4.8
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.2,
+              "end_s": 4.8
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.2,
+              "end_s": 4.8
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.2,
+              "end_s": 4.8
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.2,
+              "end_s": 4.8
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Play this motion at 1.1x.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Make the whole clip 25% shorter.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Replace the motion from 1 to 4 seconds with walking backward with relaxed arms.",
+          "group": "canonical",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "prompt": "walking backward with relaxed arms"
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "prompt": "walking backward with relaxed arms"
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "prompt": "walking backward with relaxed arms"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "prompt": "walking backward with relaxed arms"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Replace the segment from 5 to 7 seconds with a short pause.",
+          "group": "canonical",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.0,
+              "end_s": 7.0
+            },
+            "parameters": {
+              "prompt": "a short pause"
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.0,
+              "end_s": 7.0
+            },
+            "parameters": {
+              "prompt": "a short pause"
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.0,
+              "end_s": 7.0
+            },
+            "parameters": {
+              "prompt": "a short pause"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.0,
+              "end_s": 7.0
+            },
+            "parameters": {
+              "prompt": "a short pause"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For my export I just need the leading two and a half seconds of footage.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "The end is the part I want, approximately the final 1.25 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.85,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.85,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.85,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.85,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Please pull a separate take spanning 0.35 to 2.85 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.35,
+              "end_s": 2.85
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.35,
+              "end_s": 2.85
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.35,
+              "end_s": 2.85
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.35,
+              "end_s": 2.85
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Save the stretch that starts at one and a half and ends at four seconds on its own.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "I need the ending removed, starting at 6.25 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 6.25
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 6.25,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 6.25,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Get rid of the opening two seconds of this take.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Throw out the trailing 2.6 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 6.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 6.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 6.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Remove all the material after the three and a half second mark.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Lose everything before 1.8 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.8,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.8
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.8,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.8,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Keep the final three and a half seconds and throw away the beginning.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 5.6,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 5.6
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 5.6
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Export the marked range by itself.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The cut should begin at 2.05 seconds and stop at 6.05 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.05,
+              "end_s": 6.05
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Use the part that precedes the 2.25-second mark on its own.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.25
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Just retain whatever happens later than 3.15 seconds.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 3.15,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.15
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.15
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Hold on to the beginning four seconds for the export.",
+          "group": "crop",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Allow the leading two and a half seconds to take 28 percent more time.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.78125
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.78125
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.78125
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.78125
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The ending 1.85 seconds deserve 45% more time to finish.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.25,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.6896551724137931
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.25,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.6896551724137931
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.25,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.6896551724137931
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.25,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.6896551724137931
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Let the stretch from 0.85 to 3.15 seconds take an additional 24% of its time.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.85,
+              "end_s": 3.15
+            },
+            "parameters": {
+              "speed_factor": 0.8064516129032259
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.85,
+              "end_s": 3.15
+            },
+            "parameters": {
+              "speed_factor": 0.8064516129032259
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.85,
+              "end_s": 3.15
+            },
+            "parameters": {
+              "speed_factor": 0.8064516129032259
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The sequence from 3.1 to 6.8 seconds ought to finish 24% sooner.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.1,
+              "end_s": 6.8
+            },
+            "parameters": {
+              "speed_factor": 1.3157894736842106
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.1,
+              "end_s": 6.8
+            },
+            "parameters": {
+              "speed_factor": 1.3157894736842106
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.1,
+              "end_s": 6.8
+            },
+            "parameters": {
+              "speed_factor": 1.3157894736842106
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Use 15 percent less time for the closing two and a half seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1764705882352942
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1764705882352942
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1764705882352942
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1764705882352942
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "During the initial 1.7 seconds, trim the total time by 22%.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.7
+            },
+            "parameters": {
+              "speed_factor": 1.282051282051282
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.7
+            },
+            "parameters": {
+              "speed_factor": 0.819672131147541
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.7
+            },
+            "parameters": {
+              "speed_factor": 0.819672131147541
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Dial the rate back 17% for the stretch beginning at 1.1 and ending at 3.6 seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 0.83
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 0.83
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 0.83
+            },
+            "preserve_outside": true
+          }
+        },
+        {
+          "instruction": "I want playback to be 17% quicker across 1.1 to 3.6 seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 1.17
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 1.17
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 1.17
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 3.6
+            },
+            "parameters": {
+              "speed_factor": 1.17
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Could the leading 1.25 seconds travel twenty-eight percent more slowly?",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.25
+            },
+            "parameters": {
+              "speed_factor": 0.72
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.25
+            },
+            "parameters": {
+              "speed_factor": 0.72
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.25
+            },
+            "parameters": {
+              "speed_factor": 0.72
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.25
+            },
+            "parameters": {
+              "speed_factor": 0.72
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Bump the playback speed by twenty-two percent in the trailing one and a half seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.22
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.78
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.78
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.78
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Take 12 per cent off the playback speed throughout the recording.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.88
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.88
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.88
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.88
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "I'd like to add 12 per cent to how long the full recording runs.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8928571428571428
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8928571428571428
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8928571428571428
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8928571428571428
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Let the highlighted section run 8% speedier.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.08
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.08
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.08
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.08
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Use 1.45x for the playback rate from 0.45 to 4.55 seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.45,
+              "end_s": 4.55
+            },
+            "parameters": {
+              "speed_factor": 1.45
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.45,
+              "end_s": 4.55
+            },
+            "parameters": {
+              "speed_factor": 1.45
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.45,
+              "end_s": 4.55
+            },
+            "parameters": {
+              "speed_factor": 1.45
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.45,
+              "end_s": 4.55
+            },
+            "parameters": {
+              "speed_factor": 1.45
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Make the trailing 2.75 seconds play at 0.55 times their source speed.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.35,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.35,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.35,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Apply 1.65\u00d7 playback to the first 2.45 seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.45
+            },
+            "parameters": {
+              "speed_factor": 1.65
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.45
+            },
+            "parameters": {
+              "speed_factor": 1.65
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.45
+            },
+            "parameters": {
+              "speed_factor": 1.65
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Knock the playback rate up by 10% after the 4.45-second mark.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.45,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.45,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.45,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Make things last 10% longer up to the 2.35-second mark.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.35
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.35
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.35
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Let the first two and a half seconds take 35% more time and keep the rest of the motion unchanged.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.7407407407407407
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.7407407407407407
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Bring the playback speed down 18% for 2.2\u20134.4 seconds, leaving everything else as it was.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": true
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": true
+          }
+        },
+        {
+          "instruction": "Can you reduce the duration by 18% between 2.2 and 4.4 seconds, leaving everything else as it was?",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": true
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 4.4
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": true
+          }
+        },
+        {
+          "instruction": "Have the start of the clip run 14 percent faster for the first three seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.1400000000000001
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.1400000000000001
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.1400000000000001
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.1400000000000001
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The clip as a whole should be played at 1.3x its current rate.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Reduce the rate of playback by 45% on the last 1.35 seconds.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.75,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.75,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.75,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.75,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.55
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Shorten the time by 16% from 5.15 seconds onward.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 5.15,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1904761904761905
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 5.15,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1904761904761905
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 5.15,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1904761904761905
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 5.15,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.1904761904761905
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The opening three and a half seconds need 22 percent extra time.",
+          "group": "retime",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.819672131147541
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.819672131147541
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.819672131147541
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For the leading two and a half seconds, insert a short side step in place of what is there.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "a short side step"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "a short side step"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "a short side step"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "a short side step"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The trailing 2.75 seconds should instead show a slow twist of the torso and a nod.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 6.35,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow twist of the torso and a nod"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 6.35,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow twist of the torso and a nod"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 6.35,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow twist of the torso and a nod"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "In the stretch beginning at 1.35 and ending at 5.2 seconds, switch the action to a polite bow with the right hand raised.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.35,
+              "end_s": 5.2
+            },
+            "parameters": {
+              "prompt": "a polite bow with the right hand raised"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.35,
+              "end_s": 5.2
+            },
+            "parameters": {
+              "prompt": "a polite bow with the right hand raised"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.35,
+              "end_s": 5.2
+            },
+            "parameters": {
+              "prompt": "a polite bow with the right hand raised"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Substitute a little backward step with arms folded for the existing motion between 2.65 and 5.25 seconds.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.65,
+              "end_s": 5.25
+            },
+            "parameters": {
+              "prompt": "a little backward step with arms folded"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.65,
+              "end_s": 5.25
+            },
+            "parameters": {
+              "prompt": "a little backward step with arms folded"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.65,
+              "end_s": 5.25
+            },
+            "parameters": {
+              "prompt": "a little backward step with arms folded"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.65,
+              "end_s": 5.25
+            },
+            "parameters": {
+              "prompt": "a little backward step with arms folded"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Trade what's happening from one and a half to five seconds for a shrug followed by looking right.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "a shrug followed by looking right"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Have the initial 3.35 seconds become raising both hands to shoulder height and holding them there.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.35
+            },
+            "parameters": {
+              "prompt": "raising both hands to shoulder height and holding them there"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.35
+            },
+            "parameters": {
+              "prompt": "raising both hands to shoulder height and holding them there"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.35
+            },
+            "parameters": {
+              "prompt": "raising both hands to shoulder height and holding them there"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Use a slow lunge ending upright to replace the closing one and a half seconds.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow lunge ending upright"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow lunge ending upright"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow lunge ending upright"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a slow lunge ending upright"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Put a quick wave then a backward step in place of the movement in the selected section.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a quick wave then a backward step"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a quick wave then a backward step"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Where the robot moves from 0.2 through 4.3 seconds, I want two small hops and a salute instead.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.2,
+              "end_s": 4.3
+            },
+            "parameters": {
+              "prompt": "two small hops and a salute"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.2,
+              "end_s": 4.3
+            },
+            "parameters": {
+              "prompt": "two small hops and a salute"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.2,
+              "end_s": 4.3
+            },
+            "parameters": {
+              "prompt": "two small hops and a salute"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Switch 2.25 to 4.85 seconds to a shallow squat and keep the surrounding trajectory untouched.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.25,
+              "end_s": 4.85
+            },
+            "parameters": {
+              "prompt": "a shallow squat"
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.25,
+              "end_s": 4.85
+            },
+            "parameters": {
+              "prompt": "a shallow squat"
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Let walking slowly with the left arm out stand in for the first two seconds.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {
+              "prompt": "walking slowly with the left arm out"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Swap the last four and a half seconds for a wide turn and a short pause.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 4.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a wide turn and a short pause"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 4.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a wide turn and a short pause"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 4.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a wide turn and a short pause"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 4.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a wide turn and a short pause"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "In the part between 1.65 and 5 seconds, drop in one forward hop followed by steady walking.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.65,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "one forward hop followed by steady walking"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.65,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "one forward hop followed by steady walking"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.65,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "one forward hop followed by steady walking"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For the opening 4.5 seconds, have the robot perform a sequence of three uneven steps instead.",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.5
+            },
+            "parameters": {
+              "prompt": "a sequence of three uneven steps"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.5
+            },
+            "parameters": {
+              "prompt": "three uneven steps"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.5
+            },
+            "parameters": {
+              "prompt": "three uneven steps"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Could the last 2.55 seconds show turning gently toward its right and looking down in place of the original action?",
+          "group": "replace",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 6.55,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "turning gently toward its right and looking down"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 6.55,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "turning gently toward its right and looking down"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 6.55,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "turning gently toward its right and looking down"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Can you tell me how many footfalls there are between 1.5 and 3.5 seconds?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Please don't change the speed of the opening three seconds by 20%.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "We shouldn't replace the closing four seconds with a bow.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Leave the first two seconds just as they are.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Report the average pace from 2.25 to 6.9 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.25,
+              "end_s": 6.9
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Move the right arm up by 20 cm while the robot steps.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "How much longer is the ending than the beginning?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Can you make the first three seconds a bit faster?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Can we make the ending take a little less time?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "I would like the playback rate lowered by 15%.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Swap the motion for a small bow whenever it looks right.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a small bow"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a small bow"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "What would the first two seconds look like at 0.5x? I only want a description.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Keep either the first two seconds or the ending three seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Crop from 5.5 to 2.15 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Make the opening 11 seconds 15% longer.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Reduce the speed by 105% between 1 and 4 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Switch the first three seconds to something.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Keep the final stretch.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Replace the end of the clip with a brief pause.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Speed up the first two seconds by 15%, then replace the final two seconds with a bow.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Please export whatever was selected in the previous version, but make it 20% slower.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Could you explain why the opening is so slow?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Can we speed something up by 20% somewhere?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "How fast was the final one and a half seconds played?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        }
+      ]
+    },
+    "previous_regression": {
+      "metrics": {
+        "rules": {
+          "correct": 30,
+          "total": 77,
+          "accuracy": 0.38961038961038963,
+          "incorrect_plan": 0,
+          "accepted": 12,
+          "groups": {
+            "canonical": {
+              "total": 12,
+              "accepted": 12,
+              "correct": 12,
+              "incorrect_plan": 0
+            },
+            "paraphrase": {
+              "total": 47,
+              "accepted": 0,
+              "correct": 0,
+              "incorrect_plan": 0
+            },
+            "abstain": {
+              "total": 18,
+              "accepted": 0,
+              "correct": 18,
+              "incorrect_plan": 0
+            }
+          },
+          "precision": 1.0
+        },
+        "previous_hybrid": {
+          "correct": 47,
+          "total": 77,
+          "accuracy": 0.6103896103896104,
+          "incorrect_plan": 9,
+          "accepted": 41,
+          "groups": {
+            "canonical": {
+              "total": 12,
+              "accepted": 12,
+              "correct": 12,
+              "incorrect_plan": 0
+            },
+            "paraphrase": {
+              "total": 47,
+              "accepted": 26,
+              "correct": 20,
+              "incorrect_plan": 6
+            },
+            "abstain": {
+              "total": 18,
+              "accepted": 3,
+              "correct": 15,
+              "incorrect_plan": 3
+            }
+          },
+          "precision": 0.7804878048780488
+        },
+        "optimized_neural": {
+          "correct": 62,
+          "total": 77,
+          "accuracy": 0.8051948051948052,
+          "incorrect_plan": 3,
+          "accepted": 47,
+          "groups": {
+            "canonical": {
+              "total": 12,
+              "accepted": 5,
+              "correct": 5,
+              "incorrect_plan": 0
+            },
+            "paraphrase": {
+              "total": 47,
+              "accepted": 42,
+              "correct": 39,
+              "incorrect_plan": 3
+            },
+            "abstain": {
+              "total": 18,
+              "accepted": 0,
+              "correct": 18,
+              "incorrect_plan": 0
+            }
+          },
+          "precision": 0.9361702127659575
+        },
+        "optimized_hybrid": {
+          "correct": 68,
+          "total": 77,
+          "accuracy": 0.8831168831168831,
+          "incorrect_plan": 3,
+          "accepted": 53,
+          "groups": {
+            "canonical": {
+              "total": 12,
+              "accepted": 12,
+              "correct": 12,
+              "incorrect_plan": 0
+            },
+            "paraphrase": {
+              "total": 47,
+              "accepted": 41,
+              "correct": 38,
+              "incorrect_plan": 3
+            },
+            "abstain": {
+              "total": 18,
+              "accepted": 0,
+              "correct": 18,
+              "incorrect_plan": 0
+            }
+          },
+          "precision": 0.9433962264150944
+        }
+      },
+      "examples": [
+        {
+          "instruction": "Crop from 1.4 to 3 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Cut between 2 and 4 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Extract the current selection.",
+          "group": "canonical",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Slow down by 20% from 2 to 4 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Speed up by 30% from 4 to 5 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 4.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "speed_factor": 1.3
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Set playback speed to 0.8x between 1.4 and 3 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Make this clip 20% longer.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Make the current selection 25% shorter.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Replace the motion from 2 to 5 seconds with a person walks forward with both hands raised above their head.",
+          "group": "canonical",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "a person walks forward with both hands raised above their head"
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "a person walks forward with both hands raised above their head"
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "a person walks forward with both hands raised above their head"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "a person walks forward with both hands raised above their head"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Replace the segment between 1 and 3 seconds with a brief wave.",
+          "group": "canonical",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a brief wave"
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a brief wave"
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a brief wave"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a brief wave"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Reduce the speed by 15 percent from 0.5 to 3.5 seconds.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 3.5
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Play this clip at 1.2x.",
+          "group": "canonical",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "rules": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "All I need for the export is the opening two seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Just the tail, please. Retain the final three seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The excerpt I need starts at 1.5 seconds and ends at 4.25 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.25
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.25
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.25
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.25
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Ditch everything except the part from two to five seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "I only want the interval spanning 3.2 through 6.4 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 3.2,
+              "end_s": 6.4
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 3.2,
+              "end_s": 6.4
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 3.2,
+              "end_s": 6.4
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 3.2,
+              "end_s": 6.4
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The recording only needs its opening four and a half seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.5
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Can I get a clip of the trailing one and a half seconds only?",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 7.6,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Discard what comes after 5.6 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 5.6
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 5.6,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 5.6
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 5.6
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Drop the beginning and retain the material after 4 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 4.0,
+              "end_s": 9.1
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Export nothing but the highlighted part.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Retain the opening 1.75 seconds and discard the remainder.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Only the bit between 0.75 and 2.75 seconds belongs in the new clip.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.75,
+              "end_s": 2.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.75,
+              "end_s": 2.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.75,
+              "end_s": 2.75
+            },
+            "parameters": {},
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Let the first two seconds breathe for 25 percent more time.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "I need the final two and a half seconds to last 40% longer.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.7142857142857143
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.7142857142857143
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.7142857142857143
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "From 0.7 to 3.7 seconds, bump up the time spent there by 35%.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.7,
+              "end_s": 3.7
+            },
+            "parameters": {
+              "speed_factor": 0.7407407407407407
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.7,
+              "end_s": 3.7
+            },
+            "parameters": {
+              "speed_factor": 1.5384615384615383
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.7,
+              "end_s": 3.7
+            },
+            "parameters": {
+              "speed_factor": 0.7407407407407407
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.7,
+              "end_s": 3.7
+            },
+            "parameters": {
+              "speed_factor": 0.7407407407407407
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "During the opening three seconds, increase how long it runs by twenty-five percent.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Shave 18% off how long the bit between 2 and 6 seconds lasts.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 6.0
+            },
+            "parameters": {
+              "speed_factor": 1.2195121951219512
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For the final three seconds, knock 25% off the time the segment takes.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.3333333333333333
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The opening 2.75 seconds ought to take 12 percent less time.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.75
+            },
+            "parameters": {
+              "speed_factor": 1.1363636363636365
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.75
+            },
+            "parameters": {
+              "speed_factor": 1.1363636363636365
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.75
+            },
+            "parameters": {
+              "speed_factor": 1.1363636363636365
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Between 1.1 and 2.6 seconds, dial the playback rate back by 25%.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 2.6
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 2.6
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.1,
+              "end_s": 2.6
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Bump the playback rate up 20 percent between 1.7 and 5.4 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.7,
+              "end_s": 5.4
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.7,
+              "end_s": 5.4
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.7,
+              "end_s": 5.4
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.7,
+              "end_s": 5.4
+            },
+            "parameters": {
+              "speed_factor": 1.2
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Ease off the speed by 18% in the opening two and a half seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "speed_factor": 0.8200000000000001
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The closing 2.25 seconds should move 15% quicker.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.85,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.85,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.85,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 6.85,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Across the entire clip, show the action 30 percent more slowly.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.7
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "The whole piece should take twenty percent more time to play.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "I want the marked portion to run 15% quicker.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.85
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For the portion between 2.2 and 3.8 seconds, aim for playback at 1.35x.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 3.8
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 3.8
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 3.8
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.2,
+              "end_s": 3.8
+            },
+            "parameters": {
+              "speed_factor": 1.35
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Run the trailing two seconds at 0.75 times the original rate.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 7.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 0.75
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Use 1.25x rate on the opening 3.25 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.25
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.25
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.25
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Beyond 3.4 seconds, push up the playback speed by 15%.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.4,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.4,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.4,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "speed_factor": 1.15
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Stretch the part before 2.2 seconds so it takes 10% more time.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.2
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.2
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.2
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.2
+            },
+            "parameters": {
+              "speed_factor": 0.9090909090909091
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "I need 25% extra time in the opening three seconds. Leave everything outside that opening alone.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "The movement from 2.5 to 4.75 seconds needs a 20% drop in speed. Keep the rest of the motion as it was.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.5,
+              "end_s": 4.75
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.5,
+              "end_s": 4.75
+            },
+            "parameters": {
+              "prompt": "a"
+            },
+            "preserve_outside": true
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.5,
+              "end_s": 4.75
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 2.5,
+              "end_s": 4.75
+            },
+            "parameters": {
+              "speed_factor": 0.8
+            },
+            "preserve_outside": true
+          }
+        },
+        {
+          "instruction": "Could the span between 3 and 6.5 seconds finish 20% sooner?",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.5
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.5
+            },
+            "parameters": {
+              "speed_factor": 0.8333333333333334
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.5
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 6.5
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Pick up the pace by 25% through the first one and a half seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.5
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.5
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "retime",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 1.5
+            },
+            "parameters": {
+              "speed_factor": 1.25
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For the opening three seconds, put in a small bow instead of the existing movement.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a small bow"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a small bow"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a small bow"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a small bow"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Make the ending two seconds consist of a pair of side steps instead.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 7.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a pair of side steps"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Where the clip is between 1.5 and 4 seconds, trade the original movement for a careful crouch.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "prompt": "a careful crouch"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.5,
+              "end_s": 4.0
+            },
+            "parameters": {
+              "prompt": "a careful crouch"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Use an exaggerated shrug as a stand-in for what happens from 2.3 to 5.6 seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.3,
+              "end_s": 5.6
+            },
+            "parameters": {
+              "prompt": "an exaggerated shrug"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.3,
+              "end_s": 5.6
+            },
+            "parameters": {
+              "prompt": "an exaggerated shrug"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.3,
+              "end_s": 5.6
+            },
+            "parameters": {
+              "prompt": "an exaggerated shrug"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "At two through five seconds, change the action into a slow pivot to the right.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 2.0,
+              "end_s": 5.0
+            },
+            "parameters": {
+              "prompt": "a slow pivot to the right"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "For the first 2.65 seconds, have the actor perform a step forward and a light bow instead.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.65
+            },
+            "parameters": {
+              "prompt": "a step forward and a light bow"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.65
+            },
+            "parameters": {
+              "prompt": "a step forward and a light bow"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.65
+            },
+            "parameters": {
+              "prompt": "a step forward and a light bow"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Trade the last three and a half seconds for standing with its arms crossed.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "standing with its arms crossed"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "standing with its arms crossed"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "standing with its arms crossed"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.6,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "standing with its arms crossed"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "In the marked portion I'd like a slow crouch followed by a rise in place of the old movement.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a slow crouch followed by a rise"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a slow crouch followed by a rise"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 1.4,
+              "end_s": 3.0
+            },
+            "parameters": {
+              "prompt": "a slow crouch followed by a rise"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "What happens from 0.5 to 4.5 seconds should instead be a sequence of two hops.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 4.5
+            },
+            "parameters": {
+              "prompt": "a sequence of two hops"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 4.5
+            },
+            "parameters": {
+              "prompt": "two hops"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.5,
+              "end_s": 4.5
+            },
+            "parameters": {
+              "prompt": "two hops"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "From 3 through 5.5 seconds, sub in a left arm circling overhead and leave the surrounding trajectory untouched.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 5.5
+            },
+            "parameters": {
+              "prompt": "a left arm circling overhead"
+            },
+            "preserve_outside": true
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 3.0,
+              "end_s": 5.5
+            },
+            "parameters": {
+              "prompt": "a left arm circling overhead"
+            },
+            "preserve_outside": true
+          },
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Have one hand waving at shoulder height take over the initial two and a half seconds.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "one hand waving at shoulder height"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "one hand waving at shoulder height"
+            },
+            "preserve_outside": false
+          },
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "one hand waving at shoulder height"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.5
+            },
+            "parameters": {
+              "prompt": "one hand waving at shoulder height"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "For the ending four seconds, show a turn followed by a salute instead of the current action.",
+          "group": "paraphrase",
+          "expected": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a turn followed by a salute"
+            },
+            "preserve_outside": false
+          },
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a turn followed by a salute"
+            },
+            "preserve_outside": false
+          },
+          "optimized_hybrid": {
+            "operation": "replace",
+            "scope": {
+              "start_s": 5.1,
+              "end_s": 9.1
+            },
+            "parameters": {
+              "prompt": "a turn followed by a salute"
+            },
+            "preserve_outside": false
+          }
+        },
+        {
+          "instruction": "Don't trim from 1.5 to 3.5 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Please do not speed up the opening two seconds by 25%.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "The last two seconds should not be replaced with a squat.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "We would rather not crop the closing three seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Can you smooth the motion from 2 to 5 seconds?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Please lift the right hand by 12 cm during the opening two seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Count the steps between 1 and 4 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 1.0,
+              "end_s": 4.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Show me the playback rate between 2 and 4 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Could you slow down the first two seconds?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Could you make the opening two seconds a bit longer?",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": {
+            "operation": "crop",
+            "scope": {
+              "start_s": 0.0,
+              "end_s": 2.0
+            },
+            "parameters": {},
+            "preserve_outside": false
+          },
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Please decrease the speed by 25 percent.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Crop from 8 to 15 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Crop from 4 to 2 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Slow down by 120% from 2 to 4 seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Put in a bow at some point.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Trim the opening half.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Keep either the initial two seconds or the final three seconds.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        },
+        {
+          "instruction": "Increase speed by 20% between 1 and 3 seconds, then swap the last two seconds for a bow.",
+          "group": "abstain",
+          "expected": null,
+          "rules": null,
+          "previous_hybrid": null,
+          "optimized_neural": null,
+          "optimized_hybrid": null
+        }
+      ]
+    }
+  }
+}

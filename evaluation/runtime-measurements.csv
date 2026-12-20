@@ -1,0 +1,24 @@
+stage,case,measurement,unit,value,N,source
+E-final release,crop,browser submit-to-completion,s,0.04264364577829838,1,final-delivery/demo/chromium/summary.json
+E-final release,retime,browser submit-to-completion,s,0.18342363648116589,1,final-delivery/demo/chromium/summary.json
+E-final release,selection,browser submit-to-completion,s,0.04977943003177643,1,final-delivery/demo/chromium/summary.json
+E-final release,rule-replace,browser submit-to-completion,s,5.756554024294019,1,final-delivery/demo/chromium/summary.json
+E-final release,neural-replace,browser submit-to-completion,s,1.7411128766834736,1,final-delivery/demo/chromium/summary.json
+E-final release,disjoint-rejection,browser submit-to-completion,s,0.042765116319060326,1,final-delivery/demo/chromium/summary.json
+E-final release,missing-selection,browser submit-to-completion,s,0.04305396415293217,1,final-delivery/demo/chromium/summary.json
+course freeze numeric,crop,browser submit-to-completion,s,0.0424459557980299,1,course-freeze/package-seven/summary.json
+course freeze numeric,retime,browser submit-to-completion,s,0.07501844502985477,1,course-freeze/package-seven/summary.json
+course freeze numeric,selection,browser submit-to-completion,s,0.10007188469171524,1,course-freeze/package-seven/summary.json
+course freeze numeric,rule-replace,browser submit-to-completion,s,3.29689977876842,1,course-freeze/package-seven/summary.json
+course freeze numeric,neural-replace,browser submit-to-completion,s,2.4236176665872335,1,course-freeze/package-seven/summary.json
+course freeze numeric,disjoint-rejection,browser submit-to-completion,s,0.041801173239946365,1,course-freeze/package-seven/summary.json
+course freeze numeric,missing-selection,browser submit-to-completion,s,0.043319081887602806,1,course-freeze/package-seven/summary.json
+course freeze numeric,prewarm,worker prewarm,s,52.1,1,course-freeze/package-service.log
+Interactive,crop,browser submit-to-completion,s,0.044630492106080055,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,retime,browser submit-to-completion,s,0.0686768926680088,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,selection,browser submit-to-completion,s,0.0819472149014473,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,rule-replace,browser submit-to-completion,s,3.0869393441826105,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,neural-replace,browser submit-to-completion,s,3.1547919157892466,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,disjoint-rejection,browser submit-to-completion,s,0.053683411329984665,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,missing-selection,browser submit-to-completion,s,0.043480103835463524,1,interactive-upgrade/checks/final-seven/summary.json
+Interactive,prewarm,worker prewarm,s,55.3,1,interactive-upgrade/checks/final-service.log

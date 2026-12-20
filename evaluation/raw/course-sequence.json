@@ -1,0 +1,44 @@
+{
+  "chromium": "156.0.8078.4",
+  "no_page_errors": true,
+  "anchors": [
+    63,
+    188
+  ],
+  "navigation": "original then submitted version, preserved view, playback and selection",
+  "restored": {
+    "frames": 455,
+    "fps": 50
+  },
+  "replacement": {
+    "frames": 300,
+    "fps": 62.5,
+    "stats": {
+      "model_fps": 30.0,
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.0024613214111328663,
+      "anchor_position_roundtrip_error_m": 2.2678375288798236e-08,
+      "anchor_orientation_roundtrip_error_rad": 6.37219251297054e-05,
+      "raw_root_error_m": [
+        0.0016552728517324393,
+        0.008221551332619252
+      ],
+      "joint_change_rms_rad": 0.26828842445524376,
+      "generation_ms": 3111,
+      "source_frames": [
+        63,
+        188
+      ],
+      "source_seconds": [
+        1.008,
+        3.008
+      ],
+      "endpoint_error": 0.0,
+      "seam_root_velocity_delta_m_s": [
+        0.003717757652993706,
+        0.005478585600834443
+      ]
+    }
+  }
+}

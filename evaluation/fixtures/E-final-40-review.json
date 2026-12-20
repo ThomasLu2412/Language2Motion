@@ -1,0 +1,680 @@
+{
+ "rows": [
+  {
+   "instruction": "I only need the bit between 2 and 6 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 6.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Cut off the first second and a half.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Let's get rid of everything after the five-second mark.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 5.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Could you leave me with just the last four seconds?",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.1,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Start the clip at 2.5 seconds and keep the rest.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Throw away the opening two seconds, but don't touch what follows.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I want the recording to end at 4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Save everything that comes before 3.8 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.8
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Keep the action from 1.2s until 6.7s.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.2,
+     "end_s": 6.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.2,
+     "end_s": 6.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The last two seconds are unnecessary. Remove them.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 7.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Can you make the entire thing twice as fast?",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 2.0
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Make the whole clip take half as long.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 2.0
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Slow the movement down to 80% of its original speed.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Make the first four seconds last five seconds instead.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I want the second half of the clip to play at half speed.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 4.55,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.5
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Increase the playback speed by a quarter.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Make the motion finish 20% earlier.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Between seconds 2 and 4, run it at 1.5 times the normal speed.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 1.5
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 1.5
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Give the last three seconds 50 percent more time.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6666666666666666
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6666666666666666
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Reduce the duration of the entire clip by one third.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.5
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "From 2 to 5 seconds, have the robot bow slightly.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "bow slightly"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Can we swap the first three seconds for a short dance?",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a short dance"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I'd like the robot to raise both arms during the final two seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 7.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "raise both arms"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 7.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "raise both arms"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Change what happens between 1 and 4 seconds to a squat.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "prompt": "a squat"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Put a waving gesture in place of the motion from 3s to 6s.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 3.0,
+     "end_s": 6.0
+    },
+    "parameters": {
+     "prompt": "a waving gesture"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the opening 2.5 seconds, make the robot stand still.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {
+     "prompt": "stand still"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Replace seconds 2 through 5 with a slow walk forward.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "a slow walk forward"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "a slow walk forward"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Have the robot turn left and then wave between seconds 2 and 6.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 6.0
+    },
+    "parameters": {
+     "prompt": "turn left and then wave"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 6.0
+    },
+    "parameters": {
+     "prompt": "turn left and then wave"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Instead of the current ending, make the robot jump for the last three seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "jump"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Keep everything outside seconds 1 to 5 unchanged and have the robot march during that interval.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "march"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "clear",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Make it look better.",
+   "gold": null,
+   "selection_s": null,
+   "group": "ambiguous",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Remove the part where the robot starts turning.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Keep the first and last two seconds only.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Don't change the speed of the motion.",
+   "gold": null,
+   "selection_s": null,
+   "group": "noop",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Speed up the first two seconds and slow down the last two.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Replace the motion from 8 to 12 seconds with a jump.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "invalid_edit",
+   "actual": null
+  },
+  {
+   "instruction": "Make the robot move only its right arm while keeping every other joint exactly the same.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Delete the middle three seconds and join the remaining pieces.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Make the selected section faster.",
+   "gold": null,
+   "selection_s": null,
+   "group": "ambiguous",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Change the motion from 5 seconds to 2 seconds into a dance.",
+   "gold": null,
+   "selection_s": null,
+   "group": "ambiguous",
+   "status": "unsupported",
+   "actual": null
+  }
+ ]
+}

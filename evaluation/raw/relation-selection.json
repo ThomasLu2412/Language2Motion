@@ -1,0 +1,7 @@
+{
+  "primary": "On new development, select using Workspace.edit with original E. Admit checkpoints at >= 90% of T0 correct-plan count and >= T0 plan precision minus 5 percentage points. Then minimize high-impact count, maximize correct plans, maximize plan precision, maximize correct handling. Reject-all is ineligible. If none qualifies, minimize total coverage/precision deficits before those same criteria and mark ineligible.",
+  "comparators": "Also select with old neural correct handling minus 1.25 times wrong plans; ties favor correct handling. Per-epoch ties favor earlier epochs and inter-seed ties favor smaller seed. R2 is a same-weight inference switch on the selected R1. R2 never bypasses E.",
+  "budget": "12800 unchanged T2 texts, seeds 19/37/71, 11 frozen epochs and 5 epochs tuning final four layers; current 0.65 and 0.75 thresholds. Relation auxiliary weight selected on new development from 0.20 and 0.50 using seed 19. Primary comparison uses the chosen weight on all three seeds.",
+  "relation_decode": "Fixed predicate and argument confidence 0.72, edge 0.88. Conservative veto on conflicting grounded crop directional/polarity evidence, conflicting speed direction or additional edit/negation; no relation-generated plan.",
+  "engineering": "E+ disabled by default. No deployment until comparisons with original T0 + E on all five frozen sets."
+}

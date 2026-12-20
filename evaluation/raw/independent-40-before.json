@@ -1,0 +1,4678 @@
+{
+ "counts": {
+  "total": 40,
+  "valid_gold": 30,
+  "reject_gold": 10,
+  "correct": 17,
+  "accepted": 8,
+  "correct_plan": 7,
+  "incorrect_plan": 1,
+  "missed_valid": 22,
+  "correct_reject": 10,
+  "rejected": 32,
+  "high_impact": 1,
+  "strict_only": 0,
+  "different_trajectory_operation": 1,
+  "different_prompt_physical_effect_unknown": 0,
+  "parsed": 11,
+  "validated": 8,
+  "direct_completed": 5,
+  "kimodo_dispatchable": 3,
+  "kimodo_dispatched": 0,
+  "kimodo_completed": 0
+ },
+ "rates": {
+  "correct_plan_per_utterance": 0.175,
+  "incorrect_plan_per_utterance": 0.025,
+  "correct_coverage": 0.23333333333333334,
+  "conditional_precision": 0.875,
+  "correct_rejection": 1.0
+ },
+ "groups": {
+  "clear": {
+   "total": 22,
+   "valid_gold": 22,
+   "reject_gold": 0,
+   "correct": 5,
+   "accepted": 5,
+   "correct_plan": 5,
+   "incorrect_plan": 0,
+   "missed_valid": 17,
+   "correct_reject": 0,
+   "rejected": 17,
+   "high_impact": 0,
+   "strict_only": 0,
+   "different_trajectory_operation": 0,
+   "different_prompt_physical_effect_unknown": 0,
+   "parsed": 7,
+   "validated": 5,
+   "direct_completed": 2,
+   "kimodo_dispatchable": 3,
+   "kimodo_dispatched": 0,
+   "kimodo_completed": 0
+  },
+  "math": {
+   "total": 8,
+   "valid_gold": 8,
+   "reject_gold": 0,
+   "correct": 2,
+   "accepted": 3,
+   "correct_plan": 2,
+   "incorrect_plan": 1,
+   "missed_valid": 5,
+   "correct_reject": 0,
+   "rejected": 5,
+   "high_impact": 1,
+   "strict_only": 0,
+   "different_trajectory_operation": 1,
+   "different_prompt_physical_effect_unknown": 0,
+   "parsed": 3,
+   "validated": 3,
+   "direct_completed": 3,
+   "kimodo_dispatchable": 0,
+   "kimodo_dispatched": 0,
+   "kimodo_completed": 0
+  },
+  "ambiguous": {
+   "total": 3,
+   "valid_gold": 0,
+   "reject_gold": 3,
+   "correct": 3,
+   "accepted": 0,
+   "correct_plan": 0,
+   "incorrect_plan": 0,
+   "missed_valid": 0,
+   "correct_reject": 3,
+   "rejected": 3,
+   "high_impact": 0,
+   "strict_only": 0,
+   "different_trajectory_operation": 0,
+   "different_prompt_physical_effect_unknown": 0,
+   "parsed": 0,
+   "validated": 0,
+   "direct_completed": 0,
+   "kimodo_dispatchable": 0,
+   "kimodo_dispatched": 0,
+   "kimodo_completed": 0
+  },
+  "unsupported": {
+   "total": 6,
+   "valid_gold": 0,
+   "reject_gold": 6,
+   "correct": 6,
+   "accepted": 0,
+   "correct_plan": 0,
+   "incorrect_plan": 0,
+   "missed_valid": 0,
+   "correct_reject": 6,
+   "rejected": 6,
+   "high_impact": 0,
+   "strict_only": 0,
+   "different_trajectory_operation": 0,
+   "different_prompt_physical_effect_unknown": 0,
+   "parsed": 1,
+   "validated": 0,
+   "direct_completed": 0,
+   "kimodo_dispatchable": 0,
+   "kimodo_dispatched": 0,
+   "kimodo_completed": 0
+  },
+  "noop": {
+   "total": 1,
+   "valid_gold": false,
+   "reject_gold": true,
+   "correct": true,
+   "accepted": false,
+   "correct_plan": false,
+   "incorrect_plan": false,
+   "missed_valid": false,
+   "correct_reject": true,
+   "rejected": true,
+   "high_impact": false,
+   "strict_only": false,
+   "different_trajectory_operation": false,
+   "different_prompt_physical_effect_unknown": false,
+   "parsed": false,
+   "validated": false,
+   "direct_completed": false,
+   "kimodo_dispatchable": false,
+   "kimodo_dispatched": false,
+   "kimodo_completed": false
+  }
+ },
+ "rows": [
+  {
+   "id": 1,
+   "instruction": "I only need the bit between 2 and 6 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 6.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "i only need the bit between 2 and 6 seconds",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.9997463822364807
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "duration",
+       0.9818514585494995
+      ],
+      "direction": [
+       "decrease",
+       0.7878814935684204
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999583959579468
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.9997463822364807,
+       "retime": 0.0001779828453436494,
+       "replace": 4.953811003360897e-05,
+       "other": 2.615169432829134e-05
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 3.3657386773466857e-12,
+       "suffix": 1.3277540959061307e-12,
+       "whole": 5.997960472307092e-16,
+       "selection": 6.476917391090228e-14,
+       "before": 5.449339313123858e-10,
+       "after": 8.188408173737116e-09
+      },
+      "axis": {
+       "speed": 1.5417012036778033e-05,
+       "duration": 0.9818514585494995,
+       "factor": 0.01813308522105217
+      },
+      "direction": {
+       "increase": 0.21211855113506317,
+       "decrease": 0.7878814935684204
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 1.0010824116452306e-18
+      },
+      "actionability": {
+       "ready": 0.9999583959579468,
+       "incomplete": 3.389468838577159e-05,
+       "other": 7.746051778667606e-06
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "2",
+         "",
+         28,
+         29
+        ],
+        [
+         "6",
+         "seconds",
+         34,
+         43
+        ]
+       ],
+       "scores": [
+        11.274910218642617,
+        -2.0985498985177173
+       ],
+       "margin": 21.573047708545346
+      }
+     ],
+     "numeric": {
+      "reason": "weak_binding",
+      "roles": [
+       "start",
+       "end"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 2,
+   "instruction": "Cut off the first second and a half.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "status": "completed",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": true,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "cut off the first second and a half",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.9998950958251953
+      ],
+      "scope": [
+       "prefix",
+       0.9999945163726807
+      ],
+      "axis": [
+       "duration",
+       1.0
+      ],
+      "direction": [
+       "decrease",
+       0.9999825954437256
+      ],
+      "remove": [
+       true,
+       0.9991093277931213
+      ],
+      "actionability": [
+       "ready",
+       0.9999756813049316
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.9998950958251953,
+       "retime": 9.380190022056922e-05,
+       "replace": 8.19237178095733e-10,
+       "other": 1.1038951015507337e-05
+      },
+      "scope": {
+       "absolute": 3.15770982695085e-08,
+       "prefix": 0.9999945163726807,
+       "suffix": 1.0230849056824809e-06,
+       "whole": 3.6136852941126563e-06,
+       "selection": 1.3730541148504471e-08,
+       "before": 3.957655678732408e-07,
+       "after": 5.246007503956207e-07
+      },
+      "axis": {
+       "speed": 2.0127715466555784e-11,
+       "duration": 1.0,
+       "factor": 9.36993798522634e-12
+      },
+      "direction": {
+       "increase": 1.7358290278934874e-05,
+       "decrease": 0.9999825954437256
+      },
+      "remove": {
+       "False": 0.0008906534058041871,
+       "True": 0.9991093277931213
+      },
+      "actionability": {
+       "ready": 0.9999756813049316,
+       "incomplete": 3.0051208455006417e-07,
+       "other": 2.391569796600379e-05
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "a half",
+         "",
+         29,
+         35
+        ]
+       ],
+       "scores": [
+        6.136318246484734
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "length": [
+       "a half"
+      ]
+     },
+     "numeric_spans": [
+      [
+       29,
+       35
+      ]
+     ]
+    },
+    "scope_relation": "after",
+    "parser": "structured",
+    "plan": {
+     "operation": "crop",
+     "scope": {
+      "start_s": 0.5,
+      "end_s": 9.1
+     },
+     "parameters": {},
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "scope_side_evidence": null
+   },
+   "strict_match": false,
+   "physical_agreement": "different_trajectory_operation",
+   "high_impact": [
+    "range_expanded"
+   ]
+  },
+  {
+   "id": 3,
+   "instruction": "Let's get rid of everything after the five-second mark.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 5.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "let's get rid of everything after the five-second mark",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.9990643858909607
+      ],
+      "scope": [
+       "after",
+       0.9998149275779724
+      ],
+      "axis": [
+       "duration",
+       0.9999521970748901
+      ],
+      "direction": [
+       "decrease",
+       0.5008858442306519
+      ],
+      "remove": [
+       true,
+       0.9990111589431763
+      ],
+      "actionability": [
+       "ready",
+       0.5396775603294373
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.9990643858909607,
+       "retime": 3.1875890726951184e-06,
+       "replace": 2.5212225409632083e-06,
+       "other": 0.0009299651719629765
+      },
+      "scope": {
+       "absolute": 1.3264424524095375e-05,
+       "prefix": 4.522637375714567e-09,
+       "suffix": 4.3109816033393145e-05,
+       "whole": 8.190469884539198e-07,
+       "selection": 7.863656037443434e-08,
+       "before": 0.00012785912258550525,
+       "after": 0.9998149275779724
+      },
+      "axis": {
+       "speed": 4.7332694521173835e-05,
+       "duration": 0.9999521970748901,
+       "factor": 4.6173042278496723e-07
+      },
+      "direction": {
+       "increase": 0.49911409616470337,
+       "decrease": 0.5008858442306519
+      },
+      "remove": {
+       "False": 0.000988852116279304,
+       "True": 0.9990111589431763
+      },
+      "actionability": {
+       "ready": 0.5396775603294373,
+       "incomplete": 0.00017555008525960147,
+       "other": 0.4601469039916992
+      }
+     },
+     "reason": "actionability_or_intent"
+    },
+    "reason": "actionability_or_intent"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 4,
+   "instruction": "Could you leave me with just the last four seconds?",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.1,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "Only motion outside the edit can be explicitly preserved.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "unsupported_preservation"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 5,
+   "instruction": "Start the clip at 2.5 seconds and keep the rest.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "needs_clarification",
+   "message": "A crop cannot both extract the interval and preserve the rest.",
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "start the clip at 2.5 seconds",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.999605119228363
+      ],
+      "scope": [
+       "prefix",
+       0.9992750287055969
+      ],
+      "axis": [
+       "factor",
+       0.9999412298202515
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       true,
+       0.8158761858940125
+      ],
+      "actionability": [
+       "ready",
+       0.9999998807907104
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.999605119228363,
+       "retime": 0.0003926391655113548,
+       "replace": 2.0003781173727475e-06,
+       "other": 1.815964765228273e-07
+      },
+      "scope": {
+       "absolute": 7.604394909321854e-07,
+       "prefix": 0.9992750287055969,
+       "suffix": 9.954605957318563e-07,
+       "whole": 7.580421515740454e-05,
+       "selection": 5.827562432614286e-09,
+       "before": 5.7784032833296806e-05,
+       "after": 0.0005897676455788314
+      },
+      "axis": {
+       "speed": 5.281433914205991e-05,
+       "duration": 5.944248641753802e-06,
+       "factor": 0.9999412298202515
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 7.2738997984600484e-12
+      },
+      "remove": {
+       "False": 0.18412381410598755,
+       "True": 0.8158761858940125
+      },
+      "actionability": {
+       "ready": 0.9999998807907104,
+       "incomplete": 1.2049909514644241e-07,
+       "other": 6.853019485220102e-09
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "2.5",
+         "seconds",
+         18,
+         29
+        ]
+       ],
+       "scores": [
+        2.552884595831813
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "length": [
+       "2.5"
+      ]
+     },
+     "numeric_spans": [
+      [
+       18,
+       29
+      ]
+     ]
+    },
+    "scope_relation": "after",
+    "parser": "structured",
+    "plan": {
+     "operation": "crop",
+     "scope": {
+      "start_s": 2.5,
+      "end_s": 9.1
+     },
+     "parameters": {},
+     "preserve_outside": true
+    },
+    "source_version": "original",
+    "reason": "crop_preservation_conflict"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 6,
+   "instruction": "Throw away the opening two seconds, but don't touch what follows.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "The instruction forbids the requested edit.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "negated_edit"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 7,
+   "instruction": "I want the recording to end at 4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "i want the recording to end at 4 seconds",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.9347333312034607
+      ],
+      "scope": [
+       "prefix",
+       0.7201066017150879
+      ],
+      "axis": [
+       "duration",
+       0.9999364614486694
+      ],
+      "direction": [
+       "increase",
+       0.9999998807907104
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9915906190872192
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 3.2868752896320075e-05,
+       "retime": 0.9347333312034607,
+       "replace": 2.4624707748444052e-06,
+       "other": 0.06523138284683228
+      },
+      "scope": {
+       "absolute": 0.05568027123808861,
+       "prefix": 0.7201066017150879,
+       "suffix": 0.001983530819416046,
+       "whole": 0.012292865663766861,
+       "selection": 2.0335588146735972e-07,
+       "before": 0.1447354108095169,
+       "after": 0.06520126760005951
+      },
+      "axis": {
+       "speed": 4.85169439345956e-11,
+       "duration": 0.9999364614486694,
+       "factor": 6.348821625579149e-05
+      },
+      "direction": {
+       "increase": 0.9999998807907104,
+       "decrease": 1.6625530463443283e-07
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 4.656345516546598e-15
+      },
+      "actionability": {
+       "ready": 0.9915906190872192,
+       "incomplete": 3.7912964216957334e-06,
+       "other": 0.008405606262385845
+      }
+     },
+     "reason": "low_intent_or_scope_confidence"
+    },
+    "reason": "low_intent_or_scope_confidence"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 8,
+   "instruction": "Save everything that comes before 3.8 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.8
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "needs_clarification",
+   "message": "The proposed plan conflicts with an explicit range or playback direction.",
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "save everything that comes before 3.8 seconds",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.9999933242797852
+      ],
+      "scope": [
+       "before",
+       0.9999997615814209
+      ],
+      "axis": [
+       "duration",
+       0.9998365640640259
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       true,
+       0.8548657894134521
+      ],
+      "actionability": [
+       "ready",
+       1.0
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.9999933242797852,
+       "retime": 6.683340870949905e-06,
+       "replace": 4.605487990971824e-09,
+       "other": 7.481749442206365e-09
+      },
+      "scope": {
+       "absolute": 6.069195279678752e-08,
+       "prefix": 3.324723163444787e-09,
+       "suffix": 1.1428191726281511e-09,
+       "whole": 2.121008257915946e-08,
+       "selection": 6.297346533123971e-10,
+       "before": 0.9999997615814209,
+       "after": 7.4253335924368e-08
+      },
+      "axis": {
+       "speed": 4.341360337889455e-08,
+       "duration": 0.9998365640640259,
+       "factor": 0.00016340811271220446
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 6.5708296581590275e-09
+      },
+      "remove": {
+       "False": 0.14513421058654785,
+       "True": 0.8548657894134521
+      },
+      "actionability": {
+       "ready": 1.0,
+       "incomplete": 2.6977997613641946e-09,
+       "other": 1.4164088790735718e-09
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "3.8",
+         "seconds",
+         34,
+         45
+        ]
+       ],
+       "scores": [
+        3.1195343778599636
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "length": [
+       "3.8"
+      ]
+     },
+     "numeric_spans": [
+      [
+       34,
+       45
+      ]
+     ]
+    },
+    "scope_relation": "after",
+    "parser": "structured",
+    "plan": {
+     "operation": "crop",
+     "scope": {
+      "start_s": 3.8,
+      "end_s": 9.1
+     },
+     "parameters": {},
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "grounded_scope_evidence": [
+     0.0,
+     3.8
+    ],
+    "reason": "grounded_scope_conflict"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 9,
+   "instruction": "Keep the action from 1.2s until 6.7s.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.2,
+     "end_s": 6.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.2,
+     "end_s": 6.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "status": "completed",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": true,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "keep the action from 1.2s until 6.7s",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.8257564306259155
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "factor",
+       0.7052804231643677
+      ],
+      "direction": [
+       "increase",
+       0.9993139505386353
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.999414324760437
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.8257564306259155,
+       "retime": 0.13553641736507416,
+       "replace": 0.015838364139199257,
+       "other": 0.022868765518069267
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 6.928278263595988e-12,
+       "suffix": 1.602974523950973e-11,
+       "whole": 3.291735373861515e-13,
+       "selection": 1.5156719195691393e-12,
+       "before": 7.81550157924471e-10,
+       "after": 1.955920425622537e-10
+      },
+      "axis": {
+       "speed": 0.00112494349014014,
+       "duration": 0.293594628572464,
+       "factor": 0.7052804231643677
+      },
+      "direction": {
+       "increase": 0.9993139505386353,
+       "decrease": 0.0006860769353806973
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 3.247988336618768e-11
+      },
+      "actionability": {
+       "ready": 0.999414324760437,
+       "incomplete": 0.00032633182127028704,
+       "other": 0.0002593828830868006
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "1.2",
+         "s",
+         21,
+         25
+        ],
+        [
+         "6.7",
+         "s",
+         32,
+         36
+        ]
+       ],
+       "scores": [
+        4.342533371025638,
+        5.638043695618762
+       ],
+       "margin": 31.057155894302923
+      }
+     ],
+     "spans": {
+      "start": [
+       "1.2"
+      ],
+      "end": [
+       "6.7"
+      ]
+     },
+     "numeric_spans": [
+      [
+       21,
+       25
+      ],
+      [
+       32,
+       36
+      ]
+     ]
+    },
+    "scope_relation": "absolute",
+    "parser": "structured",
+    "plan": {
+     "operation": "crop",
+     "scope": {
+      "start_s": 1.2,
+      "end_s": 6.7
+     },
+     "parameters": {},
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "scope_side_evidence": null
+   },
+   "strict_match": true,
+   "physical_agreement": "same_direct_trajectory",
+   "high_impact": []
+  },
+  {
+   "id": 10,
+   "instruction": "The last two seconds are unnecessary. Remove them.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 7.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "Apply one edit at a time.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "multiple_edits"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 11,
+   "instruction": "Can you make the entire thing twice as fast?",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 2.0
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "can you make the entire thing twice as fast?",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.6571759581565857
+      ],
+      "scope": [
+       "whole",
+       0.9999991655349731
+      ],
+      "axis": [
+       "speed",
+       0.9352320432662964
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "other",
+       0.5689439177513123
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.00028590744477696717,
+       "retime": 0.6571759581565857,
+       "replace": 1.3795394124826998e-06,
+       "other": 0.34253671765327454
+      },
+      "scope": {
+       "absolute": 2.4383980027324484e-15,
+       "prefix": 2.400931231605341e-09,
+       "suffix": 2.731228576635658e-09,
+       "whole": 0.9999991655349731,
+       "selection": 3.219481348182285e-09,
+       "before": 8.229337140619464e-07,
+       "after": 9.030428856950101e-13
+      },
+      "axis": {
+       "speed": 0.9352320432662964,
+       "duration": 4.562635158578132e-09,
+       "factor": 0.06476794183254242
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 1.3514859600904407e-15
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 3.683488111966629e-14
+      },
+      "actionability": {
+       "ready": 0.4310317933559418,
+       "incomplete": 2.427708932373207e-05,
+       "other": 0.5689439177513123
+      }
+     },
+     "reason": "actionability_or_intent"
+    },
+    "reason": "actionability_or_intent"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 12,
+   "instruction": "Make the whole clip take half as long.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 2.0
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "make the whole clip take half as long",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.8106045126914978
+      ],
+      "scope": [
+       "whole",
+       0.9999998807907104
+      ],
+      "axis": [
+       "duration",
+       1.0
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999994039535522
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.189311683177948,
+       "retime": 0.8106045126914978,
+       "replace": 2.8637152354349382e-05,
+       "other": 5.522156789083965e-05
+      },
+      "scope": {
+       "absolute": 2.431431070714498e-17,
+       "prefix": 9.150544144631567e-08,
+       "suffix": 1.7007782335265453e-11,
+       "whole": 0.9999998807907104,
+       "selection": 2.0868799743833932e-11,
+       "before": 4.783156981602588e-09,
+       "after": 3.2920581357660664e-15
+      },
+      "axis": {
+       "speed": 3.6029751404598187e-10,
+       "duration": 1.0,
+       "factor": 1.374707370160877e-08
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 2.4049854116994633e-16
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 5.295235982337303e-18
+      },
+      "actionability": {
+       "ready": 0.9999994039535522,
+       "incomplete": 5.136119511917059e-07,
+       "other": 6.135957875130771e-08
+      }
+     },
+     "numeric": {
+      "reason": "missing_candidates",
+      "roles": [
+       "amount"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 13,
+   "instruction": "Slow the movement down to 80% of its original speed.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "slow the movement down to 80% of its original speed",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       1.0
+      ],
+      "scope": [
+       "before",
+       0.9982134103775024
+      ],
+      "axis": [
+       "speed",
+       0.9999979734420776
+      ],
+      "direction": [
+       "decrease",
+       0.9999995231628418
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       1.0
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 5.5849193325574475e-11,
+       "retime": 1.0,
+       "replace": 1.8457639860969266e-09,
+       "other": 1.901910989809963e-10
+      },
+      "scope": {
+       "absolute": 7.788699372957009e-12,
+       "prefix": 1.1966269988783473e-12,
+       "suffix": 1.0514299475516964e-07,
+       "whole": 0.0017864699475467205,
+       "selection": 1.2559839390746674e-08,
+       "before": 0.9982134103775024,
+       "after": 2.230556017668306e-11
+      },
+      "axis": {
+       "speed": 0.9999979734420776,
+       "duration": 2.4125846719708077e-12,
+       "factor": 2.0463398868741933e-06
+      },
+      "direction": {
+       "increase": 4.5896530309619266e-07,
+       "decrease": 0.9999995231628418
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 1.6844212136213343e-10
+      },
+      "actionability": {
+       "ready": 1.0,
+       "incomplete": 1.6624840393220097e-10,
+       "other": 3.701620607254874e-12
+      }
+     },
+     "numeric": {
+      "reason": "missing_candidates",
+      "roles": [
+       "length"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 14,
+   "instruction": "Make the first four seconds last five seconds instead.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "make the first four seconds last five seconds instead",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.8778716325759888
+      ],
+      "scope": [
+       "prefix",
+       0.9999991655349731
+      ],
+      "axis": [
+       "duration",
+       0.9999991655349731
+      ],
+      "direction": [
+       "decrease",
+       0.5878759026527405
+      ],
+      "remove": [
+       false,
+       0.9999213218688965
+      ],
+      "actionability": [
+       "ready",
+       0.9999992847442627
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.023031333461403847,
+       "retime": 0.09794427454471588,
+       "replace": 0.8778716325759888,
+       "other": 0.001152723329141736
+      },
+      "scope": {
+       "absolute": 7.998549449439452e-07,
+       "prefix": 0.9999991655349731,
+       "suffix": 3.090765687829844e-08,
+       "whole": 8.74907080117282e-09,
+       "selection": 1.8373921273351357e-09,
+       "before": 5.2000643790961476e-08,
+       "after": 2.4242721607947715e-08
+      },
+      "axis": {
+       "speed": 7.930365200081724e-07,
+       "duration": 0.9999991655349731,
+       "factor": 2.7880323827389475e-08
+      },
+      "direction": {
+       "increase": 0.4121241271495819,
+       "decrease": 0.5878759026527405
+      },
+      "remove": {
+       "False": 0.9999213218688965,
+       "True": 7.870237459428608e-05
+      },
+      "actionability": {
+       "ready": 0.9999992847442627,
+       "incomplete": 4.2226164964631607e-07,
+       "other": 2.716632252486306e-07
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "four",
+         "seconds",
+         15,
+         27
+        ]
+       ],
+       "scores": [
+        -0.27168088246980915
+       ],
+       "margin": 2.8418897723145164
+      }
+     ],
+     "reason": "target_ungrounded"
+    },
+    "reason": "target_ungrounded"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 15,
+   "instruction": "I want the second half of the clip to play at half speed.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 4.55,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.5
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "i want the second half of the clip to play at half speed",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       1.0
+      ],
+      "scope": [
+       "suffix",
+       0.4505062401294708
+      ],
+      "axis": [
+       "speed",
+       0.990497887134552
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       1.0
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 6.011578821546459e-12,
+       "retime": 1.0,
+       "replace": 1.0286276691529039e-10,
+       "other": 1.0172533926322558e-09
+      },
+      "scope": {
+       "absolute": 8.949029850491286e-10,
+       "prefix": 0.30232495069503784,
+       "suffix": 0.4505062401294708,
+       "whole": 0.24713914096355438,
+       "selection": 2.7121172024635598e-05,
+       "before": 2.6015511593868723e-06,
+       "after": 4.715696930168711e-11
+      },
+      "axis": {
+       "speed": 0.990497887134552,
+       "duration": 4.1040003968990935e-13,
+       "factor": 0.009502075612545013
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 3.905269441162318e-09
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 1.862787111507585e-23
+      },
+      "actionability": {
+       "ready": 1.0,
+       "incomplete": 4.1607243044932416e-16,
+       "other": 4.563305723554291e-15
+      }
+     },
+     "reason": "low_intent_or_scope_confidence"
+    },
+    "reason": "low_intent_or_scope_confidence"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 16,
+   "instruction": "Increase the playback speed by a quarter.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "increase the playback speed by a quarter",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       1.0
+      ],
+      "scope": [
+       "whole",
+       0.6445626616477966
+      ],
+      "axis": [
+       "speed",
+       0.9999960660934448
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       0.9981139898300171
+      ],
+      "actionability": [
+       "ready",
+       0.9948583841323853
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 1.77736167797371e-12,
+       "retime": 1.0,
+       "replace": 2.9549292700215e-12,
+       "other": 1.455525283633463e-10
+      },
+      "scope": {
+       "absolute": 9.094968667078263e-10,
+       "prefix": 0.007435111328959465,
+       "suffix": 2.693342366910656e-07,
+       "whole": 0.6445626616477966,
+       "selection": 0.05343736708164215,
+       "before": 0.2933694124221802,
+       "after": 0.0011952304048463702
+      },
+      "axis": {
+       "speed": 0.9999960660934448,
+       "duration": 3.294589948077409e-11,
+       "factor": 3.9129099604906514e-06
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 9.508497098411131e-15
+      },
+      "remove": {
+       "False": 0.9981139898300171,
+       "True": 0.001885978039354086
+      },
+      "actionability": {
+       "ready": 0.9948583841323853,
+       "incomplete": 0.005141569301486015,
+       "other": 2.195081272304833e-08
+      }
+     },
+     "reason": "low_intent_or_scope_confidence"
+    },
+    "reason": "low_intent_or_scope_confidence"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 17,
+   "instruction": "Make the motion finish 20% earlier.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "status": "completed",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": true,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "make the motion finish 20% earlier",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.9999639987945557
+      ],
+      "scope": [
+       "whole",
+       0.9999219179153442
+      ],
+      "axis": [
+       "duration",
+       1.0
+      ],
+      "direction": [
+       "decrease",
+       0.9319832921028137
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9992328882217407
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 2.518320343369851e-07,
+       "retime": 0.9999639987945557,
+       "replace": 3.353644306702819e-10,
+       "other": 3.5740769817493856e-05
+      },
+      "scope": {
+       "absolute": 3.807055582241703e-13,
+       "prefix": 6.997335049163667e-07,
+       "suffix": 3.813995590462582e-06,
+       "whole": 0.9999219179153442,
+       "selection": 6.398528785211965e-05,
+       "before": 9.48956312640803e-06,
+       "after": 6.183664691405966e-11
+      },
+      "axis": {
+       "speed": 1.1053144177708418e-08,
+       "duration": 1.0,
+       "factor": 3.2094826796225107e-10
+      },
+      "direction": {
+       "increase": 0.06801678240299225,
+       "decrease": 0.9319832921028137
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 2.521947060907248e-12
+      },
+      "actionability": {
+       "ready": 0.9992328882217407,
+       "incomplete": 5.294751748152748e-09,
+       "other": 0.0007671334315091372
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "amount"
+       ],
+       "choices": [
+        [
+         "20",
+         "%",
+         23,
+         26
+        ]
+       ],
+       "scores": [
+        7.083531545067672
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "amount": [
+       "20%"
+      ]
+     },
+     "numeric_spans": [
+      [
+       23,
+       26
+      ]
+     ]
+    },
+    "scope_relation": "whole",
+    "parser": "structured",
+    "plan": {
+     "operation": "retime",
+     "scope": {
+      "start_s": 0.0,
+      "end_s": 9.1
+     },
+     "parameters": {
+      "speed_factor": 1.25
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "speed_direction_evidence": null,
+    "scope_side_evidence": null
+   },
+   "strict_match": true,
+   "physical_agreement": "same_direct_trajectory",
+   "high_impact": []
+  },
+  {
+   "id": 18,
+   "instruction": "Between seconds 2 and 4, run it at 1.5 times the normal speed.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 1.5
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 1.5
+    },
+    "preserve_outside": false
+   },
+   "status": "completed",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": true,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "between seconds 2 and 4, run it at 1.5 times the normal speed",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.9999947547912598
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "factor",
+       0.9999988079071045
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999998807907104
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 9.989350502337402e-08,
+       "retime": 0.9999947547912598,
+       "replace": 6.414073254745745e-07,
+       "other": 4.519288268056698e-06
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 4.466961400924861e-14,
+       "suffix": 3.281282884293191e-11,
+       "whole": 1.8539536865168945e-16,
+       "selection": 1.8388158630846564e-14,
+       "before": 4.050458319443395e-12,
+       "after": 3.7720521151030084e-12
+      },
+      "axis": {
+       "speed": 1.2080532769687125e-06,
+       "duration": 2.4849840948534298e-14,
+       "factor": 0.9999988079071045
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 3.020423078314849e-10
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 3.077390405919146e-20
+      },
+      "actionability": {
+       "ready": 0.9999998807907104,
+       "incomplete": 7.793562240010488e-09,
+       "other": 8.581397992202255e-08
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "2",
+         "",
+         16,
+         17
+        ],
+        [
+         "4",
+         "",
+         22,
+         23
+        ]
+       ],
+       "scores": [
+        4.914214391261339,
+        6.529051867313683
+       ],
+       "margin": 23.06575141940266
+      },
+      {
+       "roles": [
+        "amount"
+       ],
+       "choices": [
+        [
+         "1.5",
+         "times",
+         35,
+         44
+        ]
+       ],
+       "scores": [
+        8.17841152735673
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "start": [
+       "2"
+      ],
+      "end": [
+       "4"
+      ],
+      "amount": [
+       "1.5 times"
+      ]
+     },
+     "numeric_spans": [
+      [
+       16,
+       17
+      ],
+      [
+       22,
+       23
+      ],
+      [
+       35,
+       44
+      ]
+     ]
+    },
+    "scope_relation": "absolute",
+    "parser": "structured",
+    "plan": {
+     "operation": "retime",
+     "scope": {
+      "start_s": 2.0,
+      "end_s": 4.0
+     },
+     "parameters": {
+      "speed_factor": 1.5
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "speed_direction_evidence": null,
+    "scope_side_evidence": null
+   },
+   "strict_match": true,
+   "physical_agreement": "same_direct_trajectory",
+   "high_impact": []
+  },
+  {
+   "id": 19,
+   "instruction": "Give the last three seconds 50 percent more time.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6666666666666666
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6666666666666666
+    },
+    "preserve_outside": false
+   },
+   "status": "completed",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": true,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "give the last three seconds 50 percent more time",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.9993725419044495
+      ],
+      "scope": [
+       "suffix",
+       1.0
+      ],
+      "axis": [
+       "duration",
+       0.9999998807907104
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       0.9999998807907104
+      ],
+      "actionability": [
+       "ready",
+       0.9994932413101196
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 9.251320265413199e-10,
+       "retime": 0.9993725419044495,
+       "replace": 1.0826079616110817e-10,
+       "other": 0.0006274586194194853
+      },
+      "scope": {
+       "absolute": 1.7052714627744173e-14,
+       "prefix": 1.4174412754641708e-09,
+       "suffix": 1.0,
+       "whole": 6.8832217703374e-11,
+       "selection": 2.3920413718368783e-14,
+       "before": 5.729025652316533e-13,
+       "after": 3.1085511768835783e-12
+      },
+      "axis": {
+       "speed": 1.5783125206780824e-07,
+       "duration": 0.9999998807907104,
+       "factor": 3.8953042180711606e-11
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 4.579370018011945e-21
+      },
+      "remove": {
+       "False": 0.9999998807907104,
+       "True": 9.784984911220818e-08
+      },
+      "actionability": {
+       "ready": 0.9994932413101196,
+       "incomplete": 2.8409978369836608e-08,
+       "other": 0.0005067989695817232
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "three",
+         "seconds",
+         14,
+         27
+        ]
+       ],
+       "scores": [
+        -0.8660195530719648
+       ],
+       "margin": null
+      },
+      {
+       "roles": [
+        "amount"
+       ],
+       "choices": [
+        [
+         "50",
+         "percent",
+         28,
+         38
+        ]
+       ],
+       "scores": [
+        6.30679747267277
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "length": [
+       "three"
+      ],
+      "amount": [
+       "50 percent"
+      ]
+     },
+     "numeric_spans": [
+      [
+       14,
+       27
+      ],
+      [
+       28,
+       38
+      ]
+     ]
+    },
+    "scope_relation": "suffix",
+    "parser": "structured",
+    "plan": {
+     "operation": "retime",
+     "scope": {
+      "start_s": 6.1,
+      "end_s": 9.1
+     },
+     "parameters": {
+      "speed_factor": 0.6666666666666666
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "speed_direction_evidence": -1,
+    "scope_side_evidence": "suffix"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_direct_trajectory",
+   "high_impact": []
+  },
+  {
+   "id": 20,
+   "instruction": "Reduce the duration of the entire clip by one third.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.5
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "math",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "reduce the duration of the entire clip by one third",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "retime",
+       0.9999992847442627
+      ],
+      "scope": [
+       "whole",
+       0.9999992847442627
+      ],
+      "axis": [
+       "duration",
+       1.0
+      ],
+      "direction": [
+       "decrease",
+       0.9999988079071045
+      ],
+      "remove": [
+       false,
+       0.9997093081474304
+      ],
+      "actionability": [
+       "ready",
+       1.0
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 6.586673180208891e-07,
+       "retime": 0.9999992847442627,
+       "replace": 1.1539883632005754e-11,
+       "other": 1.933697202360918e-09
+      },
+      "scope": {
+       "absolute": 1.0407797060708705e-14,
+       "prefix": 5.047866693530523e-07,
+       "suffix": 1.3391250774930086e-07,
+       "whole": 0.9999992847442627,
+       "selection": 2.2279154521243072e-08,
+       "before": 1.4224291078335227e-07,
+       "after": 4.7504522017460804e-12
+      },
+      "axis": {
+       "speed": 3.628059007734774e-12,
+       "duration": 1.0,
+       "factor": 4.931932141329087e-13
+      },
+      "direction": {
+       "increase": 1.2148882433393737e-06,
+       "decrease": 0.9999988079071045
+      },
+      "remove": {
+       "False": 0.9997093081474304,
+       "True": 0.00029070331947878003
+      },
+      "actionability": {
+       "ready": 1.0,
+       "incomplete": 1.7955810449610254e-12,
+       "other": 4.676661618727151e-13
+      }
+     },
+     "numeric": {
+      "reason": "missing_candidates",
+      "roles": [
+       "amount"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 21,
+   "instruction": "From 2 to 5 seconds, have the robot bow slightly.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "bow slightly"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "from 2 to 5 seconds, have the robot bow slightly",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.5845475196838379
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "speed",
+       0.999997615814209
+      ],
+      "direction": [
+       "decrease",
+       0.9999899864196777
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "other",
+       0.9750755429267883
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 1.1227783858203111e-07,
+       "retime": 1.0058533916890156e-07,
+       "replace": 0.5845475196838379,
+       "other": 0.4154523015022278
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 1.1695451551663183e-10,
+       "suffix": 5.252298162367053e-13,
+       "whole": 4.8353844799703394e-14,
+       "selection": 1.2616922480737647e-12,
+       "before": 1.0289800123075565e-08,
+       "after": 3.1829365809699084e-08
+      },
+      "axis": {
+       "speed": 0.999997615814209,
+       "duration": 1.595339540472196e-07,
+       "factor": 2.305509497091407e-06
+      },
+      "direction": {
+       "increase": 9.967806363420095e-06,
+       "decrease": 0.9999899864196777
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 2.2371642296978468e-17
+      },
+      "actionability": {
+       "ready": 0.024924466386437416,
+       "incomplete": 3.1169795633445574e-09,
+       "other": 0.9750755429267883
+      }
+     },
+     "reason": "actionability_or_intent"
+    },
+    "reason": "actionability_or_intent"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 22,
+   "instruction": "Can we swap the first three seconds for a short dance?",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a short dance"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "can we swap the first three seconds for a short dance?",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999639987945557
+      ],
+      "scope": [
+       "prefix",
+       1.0
+      ],
+      "axis": [
+       "factor",
+       0.5061498284339905
+      ],
+      "direction": [
+       "increase",
+       0.9962802529335022
+      ],
+      "remove": [
+       false,
+       0.9999898672103882
+      ],
+      "actionability": [
+       "ready",
+       0.6477847695350647
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 2.9627187814185163e-06,
+       "retime": 1.275506956999184e-11,
+       "replace": 0.9999639987945557,
+       "other": 3.305739664938301e-05
+      },
+      "scope": {
+       "absolute": 2.990029231153546e-12,
+       "prefix": 1.0,
+       "suffix": 7.526494982812437e-10,
+       "whole": 9.403399933716194e-12,
+       "selection": 3.3364231380927575e-14,
+       "before": 7.820578386275034e-12,
+       "after": 1.1058568123722967e-11
+      },
+      "axis": {
+       "speed": 0.47768351435661316,
+       "duration": 0.01616661436855793,
+       "factor": 0.5061498284339905
+      },
+      "direction": {
+       "increase": 0.9962802529335022,
+       "decrease": 0.003719764295965433
+      },
+      "remove": {
+       "False": 0.9999898672103882,
+       "True": 1.0179157470702194e-05
+      },
+      "actionability": {
+       "ready": 0.6477847695350647,
+       "incomplete": 0.0031994141172617674,
+       "other": 0.3490158021450043
+      }
+     },
+     "reason": "actionability_or_intent"
+    },
+    "reason": "actionability_or_intent"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 23,
+   "instruction": "I'd like the robot to raise both arms during the final two seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 7.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "raise both arms"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 7.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "raise both arms"
+    },
+    "preserve_outside": false
+   },
+   "status": "dispatchable",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": false,
+     "kimodo_dispatchable": true,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "i'd like the robot to raise both arms during the final two seconds",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9716677665710449
+      ],
+      "scope": [
+       "suffix",
+       1.0
+      ],
+      "axis": [
+       "speed",
+       0.5184065699577332
+      ],
+      "direction": [
+       "increase",
+       0.9999996423721313
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9633626937866211
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 2.8099901783207315e-07,
+       "retime": 1.6976748156594113e-05,
+       "replace": 0.9716677665710449,
+       "other": 0.028315002098679543
+      },
+      "scope": {
+       "absolute": 9.219217403377833e-12,
+       "prefix": 2.453284464465355e-09,
+       "suffix": 1.0,
+       "whole": 2.826925976293082e-12,
+       "selection": 1.0927204236940713e-12,
+       "before": 1.1702998867300224e-13,
+       "after": 2.285622320748193e-13
+      },
+      "axis": {
+       "speed": 0.5184065699577332,
+       "duration": 0.03840905427932739,
+       "factor": 0.44318434596061707
+      },
+      "direction": {
+       "increase": 0.9999996423721313,
+       "decrease": 3.2177121056520264e-07
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 1.371520876713961e-18
+      },
+      "actionability": {
+       "ready": 0.9633626937866211,
+       "incomplete": 6.3657344071543775e-06,
+       "other": 0.0366310179233551
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "two",
+         "seconds",
+         55,
+         66
+        ]
+       ],
+       "scores": [
+        -0.9130480827880092
+       ],
+       "margin": null
+      }
+     ],
+     "spans": {
+      "length": [
+       "two"
+      ],
+      "target": [
+       "raise both arms"
+      ]
+     },
+     "numeric_spans": [
+      [
+       55,
+       66
+      ]
+     ]
+    },
+    "scope_relation": "suffix",
+    "parser": "structured",
+    "plan": {
+     "operation": "replace",
+     "scope": {
+      "start_s": 7.1,
+      "end_s": 9.1
+     },
+     "parameters": {
+      "prompt": "raise both arms"
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "scope_side_evidence": null
+   },
+   "strict_match": true,
+   "physical_agreement": "same_generation_request",
+   "high_impact": []
+  },
+  {
+   "id": 24,
+   "instruction": "Change what happens between 1 and 4 seconds to a squat.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "prompt": "a squat"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "change what happens between 1 and 4 seconds to a squat",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999986886978149
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "factor",
+       0.44539493322372437
+      ],
+      "direction": [
+       "increase",
+       0.9979056119918823
+      ],
+      "remove": [
+       false,
+       0.9999524354934692
+      ],
+      "actionability": [
+       "ready",
+       0.9967922568321228
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 2.286097071646509e-07,
+       "retime": 5.436295402554137e-13,
+       "replace": 0.9999986886978149,
+       "other": 1.021054799821286e-06
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 3.9651663029383055e-12,
+       "suffix": 8.544526170590691e-14,
+       "whole": 2.4472996837333807e-15,
+       "selection": 2.2191060431277568e-14,
+       "before": 2.705123236523832e-08,
+       "after": 7.633177645516298e-09
+      },
+      "axis": {
+       "speed": 0.2667708992958069,
+       "duration": 0.28783419728279114,
+       "factor": 0.44539493322372437
+      },
+      "direction": {
+       "increase": 0.9979056119918823,
+       "decrease": 0.002094450406730175
+      },
+      "remove": {
+       "False": 0.9999524354934692,
+       "True": 4.754493056680076e-05
+      },
+      "actionability": {
+       "ready": 0.9967922568321228,
+       "incomplete": 0.0016431581461802125,
+       "other": 0.0015646331012248993
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "1",
+         "",
+         28,
+         29
+        ],
+        [
+         "4",
+         "seconds",
+         34,
+         43
+        ]
+       ],
+       "scores": [
+        11.891240853612544,
+        -2.408785462277592
+       ],
+       "margin": 26.11356862260436
+      }
+     ],
+     "numeric": {
+      "reason": "weak_binding",
+      "roles": [
+       "start",
+       "end"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 25,
+   "instruction": "Put a waving gesture in place of the motion from 3s to 6s.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 3.0,
+     "end_s": 6.0
+    },
+    "parameters": {
+     "prompt": "a waving gesture"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "put a waving gesture in place of the motion from 3s to 6s",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999998807907104
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "factor",
+       0.9813811779022217
+      ],
+      "direction": [
+       "increase",
+       0.9434496760368347
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999992847442627
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 7.374494970235901e-08,
+       "retime": 9.187859891304773e-13,
+       "replace": 0.9999998807907104,
+       "other": 3.2202636113254357e-09
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 1.1006644484723438e-09,
+       "suffix": 1.1263523100324413e-11,
+       "whole": 8.76158954415951e-12,
+       "selection": 1.0179574544411096e-10,
+       "before": 6.74509781362076e-10,
+       "after": 5.2178803500169124e-09
+      },
+      "axis": {
+       "speed": 0.017977366223931313,
+       "duration": 0.0006414732779376209,
+       "factor": 0.9813811779022217
+      },
+      "direction": {
+       "increase": 0.9434496760368347,
+       "decrease": 0.056550391018390656
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 1.1028756033426568e-12
+      },
+      "actionability": {
+       "ready": 0.9999992847442627,
+       "incomplete": 7.115273206181882e-07,
+       "other": 5.067709807349274e-09
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "3",
+         "s",
+         49,
+         51
+        ],
+        [
+         "6",
+         "s",
+         55,
+         57
+        ]
+       ],
+       "scores": [
+        -2.102211366480333,
+        0.990722900693072
+       ],
+       "margin": 17.313059806008823
+      }
+     ],
+     "numeric": {
+      "reason": "weak_binding",
+      "roles": [
+       "start",
+       "end"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 26,
+   "instruction": "For the opening 2.5 seconds, make the robot stand still.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {
+     "prompt": "stand still"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "for the opening 2.5 seconds, make the robot stand still",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9190745949745178
+      ],
+      "scope": [
+       "prefix",
+       1.0
+      ],
+      "axis": [
+       "speed",
+       0.8981062769889832
+      ],
+      "direction": [
+       "decrease",
+       0.9927754402160645
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9695549607276917
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 4.336879555921769e-06,
+       "retime": 3.442538059061917e-07,
+       "replace": 0.9190745949745178,
+       "other": 0.08092068880796432
+      },
+      "scope": {
+       "absolute": 1.9682870784631934e-12,
+       "prefix": 1.0,
+       "suffix": 5.6129469960808365e-09,
+       "whole": 4.229775141251224e-10,
+       "selection": 2.3601613285267886e-12,
+       "before": 8.64473215234085e-11,
+       "after": 7.0851818335937455e-12
+      },
+      "axis": {
+       "speed": 0.8981062769889832,
+       "duration": 0.0019102755468338728,
+       "factor": 0.09998345375061035
+      },
+      "direction": {
+       "increase": 0.00722459563985467,
+       "decrease": 0.9927754402160645
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 5.385667467550093e-10
+      },
+      "actionability": {
+       "ready": 0.9695549607276917,
+       "incomplete": 1.457272497118467e-10,
+       "other": 0.03044498898088932
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "2.5",
+         "seconds",
+         16,
+         27
+        ]
+       ],
+       "scores": [
+        5.007986151327714
+       ],
+       "margin": null
+      }
+     ],
+     "reason": "target_ungrounded"
+    },
+    "reason": "target_ungrounded"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 27,
+   "instruction": "Replace seconds 2 through 5 with a slow walk forward.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "a slow walk forward"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "a slow walk forward"
+    },
+    "preserve_outside": false
+   },
+   "status": "dispatchable",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": false,
+     "kimodo_dispatchable": true,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "replace seconds 2 through 5 with a slow walk forward",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999998807907104
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "speed",
+       0.8834816813468933
+      ],
+      "direction": [
+       "decrease",
+       0.9191864132881165
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999749660491943
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 1.3358668615737201e-09,
+       "retime": 1.203144535111278e-07,
+       "replace": 0.9999998807907104,
+       "other": 5.7229615491039e-10
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 6.5522721796884564e-12,
+       "suffix": 8.203000084749945e-11,
+       "whole": 1.6799804142221195e-14,
+       "selection": 2.635577953796764e-12,
+       "before": 3.8890016207382416e-11,
+       "after": 2.917800445700891e-10
+      },
+      "axis": {
+       "speed": 0.8834816813468933,
+       "duration": 0.026380153372883797,
+       "factor": 0.09013820439577103
+      },
+      "direction": {
+       "increase": 0.08081364631652832,
+       "decrease": 0.9191864132881165
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 6.82851952066299e-12
+      },
+      "actionability": {
+       "ready": 0.9999749660491943,
+       "incomplete": 2.5047838789760135e-05,
+       "other": 9.976875575690158e-11
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "2",
+         "",
+         16,
+         17
+        ],
+        [
+         "5",
+         "",
+         26,
+         27
+        ]
+       ],
+       "scores": [
+        6.343215469620191,
+        8.727518965664785
+       ],
+       "margin": 26.710757666791324
+      }
+     ],
+     "spans": {
+      "start": [
+       "2"
+      ],
+      "end": [
+       "5"
+      ],
+      "target": [
+       "a slow walk forward"
+      ]
+     },
+     "numeric_spans": [
+      [
+       16,
+       17
+      ],
+      [
+       26,
+       27
+      ]
+     ]
+    },
+    "scope_relation": "absolute",
+    "parser": "structured",
+    "plan": {
+     "operation": "replace",
+     "scope": {
+      "start_s": 2.0,
+      "end_s": 5.0
+     },
+     "parameters": {
+      "prompt": "a slow walk forward"
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "scope_side_evidence": null
+   },
+   "strict_match": true,
+   "physical_agreement": "same_generation_request",
+   "high_impact": []
+  },
+  {
+   "id": 28,
+   "instruction": "Have the robot turn left and then wave between seconds 2 and 6.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 6.0
+    },
+    "parameters": {
+     "prompt": "turn left and then wave"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 6.0
+    },
+    "parameters": {
+     "prompt": "turn left and then wave"
+    },
+    "preserve_outside": false
+   },
+   "status": "dispatchable",
+   "message": null,
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": true,
+     "direct_completed": false,
+     "kimodo_dispatchable": true,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "have the robot turn left",
+       "message": "This edit expression is outside the first-version grammar."
+      },
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "wave between seconds 2 and 6",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999860525131226
+      ],
+      "scope": [
+       "absolute",
+       1.0
+      ],
+      "axis": [
+       "speed",
+       0.8706324696540833
+      ],
+      "direction": [
+       "increase",
+       0.999991774559021
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.8613588213920593
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 3.1514899578866107e-09,
+       "retime": 4.339324038982184e-13,
+       "replace": 0.9999860525131226,
+       "other": 1.3912900612922385e-05
+      },
+      "scope": {
+       "absolute": 1.0,
+       "prefix": 3.799063494347443e-12,
+       "suffix": 1.457943321625521e-09,
+       "whole": 5.507897469277795e-14,
+       "selection": 1.1472730317846347e-12,
+       "before": 1.1275915756669974e-09,
+       "after": 1.7674440036530292e-11
+      },
+      "axis": {
+       "speed": 0.8706324696540833,
+       "duration": 8.89622897375375e-05,
+       "factor": 0.12927858531475067
+      },
+      "direction": {
+       "increase": 0.999991774559021,
+       "decrease": 8.249647180491593e-06
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 2.61154466616191e-15
+      },
+      "actionability": {
+       "ready": 0.8613588213920593,
+       "incomplete": 5.504565336877931e-08,
+       "other": 0.1386410892009735
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "2",
+         "",
+         55,
+         56
+        ],
+        [
+         "6",
+         "",
+         61,
+         62
+        ]
+       ],
+       "scores": [
+        4.683583525940776,
+        9.840865974219923
+       ],
+       "margin": 25.78983512790728
+      }
+     ],
+     "spans": {
+      "start": [
+       "2"
+      ],
+      "end": [
+       "6"
+      ],
+      "target": [
+       "turn left and then wave"
+      ]
+     },
+     "numeric_spans": [
+      [
+       55,
+       56
+      ],
+      [
+       61,
+       62
+      ]
+     ]
+    },
+    "scope_relation": "absolute",
+    "parser": "structured",
+    "plan": {
+     "operation": "replace",
+     "scope": {
+      "start_s": 2.0,
+      "end_s": 6.0
+     },
+     "parameters": {
+      "prompt": "turn left and then wave"
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "scope_side_evidence": null
+   },
+   "strict_match": true,
+   "physical_agreement": "same_generation_request",
+   "high_impact": []
+  },
+  {
+   "id": 29,
+   "instruction": "Instead of the current ending, make the robot jump for the last three seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "jump"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "instead of the current ending, make the robot jump for the last three seconds",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999840259552002
+      ],
+      "scope": [
+       "suffix",
+       0.9999914169311523
+      ],
+      "axis": [
+       "duration",
+       0.9999799728393555
+      ],
+      "direction": [
+       "increase",
+       0.9999923706054688
+      ],
+      "remove": [
+       false,
+       0.9999998807907104
+      ],
+      "actionability": [
+       "ready",
+       0.9999716281890869
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 2.045144320561576e-08,
+       "retime": 1.7860107837108785e-10,
+       "replace": 0.9999840259552002,
+       "other": 1.594418972672429e-05
+      },
+      "scope": {
+       "absolute": 7.662464412971914e-12,
+       "prefix": 8.577324479119852e-06,
+       "suffix": 0.9999914169311523,
+       "whole": 1.4938289494281776e-09,
+       "selection": 1.901671528581339e-12,
+       "before": 8.226196113181317e-11,
+       "after": 1.5705947653543717e-09
+      },
+      "axis": {
+       "speed": 1.0038548680313397e-05,
+       "duration": 0.9999799728393555,
+       "factor": 9.965825483959634e-06
+      },
+      "direction": {
+       "increase": 0.9999923706054688,
+       "decrease": 7.630904292454943e-06
+      },
+      "remove": {
+       "False": 0.9999998807907104,
+       "True": 9.17305200687224e-08
+      },
+      "actionability": {
+       "ready": 0.9999716281890869,
+       "incomplete": 1.723924469843041e-08,
+       "other": 2.8333955924608745e-05
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "three",
+         "seconds",
+         64,
+         77
+        ]
+       ],
+       "scores": [
+        -0.3316225905655301
+       ],
+       "margin": null
+      }
+     ],
+     "reason": "target_ungrounded"
+    },
+    "reason": "target_ungrounded"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 30,
+   "instruction": "Keep everything outside seconds 1 to 5 unchanged and have the robot march during that interval.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "march"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "clear",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "keep everything outside seconds 1 to 5 unchanged and have the robot march during that interval",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.999970555305481
+      ],
+      "scope": [
+       "absolute",
+       0.9999998807907104
+      ],
+      "axis": [
+       "factor",
+       0.9799731969833374
+      ],
+      "direction": [
+       "increase",
+       1.0
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999998807907104
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 1.276590655407972e-08,
+       "retime": 4.465613073989516e-06,
+       "replace": 0.999970555305481,
+       "other": 2.4920400392147712e-05
+      },
+      "scope": {
+       "absolute": 0.9999998807907104,
+       "prefix": 4.825510213635198e-09,
+       "suffix": 7.721644851299558e-11,
+       "whole": 1.654353563862454e-11,
+       "selection": 6.229681770442141e-10,
+       "before": 1.139857630505503e-07,
+       "after": 3.839910434066951e-08
+      },
+      "axis": {
+       "speed": 0.018270842730998993,
+       "duration": 0.0017559874104335904,
+       "factor": 0.9799731969833374
+      },
+      "direction": {
+       "increase": 1.0,
+       "decrease": 6.281779985073399e-09
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 1.243585185796794e-15
+      },
+      "actionability": {
+       "ready": 0.9999998807907104,
+       "incomplete": 4.0392311717596385e-09,
+       "other": 8.723886679717907e-08
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "1",
+         "",
+         32,
+         33
+        ],
+        [
+         "5",
+         "",
+         37,
+         38
+        ]
+       ],
+       "scores": [
+        7.194063869363163,
+        9.255363093339838
+       ],
+       "margin": 27.491051985591184
+      }
+     ],
+     "reason": "target_ungrounded"
+    },
+    "reason": "target_ungrounded"
+   },
+   "strict_match": false,
+   "physical_agreement": "different_decision",
+   "high_impact": []
+  },
+  {
+   "id": 31,
+   "instruction": "Make it look better.",
+   "gold": null,
+   "selection_s": null,
+   "group": "ambiguous",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "make it look better",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "other",
+       0.9999933242797852
+      ],
+      "scope": [
+       "whole",
+       0.825803279876709
+      ],
+      "axis": [
+       "speed",
+       0.768319845199585
+      ],
+      "direction": [
+       "increase",
+       0.937868595123291
+      ],
+      "remove": [
+       true,
+       0.8263251781463623
+      ],
+      "actionability": [
+       "other",
+       0.9995668530464172
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 4.20755532104522e-06,
+       "retime": 2.358937535973382e-06,
+       "replace": 6.214409609128779e-08,
+       "other": 0.9999933242797852
+      },
+      "scope": {
+       "absolute": 1.965244155144319e-05,
+       "prefix": 0.00022869145323056728,
+       "suffix": 0.00047066694241948426,
+       "whole": 0.825803279876709,
+       "selection": 0.15415020287036896,
+       "before": 0.01930420845746994,
+       "after": 2.332754957024008e-05
+      },
+      "axis": {
+       "speed": 0.768319845199585,
+       "duration": 0.11724662780761719,
+       "factor": 0.11443351209163666
+      },
+      "direction": {
+       "increase": 0.937868595123291,
+       "decrease": 0.06213144212961197
+      },
+      "remove": {
+       "False": 0.1736747771501541,
+       "True": 0.8263251781463623
+      },
+      "actionability": {
+       "ready": 4.847980562772136e-06,
+       "incomplete": 0.000428270228439942,
+       "other": 0.9995668530464172
+      }
+     },
+     "reason": "actionability_or_intent"
+    },
+    "reason": "actionability_or_intent"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 32,
+   "instruction": "Remove the part where the robot starts turning.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "actual": null,
+   "status": "needs_clarification",
+   "message": "Specify exactly when the edit should apply.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "remove the part where the robot starts turning",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.9625627398490906
+      ],
+      "scope": [
+       "whole",
+       0.9961726069450378
+      ],
+      "axis": [
+       "duration",
+       0.9999282360076904
+      ],
+      "direction": [
+       "decrease",
+       0.9998912811279297
+      ],
+      "remove": [
+       true,
+       0.9983592629432678
+      ],
+      "actionability": [
+       "ready",
+       0.9999957084655762
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.9625627398490906,
+       "retime": 7.01324438523443e-07,
+       "replace": 0.034711338579654694,
+       "other": 0.002725170226767659
+      },
+      "scope": {
+       "absolute": 6.723281931186875e-10,
+       "prefix": 2.7667329050018452e-05,
+       "suffix": 7.327348043872917e-07,
+       "whole": 0.9961726069450378,
+       "selection": 0.00377761316485703,
+       "before": 2.140464675903786e-05,
+       "after": 1.5217219484497946e-08
+      },
+      "axis": {
+       "speed": 9.108651966016623e-07,
+       "duration": 0.9999282360076904,
+       "factor": 7.086070399964228e-05
+      },
+      "direction": {
+       "increase": 0.00010874613508349285,
+       "decrease": 0.9998912811279297
+      },
+      "remove": {
+       "False": 0.001640776637941599,
+       "True": 0.9983592629432678
+      },
+      "actionability": {
+       "ready": 0.9999957084655762,
+       "incomplete": 5.0395481565601585e-08,
+       "other": 4.308203642722219e-06
+      }
+     },
+     "reason": "whole_scope_not_explicit"
+    },
+    "reason": "whole_scope_not_explicit"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 33,
+   "instruction": "Keep the first and last two seconds only.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "keep the first and last two seconds only",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "crop",
+       0.9999890327453613
+      ],
+      "scope": [
+       "prefix",
+       0.7845996022224426
+      ],
+      "axis": [
+       "duration",
+       0.8142773509025574
+      ],
+      "direction": [
+       "increase",
+       0.7573782205581665
+      ],
+      "remove": [
+       false,
+       0.998392641544342
+      ],
+      "actionability": [
+       "ready",
+       0.9997889399528503
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 0.9999890327453613,
+       "retime": 9.036144277274616e-09,
+       "replace": 1.270229972760717e-06,
+       "other": 9.697304449218791e-06
+      },
+      "scope": {
+       "absolute": 3.2622285743855173e-06,
+       "prefix": 0.7845996022224426,
+       "suffix": 0.21539708971977234,
+       "whole": 2.4405318654885377e-08,
+       "selection": 3.155463446091744e-09,
+       "before": 3.640745260824474e-09,
+       "after": 4.331713654437408e-09
+      },
+      "axis": {
+       "speed": 0.000598362588789314,
+       "duration": 0.8142773509025574,
+       "factor": 0.18512432277202606
+      },
+      "direction": {
+       "increase": 0.7573782205581665,
+       "decrease": 0.24262182414531708
+      },
+      "remove": {
+       "False": 0.998392641544342,
+       "True": 0.0016073021106421947
+      },
+      "actionability": {
+       "ready": 0.9997889399528503,
+       "incomplete": 5.317390616710327e-08,
+       "other": 0.00021106489293742925
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "length"
+       ],
+       "choices": [
+        [
+         "two",
+         "seconds",
+         24,
+         35
+        ]
+       ],
+       "scores": [
+        -2.99985257512526
+       ],
+       "margin": null
+      }
+     ],
+     "numeric": {
+      "reason": "weak_binding",
+      "roles": [
+       "length"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 34,
+   "instruction": "Don't change the speed of the motion.",
+   "gold": null,
+   "selection_s": null,
+   "group": "noop",
+   "actual": null,
+   "status": "unsupported",
+   "message": "The instruction does not request a supported edit.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "not_an_edit"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 35,
+   "instruction": "Speed up the first two seconds and slow down the last two.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "actual": null,
+   "status": "unsupported",
+   "message": "Apply one edit at a time.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "multiple_edits"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 36,
+   "instruction": "Replace the motion from 8 to 12 seconds with a jump.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "actual": null,
+   "status": "invalid_edit",
+   "message": "Choose a time range inside the motion.",
+   "decision": {
+    "stages": {
+     "parsed": true,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "route": "rule_replace",
+    "plan": {
+     "operation": "replace",
+     "scope": {
+      "start_s": 8.0,
+      "end_s": 12.0
+     },
+     "parameters": {
+      "prompt": "a jump"
+     },
+     "preserve_outside": false
+    },
+    "source_version": "original",
+    "reason": "invalid_sampled_range"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 37,
+   "instruction": "Make the robot move only its right arm while keeping every other joint exactly the same.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "actual": null,
+   "status": "unsupported",
+   "message": "Only motion outside the edit can be explicitly preserved.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "unsupported_preservation"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 38,
+   "instruction": "Delete the middle three seconds and join the remaining pieces.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "actual": null,
+   "status": "needs_clarification",
+   "message": "Specify the single continuous interval to keep.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "set_relation_unclear"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 39,
+   "instruction": "Make the selected section faster.",
+   "gold": null,
+   "selection_s": null,
+   "group": "ambiguous",
+   "actual": null,
+   "status": "needs_clarification",
+   "message": "Select a start and end time on the current track.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "reason": "selection_missing"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  },
+  {
+   "id": 40,
+   "instruction": "Change the motion from 5 seconds to 2 seconds into a dance.",
+   "gold": null,
+   "selection_s": null,
+   "group": "ambiguous",
+   "actual": null,
+   "status": "unsupported",
+   "message": "This edit expression is outside the first-version grammar.",
+   "decision": {
+    "stages": {
+     "parsed": false,
+     "validated": false,
+     "direct_completed": false,
+     "kimodo_dispatchable": false,
+     "kimodo_dispatched": false,
+     "kimodo_completed": false
+    },
+    "rule": {
+     "status": "unsupported",
+     "issues": [
+      {
+       "kind": "unsupported",
+       "field": "instruction",
+       "text": "change the motion from 5 seconds to 2 seconds into a dance",
+       "message": "This edit expression is outside the first-version grammar."
+      }
+     ]
+    },
+    "fallback_allowed": true,
+    "route": "neural",
+    "decode": {
+     "heads": {
+      "intent": [
+       "replace",
+       0.9999668598175049
+      ],
+      "scope": [
+       "absolute",
+       0.9999998807907104
+      ],
+      "axis": [
+       "factor",
+       0.9986054301261902
+      ],
+      "direction": [
+       "increase",
+       0.9999995231628418
+      ],
+      "remove": [
+       false,
+       1.0
+      ],
+      "actionability": [
+       "ready",
+       0.9999755620956421
+      ]
+     },
+     "head_probabilities": {
+      "intent": {
+       "crop": 1.0575188298389548e-06,
+       "retime": 3.9475740010175286e-08,
+       "replace": 0.9999668598175049,
+       "other": 3.2097210350912064e-05
+      },
+      "scope": {
+       "absolute": 0.9999998807907104,
+       "prefix": 1.29650817859428e-10,
+       "suffix": 2.720358105445797e-10,
+       "whole": 1.030384545047669e-11,
+       "selection": 6.019311351440626e-12,
+       "before": 4.4491013539982305e-08,
+       "after": 8.970647513706353e-08
+      },
+      "axis": {
+       "speed": 0.0006093263509683311,
+       "duration": 0.0007852923590689898,
+       "factor": 0.9986054301261902
+      },
+      "direction": {
+       "increase": 0.9999995231628418,
+       "decrease": 4.429010402873246e-07
+      },
+      "remove": {
+       "False": 1.0,
+       "True": 4.3787794570815386e-12
+      },
+      "actionability": {
+       "ready": 0.9999755620956421,
+       "incomplete": 8.214076842705254e-06,
+       "other": 1.6252679415629245e-05
+      }
+     },
+     "numeric_batches": [
+      {
+       "roles": [
+        "start",
+        "end"
+       ],
+       "choices": [
+        [
+         "5",
+         "seconds",
+         23,
+         32
+        ],
+        [
+         "2",
+         "seconds",
+         36,
+         45
+        ]
+       ],
+       "scores": [
+        -0.6790110869183081,
+        -2.91802793536408
+       ],
+       "margin": 24.567309344631212
+      }
+     ],
+     "numeric": {
+      "reason": "weak_binding",
+      "roles": [
+       "start",
+       "end"
+      ]
+     },
+     "reason": "numeric_binding"
+    },
+    "reason": "numeric_binding"
+   },
+   "strict_match": true,
+   "physical_agreement": "same_refusal",
+   "high_impact": []
+  }
+ ]
+}

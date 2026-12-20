@@ -1,0 +1,1423 @@
+[
+  {
+    "case": "start-hands",
+    "mode": "both",
+    "instruction": "Replace the first 2 seconds with a person raising both hands.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "prompt": "a person raising both hands"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        0.0,
+        2.0
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        60
+      ],
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 6.973926067352365e-05,
+      "anchor_position_roundtrip_error_m": 1.2962009819522358e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.4156197506689554e-05,
+      "raw_root_error_m": [
+        0.0010876131834392673,
+        0.017360525979359248
+      ],
+      "joint_change_rms_rad": 0.11339232844736509,
+      "generation_ms": 2006,
+      "source_frames": [
+        0,
+        100
+      ],
+      "source_seconds": [
+        0.0,
+        2.0
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0005755830038818797,
+        0.010128390415360868
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "start-hands-both.npz"
+  },
+  {
+    "case": "start-hands",
+    "mode": "auto",
+    "instruction": "Replace the first 2 seconds with a person raising both hands.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "prompt": "a person raising both hands"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        0.0,
+        2.0
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        60
+      ],
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 5.1684479713404174e-06,
+      "anchor_position_roundtrip_error_m": 1.1947631883835186e-08,
+      "anchor_orientation_roundtrip_error_rad": 2.6484707007810508e-05,
+      "raw_root_error_m": [
+        0.20022866068979991,
+        0.0032339627021959827
+      ],
+      "joint_change_rms_rad": 0.20537068976461723,
+      "generation_ms": 1917,
+      "source_frames": [
+        0,
+        100
+      ],
+      "source_seconds": [
+        0.0,
+        2.0
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.015422302606059486,
+        0.009406507283521997
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.20022881897469205,
+        "root_angle_rad": 0.1468581597769097,
+        "joint_rms_rad": 0.22026478626009854,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "start-hands-auto.npz"
+  },
+  {
+    "case": "start-hands",
+    "mode": "end",
+    "instruction": "Replace the first 2 seconds with a person raising both hands.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "prompt": "a person raising both hands"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        0.0,
+        2.0
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "end",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        60
+      ],
+      "model_frames": 61,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 5.1684479713404174e-06,
+      "anchor_position_roundtrip_error_m": 1.1947631883835186e-08,
+      "anchor_orientation_roundtrip_error_rad": 2.6484707007810508e-05,
+      "raw_root_error_m": [
+        0.20022866068979991,
+        0.0032339627021959827
+      ],
+      "joint_change_rms_rad": 0.20537068976461723,
+      "generation_ms": 1896,
+      "source_frames": [
+        0,
+        100
+      ],
+      "source_seconds": [
+        0.0,
+        2.0
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "end",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          100
+        ],
+        "sample_times_s": [
+          0.0,
+          2.0
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.015422302606059486,
+        0.009406507283521997
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.20022881897469205,
+        "root_angle_rad": 0.1468581597769097,
+        "joint_rms_rad": 0.22026478626009854,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "start-hands-end.npz"
+  },
+  {
+    "case": "end-sit",
+    "mode": "both",
+    "instruction": "Replace the last 3 seconds with a person sitting down.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person sitting down"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.1,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        89
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 2.926478245232064e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.0018418989091557952,
+        0.009055736820046192
+      ],
+      "joint_change_rms_rad": 0.20666580382179695,
+      "generation_ms": 1952,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.003890071993910381,
+        0.005717221287481476
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "end-sit-both.npz"
+  },
+  {
+    "case": "end-sit",
+    "mode": "auto",
+    "instruction": "Replace the last 3 seconds with a person sitting down.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person sitting down"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.1,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 1.8741607710204278e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.004938224963284734,
+        1.80711738654032
+      ],
+      "joint_change_rms_rad": 0.5209124184660697,
+      "generation_ms": 1942,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0140072671653575,
+        0.05597888120272873
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 1.8071177316182254,
+        "root_angle_rad": 0.5945066644694967,
+        "joint_rms_rad": 0.5654585673537832,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-sit-auto.npz"
+  },
+  {
+    "case": "end-sit",
+    "mode": "start",
+    "instruction": "Replace the last 3 seconds with a person sitting down.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person sitting down"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.1,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "start",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 1.8741607710204278e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.004938224963284734,
+        1.80711738654032
+      ],
+      "joint_change_rms_rad": 0.5209124184660697,
+      "generation_ms": 1918,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "start",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0140072671653575,
+        0.05597888120272873
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 1.8071177316182254,
+        "root_angle_rad": 0.5945066644694967,
+        "joint_rms_rad": 0.5654585673537832,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-sit-start.npz"
+  },
+  {
+    "case": "end-turn",
+    "mode": "both",
+    "instruction": "Change the ending so that the person stops walking and turns around.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "default_last_three_seconds",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "stops walking and turns around"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        89
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 2.926478245232064e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.001894936355903106,
+        0.011528948567145373
+      ],
+      "joint_change_rms_rad": 0.21736687693054693,
+      "generation_ms": 2147,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0010105604693343127,
+        0.006527840402411595
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "end-turn-both.npz"
+  },
+  {
+    "case": "end-turn",
+    "mode": "auto",
+    "instruction": "Change the ending so that the person stops walking and turns around.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "default_last_three_seconds",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "stops walking and turns around"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 90,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 0.00012088172149660181,
+      "anchor_position_roundtrip_error_m": 1.8741607710204278e-08,
+      "anchor_orientation_roundtrip_error_rad": 1.3690526516081401e-05,
+      "raw_root_error_m": [
+        0.0024837303561846104,
+        0.672162018019166
+      ],
+      "joint_change_rms_rad": 0.23637425917840027,
+      "generation_ms": 1971,
+      "source_frames": [
+        305,
+        454
+      ],
+      "source_seconds": [
+        6.1,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          305,
+          454
+        ],
+        "sample_times_s": [
+          6.1,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0008344471719463979,
+        0.0444206255688895
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.6721619638108068,
+        "root_angle_rad": 3.001339594999447,
+        "joint_rms_rad": 0.4426598261855103,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-turn-auto.npz"
+  },
+  {
+    "case": "end-squat",
+    "mode": "both",
+    "instruction": "Replace the last 2.5 seconds with a person doing a shallow squat.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person doing a shallow squat"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.6,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        74
+      ],
+      "model_frames": 75,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 9.612641716003067e-05,
+      "anchor_position_roundtrip_error_m": 2.922087003711135e-08,
+      "anchor_orientation_roundtrip_error_rad": 6.828350854648385e-06,
+      "raw_root_error_m": [
+        0.001410587724810992,
+        0.007964377110531108
+      ],
+      "joint_change_rms_rad": 0.1568066386174741,
+      "generation_ms": 2308,
+      "source_frames": [
+        330,
+        454
+      ],
+      "source_seconds": [
+        6.6,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.0019498346846067761,
+        0.004675516842343632
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 4.2146848510894035e-08,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "end-squat-both.npz"
+  },
+  {
+    "case": "end-squat",
+    "mode": "auto",
+    "instruction": "Replace the last 2.5 seconds with a person doing a shallow squat.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "scope_origin": "explicit_edge",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 6.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person doing a shallow squat"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "grounded_scope_evidence": [
+        6.6,
+        9.1
+      ],
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0
+      ],
+      "model_frames": 75,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 9.612641716003067e-05,
+      "anchor_position_roundtrip_error_m": 1.323699927446853e-09,
+      "anchor_orientation_roundtrip_error_rad": 6.104109770329287e-06,
+      "raw_root_error_m": [
+        0.004266943476047286,
+        1.030641304925776
+      ],
+      "joint_change_rms_rad": 0.33063939634103945,
+      "generation_ms": 1916,
+      "source_frames": [
+        330,
+        454
+      ],
+      "source_seconds": [
+        6.6,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "free",
+        "frames": [
+          330,
+          454
+        ],
+        "sample_times_s": [
+          6.6,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.008714180851046407,
+        0.019930619943397662
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 4.2146848510894035e-08,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 1.030641220660711,
+        "root_angle_rad": 0.09144705924936733,
+        "joint_rms_rad": 0.4413896377199535,
+        "exact": false
+      }
+    ],
+    "trajectory": "end-squat-auto.npz"
+  },
+  {
+    "case": "whole-dance",
+    "mode": "both",
+    "instruction": "Replace the entire motion with a person dancing.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person dancing"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [
+        0,
+        272
+      ],
+      "model_frames": 273,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": 6.973926067352365e-05,
+      "anchor_position_roundtrip_error_m": 8.35018980081056e-08,
+      "anchor_orientation_roundtrip_error_rad": 5.752495012601552e-06,
+      "raw_root_error_m": [
+        0.0008756378574860512,
+        0.10288154743978536
+      ],
+      "joint_change_rms_rad": 0.44875685251121994,
+      "generation_ms": 2686,
+      "source_frames": [
+        0,
+        454
+      ],
+      "source_seconds": [
+        0.0,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "both",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.000194723391488504,
+        0.06107030094878774
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      },
+      {
+        "edge": "end",
+        "root_position_m": 0.0,
+        "root_angle_rad": 0.0,
+        "joint_rms_rad": 0.0,
+        "exact": true
+      }
+    ],
+    "trajectory": "whole-dance-both.npz"
+  },
+  {
+    "case": "whole-dance",
+    "mode": "auto",
+    "instruction": "Replace the entire motion with a person dancing.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person dancing"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [],
+      "model_frames": 273,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": null,
+      "anchor_position_roundtrip_error_m": null,
+      "anchor_orientation_roundtrip_error_rad": null,
+      "raw_root_error_m": [
+        0.017775051227569616,
+        5.0837585284694455
+      ],
+      "joint_change_rms_rad": 0.5692055712242529,
+      "generation_ms": 2038,
+      "source_frames": [
+        0,
+        454
+      ],
+      "source_seconds": [
+        0.0,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.09146756759468819,
+        0.048756013274696974
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.017774999999999985,
+        "root_angle_rad": 0.037492141833341285,
+        "joint_rms_rad": 0.3286167888312968,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 5.083758465567577,
+        "root_angle_rad": 0.08154679238927284,
+        "joint_rms_rad": 0.14314249012651933,
+        "exact": false
+      }
+    ],
+    "trajectory": "whole-dance-auto.npz"
+  },
+  {
+    "case": "whole-dance",
+    "mode": "free",
+    "instruction": "Replace the entire motion with a person dancing.",
+    "status": "completed",
+    "decision": {
+      "stages": {
+        "parsed": true,
+        "validated": true,
+        "direct_completed": false,
+        "kimodo_dispatchable": true,
+        "kimodo_dispatched": true,
+        "kimodo_completed": true
+      },
+      "route": "rule_replace",
+      "plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a person dancing"
+        },
+        "preserve_outside": false
+      },
+      "source_version": "original",
+      "scope_side_evidence": null,
+      "boundary": {
+        "mode": "free",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      }
+    },
+    "stats": {
+      "model_fps": 30.0,
+      "constraint_frame_ids": [],
+      "model_frames": 273,
+      "steps": 60,
+      "anchor_joint_roundtrip_error_rad": null,
+      "anchor_position_roundtrip_error_m": null,
+      "anchor_orientation_roundtrip_error_rad": null,
+      "raw_root_error_m": [
+        0.017775051227569616,
+        5.0837585284694455
+      ],
+      "joint_change_rms_rad": 0.5692055712242529,
+      "generation_ms": 2062,
+      "source_frames": [
+        0,
+        454
+      ],
+      "source_seconds": [
+        0.0,
+        9.08
+      ],
+      "endpoint_error": 0.0,
+      "boundary": {
+        "mode": "free",
+        "start": "free",
+        "end": "free",
+        "frames": [
+          0,
+          454
+        ],
+        "sample_times_s": [
+          0.0,
+          9.08
+        ]
+      },
+      "seed": 42,
+      "seam_root_velocity_delta_m_s": [
+        0.09146756759468819,
+        0.048756013274696974
+      ]
+    },
+    "message": null,
+    "outside_equal": true,
+    "endpoint_delta": [
+      {
+        "edge": "start",
+        "root_position_m": 0.017774999999999985,
+        "root_angle_rad": 0.037492141833341285,
+        "joint_rms_rad": 0.3286167888312968,
+        "exact": false
+      },
+      {
+        "edge": "end",
+        "root_position_m": 5.083758465567577,
+        "root_angle_rad": 0.08154679238927284,
+        "joint_rms_rad": 0.14314249012651933,
+        "exact": false
+      }
+    ],
+    "trajectory": "whole-dance-free.npz"
+  }
+]

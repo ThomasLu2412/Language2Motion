@@ -1,0 +1,19 @@
+mode,label,split,version,total,valid_gold,reject_gold,correct,accepted,correct_plan,incorrect_plan,missed_valid,correct_reject,rejected,high_impact,strict_only,different_trajectory_operation,different_prompt_physical_effect_unknown,parsed,validated,direct_completed,kimodo_dispatchable,kimodo_dispatched,kimodo_completed
+A,Rules only,88,T0 + E-final,88,64,24,32,8,8,0,56,24,80,0,0,0,0,8,8,6,2,0,0
+A,Rules only,77,T0 + E-final,77,59,18,30,12,12,0,47,18,65,0,0,0,0,12,12,10,2,0,0
+A,Rules only,140,T0 + E-final,140,100,40,41,1,1,0,99,40,139,0,0,0,0,1,1,0,1,0,0
+A,Rules only,216,T0 + E-final,216,162,54,54,0,0,0,162,54,216,0,0,0,0,0,0,0,0,0,0
+A,Rules only,240,T0 + E-final,240,177,63,66,3,3,0,174,63,237,0,0,0,0,3,3,0,3,0,0
+A,Rules only,all,T0 + E-final,761,562,199,223,24,24,0,538,199,737,0,0,0,0,24,24,16,8,0,0
+B,Neural path,88,T0 + E-final,88,64,24,74,51,50,1,13,24,37,0,0,0,1,56,51,38,13,0,0
+B,Neural path,77,T0 + E-final,77,59,18,62,46,44,2,13,18,31,1,0,1,1,47,46,37,9,0,0
+B,Neural path,140,T0 + E-final,140,100,40,109,72,69,3,28,40,68,1,0,2,2,77,72,53,19,0,0
+B,Neural path,216,T0 + E-final,216,162,54,156,118,105,13,47,51,98,12,0,10,1,124,118,86,32,0,0
+B,Neural path,240,T0 + E-final,240,177,63,139,118,78,40,61,61,122,21,9,20,9,118,118,87,31,0,0
+B,Neural path,all,T0 + E-final,761,562,199,540,405,346,59,162,194,356,35,9,33,14,422,405,301,104,0,0
+C,Hybrid,88,T0 + E-final,88,64,24,77,54,53,1,10,24,34,0,0,0,1,59,54,39,15,0,0
+C,Hybrid,77,T0 + E-final,77,59,18,69,53,51,2,6,18,24,1,0,1,1,54,53,42,11,0,0
+C,Hybrid,140,T0 + E-final,140,100,40,110,73,70,3,27,40,67,1,0,2,2,78,73,53,20,0,0
+C,Hybrid,216,T0 + E-final,216,162,54,156,118,105,13,47,51,98,12,0,10,1,124,118,86,32,0,0
+C,Hybrid,240,T0 + E-final,240,177,63,140,118,79,39,61,61,122,21,9,20,8,118,118,87,31,0,0
+C,Hybrid,all,T0 + E-final,761,562,199,552,416,358,58,151,194,345,35,9,33,13,433,416,307,109,0,0

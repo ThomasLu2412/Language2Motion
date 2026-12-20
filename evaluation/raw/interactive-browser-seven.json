@@ -1,0 +1,986 @@
+{
+  "browser_checks": {
+    "load_seconds": 0.37466826662421227,
+    "canvas": 1,
+    "original_play_seek_reset": true,
+    "history_and_same_playhead": true,
+    "selection_clears_on_version_switch": true,
+    "browser_version": "156.0.8078.4",
+    "browser": "Playwright headless Chromium with SwiftShader WebGL"
+  },
+  "demos": [
+    {
+      "id": "crop",
+      "instruction": "Crop from 1 to 3 seconds.",
+      "request": {
+        "instruction": "Crop from 1 to 3 seconds.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "boundary_mode": "auto"
+      },
+      "expected_plan": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1,
+          "end_s": 3
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "expected_rejection": null,
+      "initial_status": "completed",
+      "initial_decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": true,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "grounded",
+          "issues": []
+        },
+        "route": "rule",
+        "plan": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.0,
+            "end_s": 3.0
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "grounded_scope_evidence": [
+          1.0,
+          3.0
+        ],
+        "scope_side_evidence": null
+      },
+      "status": "completed",
+      "decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": true,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "grounded",
+          "issues": []
+        },
+        "route": "rule",
+        "plan": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.0,
+            "end_s": 3.0
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "grounded_scope_evidence": [
+          1.0,
+          3.0
+        ],
+        "scope_side_evidence": null
+      },
+      "stats": {},
+      "polls": [],
+      "elapsed_seconds": 0.044630492106080055,
+      "visible_status": "Edit applied · 0.9 ms processing",
+      "track": {
+        "id": "3bf3599c75934fa08e355e5b0a3abe57",
+        "label": "Crop",
+        "motion_id": "sonic-walking_quip_360_r_002__a428",
+        "number": 6,
+        "parent": "original",
+        "parent_number": 0,
+        "fps": 50.0,
+        "frames": 100,
+        "duration_s": 2.0
+      },
+      "trajectory": "crop.npz",
+      "screenshot": "crop.png"
+    },
+    {
+      "id": "retime",
+      "instruction": "Speed up by 25% from 2 to 5 seconds.",
+      "request": {
+        "instruction": "Speed up by 25% from 2 to 5 seconds.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "boundary_mode": "auto"
+      },
+      "expected_plan": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2,
+          "end_s": 5
+        },
+        "parameters": {
+          "speed_factor": 1.25
+        },
+        "preserve_outside": false
+      },
+      "expected_rejection": null,
+      "initial_status": "completed",
+      "initial_decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": true,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "grounded",
+          "issues": []
+        },
+        "route": "rule",
+        "plan": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 2.0,
+            "end_s": 5.0
+          },
+          "parameters": {
+            "speed_factor": 1.25
+          },
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "speed_direction_evidence": 1,
+        "scope_side_evidence": null
+      },
+      "status": "completed",
+      "decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": true,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "grounded",
+          "issues": []
+        },
+        "route": "rule",
+        "plan": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 2.0,
+            "end_s": 5.0
+          },
+          "parameters": {
+            "speed_factor": 1.25
+          },
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "speed_direction_evidence": 1,
+        "scope_side_evidence": null
+      },
+      "stats": {},
+      "polls": [],
+      "elapsed_seconds": 0.0686768926680088,
+      "visible_status": "Edit applied · 3.7 ms processing",
+      "track": {
+        "id": "1f3e82d52c6e405493c276b414447b09",
+        "label": "1.25× on 2–5 s",
+        "motion_id": "sonic-walking_quip_360_r_002__a428",
+        "number": 7,
+        "parent": "original",
+        "parent_number": 0,
+        "fps": 50.0,
+        "frames": 425,
+        "duration_s": 8.5
+      },
+      "trajectory": "retime.npz",
+      "screenshot": "retime.png"
+    },
+    {
+      "id": "selection",
+      "instruction": "Crop this section.",
+      "request": {
+        "instruction": "Crop this section.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "selection": {
+          "version": "original",
+          "epoch": "0a3645c897e942c09df58504a410a29a",
+          "start_s": 1.4,
+          "end_s": 3
+        },
+        "boundary_mode": "auto"
+      },
+      "expected_plan": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "expected_rejection": null,
+      "initial_status": "completed",
+      "initial_decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": true,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "grounded",
+          "issues": []
+        },
+        "route": "rule",
+        "plan": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.4,
+            "end_s": 3.0
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "scope_side_evidence": null
+      },
+      "status": "completed",
+      "decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": true,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "grounded",
+          "issues": []
+        },
+        "route": "rule",
+        "plan": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.4,
+            "end_s": 3.0
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "scope_side_evidence": null
+      },
+      "stats": {},
+      "polls": [],
+      "elapsed_seconds": 0.0819472149014473,
+      "visible_status": "Edit applied · 0.8 ms processing",
+      "track": {
+        "id": "3079a9ede7b941ef86d6abba9c5987a6",
+        "label": "Crop",
+        "motion_id": "sonic-walking_quip_360_r_002__a428",
+        "number": 8,
+        "parent": "original",
+        "parent_number": 0,
+        "fps": 50.0,
+        "frames": 80,
+        "duration_s": 1.6
+      },
+      "trajectory": "selection.npz",
+      "screenshot": "selection.png"
+    },
+    {
+      "id": "rule-replace",
+      "instruction": "Replace the motion from 2 to 5 seconds with a person walks forward with both hands raised above their head.",
+      "request": {
+        "instruction": "Replace the motion from 2 to 5 seconds with a person walks forward with both hands raised above their head.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "boundary_mode": "auto"
+      },
+      "expected_plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2,
+          "end_s": 5
+        },
+        "parameters": {
+          "prompt": "a person walks forward with both hands raised above their head"
+        },
+        "preserve_outside": false
+      },
+      "expected_rejection": null,
+      "initial_status": "pending",
+      "initial_decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": false,
+          "kimodo_dispatchable": true,
+          "kimodo_dispatched": true,
+          "kimodo_completed": false
+        },
+        "route": "rule_replace",
+        "plan": {
+          "operation": "replace",
+          "scope": {
+            "start_s": 2.0,
+            "end_s": 5.0
+          },
+          "parameters": {
+            "prompt": "a person walks forward with both hands raised above their head"
+          },
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "grounded_scope_evidence": [
+          2.0,
+          5.0
+        ],
+        "scope_side_evidence": null,
+        "boundary": {
+          "mode": "auto",
+          "start": "preserved",
+          "end": "preserved",
+          "frames": [
+            100,
+            250
+          ],
+          "sample_times_s": [
+            2.0,
+            5.0
+          ]
+        }
+      },
+      "status": "completed",
+      "decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": false,
+          "kimodo_dispatchable": true,
+          "kimodo_dispatched": true,
+          "kimodo_completed": true
+        },
+        "route": "rule_replace",
+        "plan": {
+          "operation": "replace",
+          "scope": {
+            "start_s": 2.0,
+            "end_s": 5.0
+          },
+          "parameters": {
+            "prompt": "a person walks forward with both hands raised above their head"
+          },
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "grounded_scope_evidence": [
+          2.0,
+          5.0
+        ],
+        "scope_side_evidence": null,
+        "boundary": {
+          "mode": "auto",
+          "start": "preserved",
+          "end": "preserved",
+          "frames": [
+            100,
+            250
+          ],
+          "sample_times_s": [
+            2.0,
+            5.0
+          ]
+        }
+      },
+      "stats": {
+        "model_fps": 30.0,
+        "constraint_frame_ids": [
+          0,
+          90
+        ],
+        "model_frames": 91,
+        "steps": 60,
+        "anchor_joint_roundtrip_error_rad": 0.0005090026493072553,
+        "anchor_position_roundtrip_error_m": 4.626086360496778e-08,
+        "anchor_orientation_roundtrip_error_rad": 9.639571503513382e-05,
+        "raw_root_error_m": [
+          0.005260530544282339,
+          0.06077491012784425
+        ],
+        "joint_change_rms_rad": 0.5302956909720039,
+        "generation_ms": 2471,
+        "source_frames": [
+          100,
+          250
+        ],
+        "source_seconds": [
+          2.0,
+          5.0
+        ],
+        "endpoint_error": 0.0,
+        "boundary": {
+          "mode": "auto",
+          "start": "preserved",
+          "end": "preserved",
+          "frames": [
+            100,
+            250
+          ],
+          "sample_times_s": [
+            2.0,
+            5.0
+          ]
+        },
+        "seed": 42,
+        "seam_root_velocity_delta_m_s": [
+          0.007423325766809329,
+          0.046183834745278485
+        ]
+      },
+      "polls": [
+        "pending",
+        "pending",
+        "pending",
+        "completed"
+      ],
+      "elapsed_seconds": 3.0869393441826105,
+      "visible_status": "Edit applied · 2.5 s processing",
+      "boundary": {
+        "mode": "auto",
+        "start": "preserved",
+        "end": "preserved",
+        "frames": [
+          100,
+          250
+        ],
+        "sample_times_s": [
+          2.0,
+          5.0
+        ]
+      },
+      "track": {
+        "id": "618259ab2c9d4ea4b6424d4d32a6053b",
+        "label": "Kimodo replacement",
+        "motion_id": "sonic-walking_quip_360_r_002__a428",
+        "number": 9,
+        "parent": "original",
+        "parent_number": 0,
+        "fps": 50.0,
+        "frames": 455,
+        "duration_s": 9.1
+      },
+      "trajectory": "rule-replace.npz",
+      "screenshot": "rule-replace.png"
+    },
+    {
+      "id": "neural-replace",
+      "instruction": "Have the initial 3.35 seconds become raising both hands to shoulder height and holding them there.",
+      "request": {
+        "instruction": "Have the initial 3.35 seconds become raising both hands to shoulder height and holding them there.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "boundary_mode": "auto"
+      },
+      "expected_plan": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0,
+          "end_s": 3.35
+        },
+        "parameters": {
+          "prompt": "raising both hands to shoulder height and holding them there"
+        },
+        "preserve_outside": false
+      },
+      "expected_rejection": null,
+      "initial_status": "pending",
+      "initial_decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": false,
+          "kimodo_dispatchable": true,
+          "kimodo_dispatched": true,
+          "kimodo_completed": false
+        },
+        "rule": {
+          "status": "unsupported",
+          "issues": [
+            {
+              "kind": "unsupported",
+              "field": "instruction",
+              "text": "have the initial 3.35 seconds become raising both hands to shoulder height and holding them there",
+              "message": "This edit expression is outside the first-version grammar."
+            }
+          ]
+        },
+        "fallback_allowed": true,
+        "route": "neural",
+        "decode": {
+          "heads": {
+            "intent": [
+              "replace",
+              0.9999991655349731
+            ],
+            "scope": [
+              "prefix",
+              0.9999990463256836
+            ],
+            "axis": [
+              "speed",
+              0.99943608045578
+            ],
+            "direction": [
+              "increase",
+              1.0
+            ],
+            "remove": [
+              false,
+              1.0
+            ],
+            "actionability": [
+              "ready",
+              0.9999833106994629
+            ]
+          },
+          "head_probabilities": {
+            "intent": {
+              "crop": 8.69937955005895e-10,
+              "retime": 2.1946567759184403e-14,
+              "replace": 0.9999991655349731,
+              "other": 8.038137480070873e-07
+            },
+            "scope": {
+              "absolute": 3.280832494567676e-09,
+              "prefix": 0.9999990463256836,
+              "suffix": 1.6882191200551233e-09,
+              "whole": 2.2940158217465978e-08,
+              "selection": 1.7450759587367415e-11,
+              "before": 8.97956397238886e-07,
+              "after": 6.593037227276e-11
+            },
+            "axis": {
+              "speed": 0.99943608045578,
+              "duration": 1.4630257894054921e-08,
+              "factor": 0.0005638956790789962
+            },
+            "direction": {
+              "increase": 1.0,
+              "decrease": 2.1861440947985346e-14
+            },
+            "remove": {
+              "False": 1.0,
+              "True": 5.609700665142395e-14
+            },
+            "actionability": {
+              "ready": 0.9999833106994629,
+              "incomplete": 4.185241563037234e-12,
+              "other": 1.670722122071311e-05
+            }
+          },
+          "numeric_batches": [
+            {
+              "roles": [
+                "length"
+              ],
+              "choices": [
+                [
+                  "3.35",
+                  "seconds",
+                  17,
+                  29
+                ]
+              ],
+              "scores": [
+                1.7598396946699495
+              ],
+              "margin": null
+            }
+          ],
+          "spans": {
+            "length": [
+              "3.35"
+            ],
+            "target": [
+              "raising both hands to shoulder height and holding them there"
+            ]
+          },
+          "numeric_spans": [
+            [
+              17,
+              29
+            ]
+          ]
+        },
+        "scope_relation": "prefix",
+        "parser": "structured",
+        "plan": {
+          "operation": "replace",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 3.35
+          },
+          "parameters": {
+            "prompt": "raising both hands to shoulder height and holding them there"
+          },
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "scope_side_evidence": null,
+        "boundary": {
+          "mode": "auto",
+          "start": "free",
+          "end": "preserved",
+          "frames": [
+            0,
+            168
+          ],
+          "sample_times_s": [
+            0.0,
+            3.36
+          ]
+        }
+      },
+      "status": "completed",
+      "decision": {
+        "stages": {
+          "parsed": true,
+          "validated": true,
+          "direct_completed": false,
+          "kimodo_dispatchable": true,
+          "kimodo_dispatched": true,
+          "kimodo_completed": true
+        },
+        "rule": {
+          "status": "unsupported",
+          "issues": [
+            {
+              "kind": "unsupported",
+              "field": "instruction",
+              "text": "have the initial 3.35 seconds become raising both hands to shoulder height and holding them there",
+              "message": "This edit expression is outside the first-version grammar."
+            }
+          ]
+        },
+        "fallback_allowed": true,
+        "route": "neural",
+        "decode": {
+          "heads": {
+            "intent": [
+              "replace",
+              0.9999991655349731
+            ],
+            "scope": [
+              "prefix",
+              0.9999990463256836
+            ],
+            "axis": [
+              "speed",
+              0.99943608045578
+            ],
+            "direction": [
+              "increase",
+              1.0
+            ],
+            "remove": [
+              false,
+              1.0
+            ],
+            "actionability": [
+              "ready",
+              0.9999833106994629
+            ]
+          },
+          "head_probabilities": {
+            "intent": {
+              "crop": 8.69937955005895e-10,
+              "retime": 2.1946567759184403e-14,
+              "replace": 0.9999991655349731,
+              "other": 8.038137480070873e-07
+            },
+            "scope": {
+              "absolute": 3.280832494567676e-09,
+              "prefix": 0.9999990463256836,
+              "suffix": 1.6882191200551233e-09,
+              "whole": 2.2940158217465978e-08,
+              "selection": 1.7450759587367415e-11,
+              "before": 8.97956397238886e-07,
+              "after": 6.593037227276e-11
+            },
+            "axis": {
+              "speed": 0.99943608045578,
+              "duration": 1.4630257894054921e-08,
+              "factor": 0.0005638956790789962
+            },
+            "direction": {
+              "increase": 1.0,
+              "decrease": 2.1861440947985346e-14
+            },
+            "remove": {
+              "False": 1.0,
+              "True": 5.609700665142395e-14
+            },
+            "actionability": {
+              "ready": 0.9999833106994629,
+              "incomplete": 4.185241563037234e-12,
+              "other": 1.670722122071311e-05
+            }
+          },
+          "numeric_batches": [
+            {
+              "roles": [
+                "length"
+              ],
+              "choices": [
+                [
+                  "3.35",
+                  "seconds",
+                  17,
+                  29
+                ]
+              ],
+              "scores": [
+                1.7598396946699495
+              ],
+              "margin": null
+            }
+          ],
+          "spans": {
+            "length": [
+              "3.35"
+            ],
+            "target": [
+              "raising both hands to shoulder height and holding them there"
+            ]
+          },
+          "numeric_spans": [
+            [
+              17,
+              29
+            ]
+          ]
+        },
+        "scope_relation": "prefix",
+        "parser": "structured",
+        "plan": {
+          "operation": "replace",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 3.35
+          },
+          "parameters": {
+            "prompt": "raising both hands to shoulder height and holding them there"
+          },
+          "preserve_outside": false
+        },
+        "source_version": "original",
+        "scope_side_evidence": null,
+        "boundary": {
+          "mode": "auto",
+          "start": "free",
+          "end": "preserved",
+          "frames": [
+            0,
+            168
+          ],
+          "sample_times_s": [
+            0.0,
+            3.36
+          ]
+        }
+      },
+      "stats": {
+        "model_fps": 30.0,
+        "constraint_frame_ids": [
+          101
+        ],
+        "model_frames": 102,
+        "steps": 60,
+        "anchor_joint_roundtrip_error_rad": 5.689533329009122e-05,
+        "anchor_position_roundtrip_error_m": 2.7908325206382756e-08,
+        "anchor_orientation_roundtrip_error_rad": 2.6608046170382547e-05,
+        "raw_root_error_m": [
+          1.2765458171310082,
+          0.003039206620836057
+        ],
+        "joint_change_rms_rad": 0.38521081988517486,
+        "generation_ms": 2480,
+        "source_frames": [
+          0,
+          168
+        ],
+        "source_seconds": [
+          0.0,
+          3.36
+        ],
+        "endpoint_error": 0.0,
+        "boundary": {
+          "mode": "auto",
+          "start": "free",
+          "end": "preserved",
+          "frames": [
+            0,
+            168
+          ],
+          "sample_times_s": [
+            0.0,
+            3.36
+          ]
+        },
+        "seed": 42,
+        "seam_root_velocity_delta_m_s": [
+          0.06624725856327655,
+          0.012697057420825717
+        ],
+        "nlp": {
+          "operation": "replace",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 3.35
+          },
+          "parameters": {
+            "prompt": "raising both hands to shoulder height and holding them there"
+          },
+          "preserve_outside": false,
+          "parser": "structured",
+          "scope_relation": "prefix"
+        }
+      },
+      "polls": [
+        "pending",
+        "pending",
+        "pending",
+        "completed"
+      ],
+      "elapsed_seconds": 3.1547919157892466,
+      "visible_status": "Edit applied · 2.5 s processing",
+      "boundary": {
+        "mode": "auto",
+        "start": "free",
+        "end": "preserved",
+        "frames": [
+          0,
+          168
+        ],
+        "sample_times_s": [
+          0.0,
+          3.36
+        ]
+      },
+      "track": {
+        "id": "1f3ed691803a4a2b9200f0b6fbbd7604",
+        "label": "Kimodo replacement",
+        "motion_id": "sonic-walking_quip_360_r_002__a428",
+        "number": 10,
+        "parent": "original",
+        "parent_number": 0,
+        "fps": 50.0,
+        "frames": 455,
+        "duration_s": 9.1
+      },
+      "trajectory": "neural-replace.npz",
+      "screenshot": "neural-replace.png"
+    },
+    {
+      "id": "disjoint-rejection",
+      "instruction": "Export the first 2 seconds and the last 3 seconds in one clip.",
+      "request": {
+        "instruction": "Export the first 2 seconds and the last 3 seconds in one clip.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "boundary_mode": "auto"
+      },
+      "expected_plan": null,
+      "expected_rejection": "unsupported_disjoint_crop",
+      "initial_status": "unsupported",
+      "initial_decision": {
+        "stages": {
+          "parsed": false,
+          "validated": false,
+          "direct_completed": false,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "reason": "unsupported_disjoint_crop"
+      },
+      "status": "unsupported",
+      "decision": {
+        "stages": {
+          "parsed": false,
+          "validated": false,
+          "direct_completed": false,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "reason": "unsupported_disjoint_crop"
+      },
+      "stats": null,
+      "polls": [],
+      "elapsed_seconds": 0.053683411329984665,
+      "visible_status": "The requested edit cannot be represented as one continuous interval. Try a single edit with explicit times and parameters.",
+      "screenshot": "disjoint-rejection.png"
+    },
+    {
+      "id": "missing-selection",
+      "instruction": "Crop this section.",
+      "request": {
+        "instruction": "Crop this section.",
+        "motion": "sonic-walking_quip_360_r_002__a428",
+        "version": "original",
+        "boundary_mode": "auto"
+      },
+      "expected_plan": null,
+      "expected_rejection": "selection_missing",
+      "initial_status": "needs_clarification",
+      "initial_decision": {
+        "stages": {
+          "parsed": false,
+          "validated": false,
+          "direct_completed": false,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "reason": "selection_missing"
+      },
+      "status": "needs_clarification",
+      "decision": {
+        "stages": {
+          "parsed": false,
+          "validated": false,
+          "direct_completed": false,
+          "kimodo_dispatchable": false,
+          "kimodo_dispatched": false,
+          "kimodo_completed": false
+        },
+        "reason": "selection_missing"
+      },
+      "stats": null,
+      "polls": [],
+      "elapsed_seconds": 0.043480103835463524,
+      "visible_status": "Select a start and end time on the current track. Try a single edit with explicit times and parameters.",
+      "screenshot": "missing-selection.png"
+    }
+  ],
+  "page_errors": [],
+  "http_errors": []
+}

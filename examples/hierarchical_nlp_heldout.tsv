@@ -1,0 +1,78 @@
+# group	intent	scope	change	command and gold spans
+canonical	crop	absolute		Crop from [start:1.4] to [end:3] seconds.
+canonical	crop	absolute		Cut between [start:2] and [end:4] seconds.
+canonical	crop	selection		Extract the current selection.
+canonical	retime	absolute	speed_down	Slow down by [amount:20%] from [start:2] to [end:4] seconds.
+canonical	retime	absolute	speed_up	Speed up by [amount:30%] from [start:4] to [end:5] seconds.
+canonical	retime	absolute	factor	Set playback speed to [amount:0.8x] between [start:1.4] and [end:3] seconds.
+canonical	retime	whole	longer	Make this clip [amount:20%] longer.
+canonical	retime	selection	shorter	Make the current selection [amount:25%] shorter.
+canonical	replace	absolute		Replace the motion from [start:2] to [end:5] seconds with [target:a person walks forward with both hands raised above their head].
+canonical	replace	absolute		Replace the segment between [start:1] and [end:3] seconds with [target:a brief wave].
+canonical	retime	absolute	speed_down	Reduce the speed by [amount:15 percent] from [start:0.5] to [end:3.5] seconds.
+canonical	retime	whole	factor	Play this clip at [amount:1.2x].
+paraphrase	crop	prefix		All I need for the export is the opening [length:two] seconds.
+paraphrase	crop	suffix		Just the tail, please. Retain the final [length:three] seconds.
+paraphrase	crop	absolute		The excerpt I need starts at [start:1.5] seconds and ends at [end:4.25] seconds.
+paraphrase	crop	absolute		Ditch everything except the part from [start:two] to [end:five] seconds.
+paraphrase	crop	absolute		I only want the interval spanning [start:3.2] through [end:6.4] seconds.
+paraphrase	crop	prefix		The recording only needs its opening [length:four and a half] seconds.
+paraphrase	crop	suffix		Can I get a clip of the trailing [length:one and a half] seconds only?
+paraphrase	crop	before		Discard what comes after [length:5.6] seconds.
+paraphrase	crop	after		Drop the beginning and retain the material after [length:4] seconds.
+paraphrase	crop	selection		Export nothing but the highlighted part.
+paraphrase	crop	prefix		Retain the opening [length:1.75] seconds and discard the remainder.
+paraphrase	crop	absolute		Only the bit between [start:0.75] and [end:2.75] seconds belongs in the new clip.
+paraphrase	retime	prefix	longer	Let the first [length:two] seconds breathe for [amount:25 percent] more time.
+paraphrase	retime	suffix	longer	I need the final [length:two and a half] seconds to last [amount:40%] longer.
+paraphrase	retime	absolute	longer	From [start:0.7] to [end:3.7] seconds, bump up the time spent there by [amount:35%].
+paraphrase	retime	prefix	longer	During the opening [length:three] seconds, increase how long it runs by [amount:twenty-five percent].
+paraphrase	retime	absolute	shorter	Shave [amount:18%] off how long the bit between [start:2] and [end:6] seconds lasts.
+paraphrase	retime	suffix	shorter	For the final [length:three] seconds, knock [amount:25%] off the time the segment takes.
+paraphrase	retime	prefix	shorter	The opening [length:2.75] seconds ought to take [amount:12 percent] less time.
+paraphrase	retime	absolute	speed_down	Between [start:1.1] and [end:2.6] seconds, dial the playback rate back by [amount:25%].
+paraphrase	retime	absolute	speed_up	Bump the playback rate up [amount:20 percent] between [start:1.7] and [end:5.4] seconds.
+paraphrase	retime	prefix	speed_down	Ease off the speed by [amount:18%] in the opening [length:two and a half] seconds.
+paraphrase	retime	suffix	speed_up	The closing [length:2.25] seconds should move [amount:15%] quicker.
+paraphrase	retime	whole	speed_down	Across the entire clip, show the action [amount:30 percent] more slowly.
+paraphrase	retime	whole	longer	The whole piece should take [amount:twenty percent] more time to play.
+paraphrase	retime	selection	speed_up	I want the marked portion to run [amount:15%] quicker.
+paraphrase	retime	absolute	factor	For the portion between [start:2.2] and [end:3.8] seconds, aim for playback at [amount:1.35x].
+paraphrase	retime	suffix	factor	Run the trailing [length:two] seconds at [amount:0.75 times] the original rate.
+paraphrase	retime	prefix	factor	Use [amount:1.25x] rate on the opening [length:3.25] seconds.
+paraphrase	retime	after	speed_up	Beyond [length:3.4] seconds, push up the playback speed by [amount:15%].
+paraphrase	retime	before	longer	Stretch the part before [length:2.2] seconds so it takes [amount:10%] more time.
+paraphrase	retime	prefix	longer	I need [amount:25%] extra time in the opening [length:three] seconds. Leave [keep:everything outside that opening] alone.
+paraphrase	retime	absolute	speed_down	The movement from [start:2.5] to [end:4.75] seconds needs a [amount:20%] drop in speed. Keep [keep:the rest of the motion] as it was.
+paraphrase	retime	absolute	shorter	Could the span between [start:3] and [end:6.5] seconds finish [amount:20%] sooner?
+paraphrase	retime	prefix	speed_up	Pick up the pace by [amount:25%] through the first [length:one and a half] seconds.
+paraphrase	replace	prefix		For the opening [length:three] seconds, put in [target:a small bow] instead of the existing movement.
+paraphrase	replace	suffix		Make the ending [length:two] seconds consist of [target:a pair of side steps] instead.
+paraphrase	replace	absolute		Where the clip is between [start:1.5] and [end:4] seconds, trade the original movement for [target:a careful crouch].
+paraphrase	replace	absolute		Use [target:an exaggerated shrug] as a stand-in for what happens from [start:2.3] to [end:5.6] seconds.
+paraphrase	replace	absolute		At [start:two] through [end:five] seconds, change the action into [target:a slow pivot to the right].
+paraphrase	replace	prefix		For the first [length:2.65] seconds, have the actor perform [target:a step forward and a light bow] instead.
+paraphrase	replace	suffix		Trade the last [length:three and a half] seconds for [target:standing with its arms crossed].
+paraphrase	replace	selection		In the marked portion I'd like [target:a slow crouch followed by a rise] in place of the old movement.
+paraphrase	replace	absolute		What happens from [start:0.5] to [end:4.5] seconds should instead be [target:a sequence of two hops].
+paraphrase	replace	absolute		From [start:3] through [end:5.5] seconds, sub in [target:a left arm circling overhead] and leave [keep:the surrounding trajectory] untouched.
+paraphrase	replace	prefix		Have [target:one hand waving at shoulder height] take over the initial [length:two and a half] seconds.
+paraphrase	replace	suffix		For the ending [length:four] seconds, show [target:a turn followed by a salute] instead of the current action.
+abstain	other			Don't trim from 1.5 to 3.5 seconds.
+abstain	other			Please do not speed up the opening two seconds by 25%.
+abstain	other			The last two seconds should not be replaced with a squat.
+abstain	other			We would rather not crop the closing three seconds.
+abstain	other			Can you smooth the motion from 2 to 5 seconds?
+abstain	other			Please lift the right hand by 12 cm during the opening two seconds.
+abstain	other			Count the steps between 1 and 4 seconds.
+abstain	other			Show me the playback rate between 2 and 4 seconds.
+abstain	other			Could you slow down the first two seconds?
+abstain	other			Could you make the opening two seconds a bit longer?
+abstain	other			Please decrease the speed by 25 percent.
+abstain	other			Crop from 8 to 15 seconds.
+abstain	other			Crop from 4 to 2 seconds.
+abstain	other			Slow down by 120% from 2 to 4 seconds.
+abstain	other			Put in a bow at some point.
+abstain	other			Trim the opening half.
+abstain	other			Keep either the initial two seconds or the final three seconds.
+abstain	other			Increase speed by 20% between 1 and 3 seconds, then swap the last two seconds for a bow.

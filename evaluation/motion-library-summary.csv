@@ -1,0 +1,15 @@
+axis,category,count
+categories,Dance,6
+categories,Squat & lunge,4
+categories,Kick,2
+categories,Jump,2
+categories,Walking & turning,53
+categories,Chair & sitting,328
+categories,Table & objects,148
+categories,Other,517
+categories,Gesture,19
+categories,Running,94
+formats,converted_csv,13
+formats,sonic_npz,1160
+skipped_counts,duplicate,13
+skipped_counts,incompatible,301

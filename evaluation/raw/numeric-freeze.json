@@ -1,0 +1,885 @@
+{
+  "88": {
+    "before": {
+      "total": 88,
+      "valid_gold": 64,
+      "reject_gold": 24,
+      "correct": 77,
+      "accepted": 54,
+      "correct_plan": 53,
+      "incorrect_plan": 1,
+      "missed_valid": 10,
+      "correct_reject": 24,
+      "rejected": 34,
+      "high_impact": 0,
+      "strict_only": 0,
+      "different_trajectory_operation": 0,
+      "different_prompt_physical_effect_unknown": 1,
+      "parsed": 59,
+      "validated": 54,
+      "direct_completed": 39,
+      "kimodo_dispatchable": 15,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 88,
+      "valid_gold": 64,
+      "reject_gold": 24,
+      "correct": 77,
+      "accepted": 54,
+      "correct_plan": 53,
+      "incorrect_plan": 1,
+      "missed_valid": 10,
+      "correct_reject": 24,
+      "rejected": 34,
+      "high_impact": 0,
+      "strict_only": 0,
+      "different_trajectory_operation": 0,
+      "different_prompt_physical_effect_unknown": 1,
+      "parsed": 59,
+      "validated": 54,
+      "direct_completed": 39,
+      "kimodo_dispatchable": 15,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "77": {
+    "before": {
+      "total": 77,
+      "valid_gold": 59,
+      "reject_gold": 18,
+      "correct": 69,
+      "accepted": 53,
+      "correct_plan": 51,
+      "incorrect_plan": 2,
+      "missed_valid": 6,
+      "correct_reject": 18,
+      "rejected": 24,
+      "high_impact": 1,
+      "strict_only": 0,
+      "different_trajectory_operation": 1,
+      "different_prompt_physical_effect_unknown": 1,
+      "parsed": 54,
+      "validated": 53,
+      "direct_completed": 42,
+      "kimodo_dispatchable": 11,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 77,
+      "valid_gold": 59,
+      "reject_gold": 18,
+      "correct": 69,
+      "accepted": 53,
+      "correct_plan": 51,
+      "incorrect_plan": 2,
+      "missed_valid": 6,
+      "correct_reject": 18,
+      "rejected": 24,
+      "high_impact": 1,
+      "strict_only": 0,
+      "different_trajectory_operation": 1,
+      "different_prompt_physical_effect_unknown": 1,
+      "parsed": 54,
+      "validated": 53,
+      "direct_completed": 42,
+      "kimodo_dispatchable": 11,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "140": {
+    "before": {
+      "total": 140,
+      "valid_gold": 100,
+      "reject_gold": 40,
+      "correct": 110,
+      "accepted": 73,
+      "correct_plan": 70,
+      "incorrect_plan": 3,
+      "missed_valid": 27,
+      "correct_reject": 40,
+      "rejected": 67,
+      "high_impact": 1,
+      "strict_only": 0,
+      "different_trajectory_operation": 2,
+      "different_prompt_physical_effect_unknown": 2,
+      "parsed": 78,
+      "validated": 73,
+      "direct_completed": 53,
+      "kimodo_dispatchable": 20,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 140,
+      "valid_gold": 100,
+      "reject_gold": 40,
+      "correct": 110,
+      "accepted": 73,
+      "correct_plan": 70,
+      "incorrect_plan": 3,
+      "missed_valid": 27,
+      "correct_reject": 40,
+      "rejected": 67,
+      "high_impact": 1,
+      "strict_only": 0,
+      "different_trajectory_operation": 2,
+      "different_prompt_physical_effect_unknown": 2,
+      "parsed": 78,
+      "validated": 73,
+      "direct_completed": 53,
+      "kimodo_dispatchable": 20,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "216": {
+    "before": {
+      "total": 216,
+      "valid_gold": 162,
+      "reject_gold": 54,
+      "correct": 156,
+      "accepted": 118,
+      "correct_plan": 105,
+      "incorrect_plan": 13,
+      "missed_valid": 47,
+      "correct_reject": 51,
+      "rejected": 98,
+      "high_impact": 12,
+      "strict_only": 0,
+      "different_trajectory_operation": 10,
+      "different_prompt_physical_effect_unknown": 1,
+      "parsed": 124,
+      "validated": 118,
+      "direct_completed": 86,
+      "kimodo_dispatchable": 32,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 216,
+      "valid_gold": 162,
+      "reject_gold": 54,
+      "correct": 156,
+      "accepted": 118,
+      "correct_plan": 105,
+      "incorrect_plan": 13,
+      "missed_valid": 47,
+      "correct_reject": 51,
+      "rejected": 98,
+      "high_impact": 12,
+      "strict_only": 0,
+      "different_trajectory_operation": 10,
+      "different_prompt_physical_effect_unknown": 1,
+      "parsed": 124,
+      "validated": 118,
+      "direct_completed": 86,
+      "kimodo_dispatchable": 32,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "240": {
+    "before": {
+      "total": 240,
+      "valid_gold": 177,
+      "reject_gold": 63,
+      "correct": 140,
+      "accepted": 118,
+      "correct_plan": 79,
+      "incorrect_plan": 39,
+      "missed_valid": 61,
+      "correct_reject": 61,
+      "rejected": 122,
+      "high_impact": 21,
+      "strict_only": 9,
+      "different_trajectory_operation": 20,
+      "different_prompt_physical_effect_unknown": 8,
+      "parsed": 118,
+      "validated": 118,
+      "direct_completed": 87,
+      "kimodo_dispatchable": 31,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 240,
+      "valid_gold": 177,
+      "reject_gold": 63,
+      "correct": 140,
+      "accepted": 118,
+      "correct_plan": 79,
+      "incorrect_plan": 39,
+      "missed_valid": 61,
+      "correct_reject": 61,
+      "rejected": 122,
+      "high_impact": 21,
+      "strict_only": 9,
+      "different_trajectory_operation": 20,
+      "different_prompt_physical_effect_unknown": 8,
+      "parsed": 118,
+      "validated": 118,
+      "direct_completed": 87,
+      "kimodo_dispatchable": 31,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "40-contract": {
+    "before": {
+      "total": 40,
+      "valid_gold": 28,
+      "reject_gold": 12,
+      "correct": 30,
+      "accepted": 18,
+      "correct_plan": 18,
+      "incorrect_plan": 0,
+      "missed_valid": 10,
+      "correct_reject": 12,
+      "rejected": 22,
+      "high_impact": 0,
+      "strict_only": 0,
+      "different_trajectory_operation": 0,
+      "different_prompt_physical_effect_unknown": 0,
+      "parsed": 22,
+      "validated": 18,
+      "direct_completed": 9,
+      "kimodo_dispatchable": 9,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 40,
+      "valid_gold": 28,
+      "reject_gold": 12,
+      "correct": 32,
+      "accepted": 20,
+      "correct_plan": 20,
+      "incorrect_plan": 0,
+      "missed_valid": 8,
+      "correct_reject": 12,
+      "rejected": 20,
+      "high_impact": 0,
+      "strict_only": 0,
+      "different_trajectory_operation": 0,
+      "different_prompt_physical_effect_unknown": 0,
+      "parsed": 24,
+      "validated": 20,
+      "direct_completed": 11,
+      "kimodo_dispatchable": 9,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [
+      {
+        "id": 27,
+        "instruction": "Reduce the playback speed by 20% from 1 to 4 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.0,
+            "end_s": 4.0
+          },
+          "parameters": {
+            "speed_factor": 0.8
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.0,
+            "end_s": 4.0
+          },
+          "parameters": {
+            "speed_factor": 0.8
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 28,
+        "instruction": "Increase the playback speed by 25% from 2 to 5 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 2.0,
+            "end_s": 5.0
+          },
+          "parameters": {
+            "speed_factor": 1.25
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 2.0,
+            "end_s": 5.0
+          },
+          "parameters": {
+            "speed_factor": 1.25
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      }
+    ],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "40-review": {
+    "before": {
+      "total": 40,
+      "valid_gold": 30,
+      "reject_gold": 10,
+      "correct": 17,
+      "accepted": 8,
+      "correct_plan": 7,
+      "incorrect_plan": 1,
+      "missed_valid": 22,
+      "correct_reject": 10,
+      "rejected": 32,
+      "high_impact": 1,
+      "strict_only": 0,
+      "different_trajectory_operation": 1,
+      "different_prompt_physical_effect_unknown": 0,
+      "parsed": 11,
+      "validated": 8,
+      "direct_completed": 5,
+      "kimodo_dispatchable": 3,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 40,
+      "valid_gold": 30,
+      "reject_gold": 10,
+      "correct": 18,
+      "accepted": 8,
+      "correct_plan": 8,
+      "incorrect_plan": 0,
+      "missed_valid": 22,
+      "correct_reject": 10,
+      "rejected": 32,
+      "high_impact": 0,
+      "strict_only": 0,
+      "different_trajectory_operation": 0,
+      "different_prompt_physical_effect_unknown": 0,
+      "parsed": 11,
+      "validated": 8,
+      "direct_completed": 5,
+      "kimodo_dispatchable": 3,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [
+      {
+        "id": 2,
+        "instruction": "Cut off the first second and a half.",
+        "expected": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 9.1
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "before": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 0.5,
+            "end_s": 9.1
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "after": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 9.1
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": null,
+        "after_reason": null,
+        "new_high_impact_categories": []
+      }
+    ],
+    "new_impact": [],
+    "lost_correct": []
+  },
+  "numeric": {
+    "before": {
+      "total": 36,
+      "valid_gold": 25,
+      "reject_gold": 11,
+      "correct": 23,
+      "accepted": 16,
+      "correct_plan": 13,
+      "incorrect_plan": 3,
+      "missed_valid": 10,
+      "correct_reject": 10,
+      "rejected": 20,
+      "high_impact": 2,
+      "strict_only": 0,
+      "different_trajectory_operation": 2,
+      "different_prompt_physical_effect_unknown": 0,
+      "parsed": 17,
+      "validated": 16,
+      "direct_completed": 13,
+      "kimodo_dispatchable": 3,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "after": {
+      "total": 36,
+      "valid_gold": 25,
+      "reject_gold": 11,
+      "correct": 35,
+      "accepted": 24,
+      "correct_plan": 24,
+      "incorrect_plan": 0,
+      "missed_valid": 1,
+      "correct_reject": 11,
+      "rejected": 12,
+      "high_impact": 0,
+      "strict_only": 0,
+      "different_trajectory_operation": 1,
+      "different_prompt_physical_effect_unknown": 0,
+      "parsed": 25,
+      "validated": 24,
+      "direct_completed": 22,
+      "kimodo_dispatchable": 2,
+      "kimodo_dispatched": 0,
+      "kimodo_completed": 0
+    },
+    "changes": [
+      {
+        "id": 4,
+        "instruction": "Remove the first a second and a half.",
+        "expected": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 9.1
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "before": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 0.5,
+            "end_s": 9.1
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "after": {
+          "operation": "crop",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 9.1
+          },
+          "parameters": {},
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": null,
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 13,
+        "instruction": "Make it twice as fast throughout.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 2.0
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 2.0
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 14,
+        "instruction": "Make the motion twice as fast from 0.5 to 3.5 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.5,
+            "end_s": 3.5
+          },
+          "parameters": {
+            "speed_factor": 2.0
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.5,
+            "end_s": 3.5
+          },
+          "parameters": {
+            "speed_factor": 2.0
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 15,
+        "instruction": "Play at half speed between 2.25 and 6.5 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 2.25,
+            "end_s": 6.5
+          },
+          "parameters": {
+            "speed_factor": 0.5
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 2.25,
+            "end_s": 6.5
+          },
+          "parameters": {
+            "speed_factor": 0.5
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 16,
+        "instruction": "Retime it at half speed throughout.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 0.5
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 0.5
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "low_change_confidence",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 17,
+        "instruction": "Slow down to 80% from 1.5 to 3.75 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 3.75
+          },
+          "parameters": {
+            "speed_factor": 0.8
+          },
+          "preserve_outside": false
+        },
+        "before": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 3.75
+          },
+          "parameters": {
+            "speed_factor": 0.19999999999999996
+          },
+          "preserve_outside": false
+        },
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.5,
+            "end_s": 3.75
+          },
+          "parameters": {
+            "speed_factor": 0.8
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": null,
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 19,
+        "instruction": "Reduce the speed to 72 percent throughout.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 0.72
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 0.72
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 21,
+        "instruction": "Increase playback speed by one quarter from 1.3 to 4.8 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.3,
+            "end_s": 4.8
+          },
+          "parameters": {
+            "speed_factor": 1.25
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.3,
+            "end_s": 4.8
+          },
+          "parameters": {
+            "speed_factor": 1.25
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 22,
+        "instruction": "Reduce playback speed by a quarter from 1.3 to 4.8 seconds.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.3,
+            "end_s": 4.8
+          },
+          "parameters": {
+            "speed_factor": 0.75
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 1.3,
+            "end_s": 4.8
+          },
+          "parameters": {
+            "speed_factor": 0.75
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 23,
+        "instruction": "Reduce duration by one third throughout.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 1.5
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 1.4999999999999998
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 24,
+        "instruction": "Increase duration by a third throughout.",
+        "expected": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 0.75
+          },
+          "preserve_outside": false
+        },
+        "before": null,
+        "after": {
+          "operation": "retime",
+          "scope": {
+            "start_s": 0,
+            "end_s": 9.1
+          },
+          "parameters": {
+            "speed_factor": 0.75
+          },
+          "preserve_outside": false
+        },
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": "numeric_binding",
+        "after_reason": null,
+        "new_high_impact_categories": []
+      },
+      {
+        "id": 36,
+        "instruction": "Replace the first half a second and a half seconds with a bow.",
+        "expected": null,
+        "before": {
+          "operation": "replace",
+          "scope": {
+            "start_s": 0.0,
+            "end_s": 0.5
+          },
+          "parameters": {
+            "prompt": "a bow"
+          },
+          "preserve_outside": false
+        },
+        "after": null,
+        "before_correct": false,
+        "after_correct": true,
+        "before_reason": null,
+        "after_reason": "ambiguous_compound_time",
+        "new_high_impact_categories": []
+      }
+    ],
+    "new_impact": [],
+    "lost_correct": []
+  }
+}

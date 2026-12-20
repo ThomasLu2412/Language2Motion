@@ -1,0 +1,89 @@
+# group	intent	grounded scope	change	command with gold source spans
+canonical	crop	absolute		Extract from [start:0.5] to [end:1.75] seconds.
+canonical	crop	selection		Crop this section.
+canonical	retime	absolute	speed_up	Speed up by [amount:35%] from [start:3] to [end:6] seconds.
+canonical	retime	absolute	speed_down	Reduce the speed by [amount:30%] between [start:1.2] and [end:4.8] seconds.
+canonical	retime	whole	factor	Play this motion at [amount:1.1x].
+canonical	retime	whole	shorter	Make the whole clip [amount:25%] shorter.
+canonical	replace	absolute		Replace the motion from [start:1] to [end:4] seconds with [target:walking backward with relaxed arms].
+canonical	replace	absolute		Replace the segment from [start:5] to [end:7] seconds with [target:a short pause].
+crop	crop	prefix		For my export I just need the leading [length:two and a half] seconds of footage.
+crop	crop	suffix		The end is the part I want, approximately the final [length:1.25] seconds.
+crop	crop	absolute		Please pull a separate take spanning [start:0.35] to [end:2.85] seconds.
+crop	crop	absolute		Save the stretch that starts at [start:one and a half] and ends at [end:four] seconds on its own.
+crop	crop	before		I need the ending removed, starting at [length:6.25] seconds.
+crop	crop	after		Get rid of the opening [length:two] seconds of this take.
+crop	crop	drop_suffix		Throw out the trailing [length:2.6] seconds.
+crop	crop	before		Remove all the material after the [length:three and a half] second mark.
+crop	crop	after		Lose everything before [length:1.8] seconds.
+crop	crop	suffix		Keep the final [length:three and a half] seconds and throw away the beginning.
+crop	crop	selection		Export the marked range by itself.
+crop	crop	absolute		The cut should begin at [start:2.05] seconds and stop at [end:6.05] seconds.
+crop	crop	before		Use the part that precedes the [length:2.25]-second mark on its own.
+crop	crop	after		Just retain whatever happens later than [length:3.15] seconds.
+crop	crop	prefix		Hold on to the beginning [length:four] seconds for the export.
+retime	retime	prefix	longer	Allow the leading [length:two and a half] seconds to take [amount:28 percent] more time.
+retime	retime	suffix	longer	The ending [length:1.85] seconds deserve [amount:45%] more time to finish.
+retime	retime	absolute	longer	Let the stretch from [start:0.85] to [end:3.15] seconds take an additional [amount:24%] of its time.
+retime	retime	absolute	shorter	The sequence from [start:3.1] to [end:6.8] seconds ought to finish [amount:24%] sooner.
+retime	retime	suffix	shorter	Use [amount:15 percent] less time for the closing [length:two and a half] seconds.
+retime	retime	prefix	shorter	During the initial [length:1.7] seconds, trim the total time by [amount:22%].
+retime	retime	absolute	speed_down	Dial the rate back [amount:17%] for the stretch beginning at [start:1.1] and ending at [end:3.6] seconds.
+retime	retime	absolute	speed_up	I want playback to be [amount:17%] quicker across [start:1.1] to [end:3.6] seconds.
+retime	retime	prefix	speed_down	Could the leading [length:1.25] seconds travel [amount:twenty-eight percent] more slowly?
+retime	retime	suffix	speed_up	Bump the playback speed by [amount:twenty-two percent] in the trailing [length:one and a half] seconds.
+retime	retime	whole	speed_down	Take [amount:12 per cent] off the playback speed throughout the recording.
+retime	retime	whole	longer	I'd like to add [amount:12 per cent] to how long the full recording runs.
+retime	retime	selection	speed_up	Let the highlighted section run [amount:8%] speedier.
+retime	retime	absolute	factor	Use [amount:1.45x] for the playback rate from [start:0.45] to [end:4.55] seconds.
+retime	retime	suffix	factor	Make the trailing [length:2.75] seconds play at [amount:0.55 times] their source speed.
+retime	retime	prefix	factor	Apply [amount:1.65×] playback to the first [length:2.45] seconds.
+retime	retime	after	speed_up	Knock the playback rate up by [amount:10%] after the [length:4.45]-second mark.
+retime	retime	before	longer	Make things last [amount:10%] longer up to the [length:2.35]-second mark.
+retime	retime	prefix	longer	Let the first [length:two and a half] seconds take [amount:35%] more time and keep [keep:the rest of the motion] unchanged.
+retime	retime	absolute	speed_down	Bring the playback speed down [amount:18%] for [start:2.2]–[end:4.4] seconds, leaving [keep:everything else] as it was.
+retime	retime	absolute	shorter	Can you reduce the duration by [amount:18%] between [start:2.2] and [end:4.4] seconds, leaving [keep:everything else] as it was?
+retime	retime	prefix	speed_up	Have the start of the clip run [amount:14 percent] faster for the first [length:three] seconds.
+retime	retime	whole	factor	The clip as a whole should be played at [amount:1.3x] its current rate.
+retime	retime	suffix	speed_down	Reduce the rate of playback by [amount:45%] on the last [length:1.35] seconds.
+retime	retime	after	shorter	Shorten the time by [amount:16%] from [length:5.15] seconds onward.
+retime	retime	prefix	longer	The opening [length:three and a half] seconds need [amount:22 percent] extra time.
+replace	replace	prefix		For the leading [length:two and a half] seconds, insert [target:a short side step] in place of what is there.
+replace	replace	suffix		The trailing [length:2.75] seconds should instead show [target:a slow twist of the torso and a nod].
+replace	replace	absolute		In the stretch beginning at [start:1.35] and ending at [end:5.2] seconds, switch the action to [target:a polite bow with the right hand raised].
+replace	replace	absolute		Substitute [target:a little backward step with arms folded] for the existing motion between [start:2.65] and [end:5.25] seconds.
+replace	replace	absolute		Trade what's happening from [start:one and a half] to [end:five] seconds for [target:a shrug followed by looking right].
+replace	replace	prefix		Have the initial [length:3.35] seconds become [target:raising both hands to shoulder height and holding them there].
+replace	replace	suffix		Use [target:a slow lunge ending upright] to replace the closing [length:one and a half] seconds.
+replace	replace	selection		Put [target:a quick wave then a backward step] in place of the movement in the selected section.
+replace	replace	absolute		Where the robot moves from [start:0.2] through [end:4.3] seconds, I want [target:two small hops and a salute] instead.
+replace	replace	absolute		Switch [start:2.25] to [end:4.85] seconds to [target:a shallow squat] and keep [keep:the surrounding trajectory] untouched.
+replace	replace	prefix		Let [target:walking slowly with the left arm out] stand in for the first [length:two] seconds.
+replace	replace	suffix		Swap the last [length:four and a half] seconds for [target:a wide turn and a short pause].
+replace	replace	absolute		In the part between [start:1.65] and [end:5] seconds, drop in [target:one forward hop followed by steady walking].
+replace	replace	prefix		For the opening [length:4.5] seconds, have the robot perform [target:a sequence of three uneven steps] instead.
+replace	replace	suffix		Could the last [length:2.55] seconds show [target:turning gently toward its right and looking down] in place of the original action?
+abstain	other			Can you tell me how many footfalls there are between 1.5 and 3.5 seconds?
+abstain	other			Please don't change the speed of the opening three seconds by 20%.
+abstain	other			We shouldn't replace the closing four seconds with a bow.
+abstain	other			Leave the first two seconds just as they are.
+abstain	other			Report the average pace from 2.25 to 6.9 seconds.
+abstain	other			Move the right arm up by 20 cm while the robot steps.
+abstain	other			How much longer is the ending than the beginning?
+abstain	other			Can you make the first three seconds a bit faster?
+abstain	other			Can we make the ending take a little less time?
+abstain	other			I would like the playback rate lowered by 15%.
+abstain	other			Swap the motion for a small bow whenever it looks right.
+abstain	other			What would the first two seconds look like at 0.5x? I only want a description.
+abstain	other			Keep either the first two seconds or the ending three seconds.
+abstain	other			Crop from 5.5 to 2.15 seconds.
+abstain	other			Make the opening 11 seconds 15% longer.
+abstain	other			Reduce the speed by 105% between 1 and 4 seconds.
+abstain	other			Switch the first three seconds to something.
+abstain	other			Keep the final stretch.
+abstain	other			Replace the end of the clip with a brief pause.
+abstain	other			Speed up the first two seconds by 15%, then replace the final two seconds with a bow.
+abstain	other			Please export whatever was selected in the previous version, but make it 20% slower.
+abstain	other			Could you explain why the opening is so slow?
+abstain	other			Can we speed something up by 20% somewhere?
+abstain	other			How fast was the final one and a half seconds played?

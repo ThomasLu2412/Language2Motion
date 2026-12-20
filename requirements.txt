@@ -1,0 +1,11 @@
+# Validated with Python 3.12 and PyTorch 2.8.0+cu128.
+# Install the CUDA-specific PyTorch build separately. Kimodo and its extras are upstream.
+numpy==2.2.6
+scipy==1.18.1
+transformers==5.1.0
+mujoco==3.3.7
+Pillow==12.3.0
+imageio==2.38.1
+safetensors==0.8.0
+tokenizers==0.22.2
+# Reproduction optional: playwright, matplotlib, imageio-ffmpeg.

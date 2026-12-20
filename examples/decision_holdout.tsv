@@ -1,0 +1,141 @@
+# group<TAB>utterance<TAB>expected plan (op|start|end|parameter|preserve, or -)<TAB>optional selection (start,end)
+implicit	The export should consist solely of footage between 0.65 and 2.35 seconds.	crop|0.65|2.35
+implicit	An excerpt starting at 1.95 and ending at 4.6 seconds is all I need.	crop|1.95|4.6
+implicit	For the deliverable, I only need the material up through second 4.65.	crop|0|4.65
+implicit	The content from 5.25 seconds onward belongs in a separate clip.	crop|5.25|9.1
+implicit	Can I have just the middle stretch bounded by 2.1 and 6.25 seconds as a new file?	crop|2.1|6.25
+implicit	My preview should include nothing beyond the opening 1.15 seconds.	crop|0|1.15
+implicit	What I want in the export is the closing 1.4 seconds by themselves.	crop|7.7|9.1
+implicit	Could we make a self-contained excerpt out of the selected passage?	crop|0.8|2.6	0.8,2.6
+implicit	For the new clip, the marked span alone is sufficient.	crop|2.2|4.6	2.2,4.6
+implicit	I'd like an excerpt containing just the first 4 seconds, please.	crop|0|4
+implicit	The 3.25-to-6.4-second portion should be the only thing left in the export.	crop|3.25|6.4
+implicit	Only the frames preceding 2.45 seconds belong in this cut.	crop|0|2.45
+crop_polarity	Strip off the opening 1.65 seconds and retain everything else.	crop|1.65|9.1
+crop_polarity	Cut away the final 2.35 seconds and preserve the earlier footage.	crop|0|6.75
+crop_polarity	Retain the closing 2.35 seconds and dump the opening.	crop|6.75|9.1
+crop_polarity	Get rid of what follows 4.95 seconds but keep the lead-in.	crop|0|4.95
+crop_polarity	Keep what follows 4.95 seconds and omit the lead-in.	crop|4.95|9.1
+crop_polarity	Remove the material prior to 2.55 seconds from the export.	crop|2.55|9.1
+crop_polarity	Save only the material prior to 2.55 seconds in the export.	crop|0|2.55
+crop_polarity	Cut the first 0.85 seconds off this recording.	crop|0.85|9.1
+crop_polarity	Omit footage starting at 7.35 seconds through the end.	crop|0|7.35
+crop_polarity	For this excerpt hold on to the first 0.85 seconds alone.	crop|0|0.85
+crop_polarity	Drop the portion after the 6.05-second point.	crop|0|6.05
+crop_polarity	Retain the portion after the 6.05-second point.	crop|6.05|9.1
+range	Apart from the final 0.95 seconds, keep the material for export.	crop|0|8.15
+range	Exclude the first 2.15 seconds from the saved copy.	crop|2.15|9.1
+range	Take the region earlier than second 3.45 as a separate excerpt.	crop|0|3.45
+range	Save an excerpt of the action later than second 3.45.	crop|3.45|9.1
+range	The excerpt runs from 1.35 seconds until the end.	crop|1.35|9.1
+range	The excerpt runs from the start through 1.35 seconds.	crop|0|1.35
+range	Use only the initial 2.55-second chunk for this cut.	crop|0|2.55
+range	Use only the final 2.55-second chunk for this cut.	crop|6.55|9.1
+range	Split out the continuous piece spanning 2.65 to 5.35 seconds.	crop|2.65|5.35
+range	For export, isolate the window that starts at one and a half seconds and stops at five seconds.	crop|1.5|5
+range	Make a fresh clip restricted to the portion you marked.	crop|0.5|3.5	0.5,3.5
+range	Save just the highlighted segment as a distinct clip.	crop|1.7|6.1	1.7,6.1
+retime	Between 1.55 and 3.25 seconds, decrease the playback rate by 30%.	retime|1.55|3.25|0.7
+retime	Between 1.55 and 3.25 seconds, decrease the running time by 30%.	retime|1.55|3.25|1/0.7
+retime	Increase the time spent in the first 2.35 seconds by 15%.	retime|0|2.35|1/1.15
+retime	Increase the playback speed in the first 2.35 seconds by 15%.	retime|0|2.35|1.15
+retime	The highlighted section should move at 1.45 times normal speed.	retime|1.3|4.4|1.45	1.3,4.4
+retime	The first 1.55 seconds have to take 25 percent less time.	retime|0|1.55|1/0.75
+retime	The first 1.55 seconds have to take 25 percent more time.	retime|0|1.55|0.8
+retime	Set the last 1.85 seconds to run at 0.7× the usual rate.	retime|7.25|9.1|0.7
+retime	Can the stretch from 2.35 through 6.45 seconds take 18% less time to get through?	retime|2.35|6.45|1/0.82
+retime	Can the stretch from 2.35 through 6.45 seconds play back 18% more slowly?	retime|2.35|6.45|0.82
+retime	Raise the playback rate by 12 percent across the entire recording.	retime|0|9.1|1.12
+retime	Add 12 percent to the time required for the entire recording to play.	retime|0|9.1|1/1.12
+retime	Up to the 2.15-second point, play the recording 35% slower.	retime|0|2.15|0.65
+retime	Past the 2.15-second point, play the recording 35% slower.	retime|2.15|9.1|0.65
+retime	Play the opening 3.45 seconds at a multiplier of 1.2x.	retime|0|3.45|1.2
+retime	Could you shave thirty percent off the duration of the last two and a half seconds?	retime|6.6|9.1|1/0.7
+retime	The last two and a half seconds should run thirty percent slower.	retime|6.6|9.1|0.7
+retime	Use 0.82x speed for the portion bounded by 0.25 and 5.45 seconds.	retime|0.25|5.45|0.82
+retime	Can you increase the pace of the marked range by 35%?	retime|0.7|5.3|1.35	0.7,5.3
+retime	I'd like playback from 4.75 to 8.35 seconds to go 13 percent quicker.	retime|4.75|8.35|1.13
+numbers	Please retain the continuous excerpt from .65 up to 2.95 seconds.	crop|0.65|2.95
+numbers	Extract the window between 0.45s and 3.85s as its own take.	crop|0.45|3.85
+numbers	Keep only the opening one and a half seconds in the output.	crop|0|1.5
+numbers	The output should end after two and a half seconds and start from zero.	crop|0|2.5
+numbers	Play the first 0.95 seconds twenty-eight per cent slower.	retime|0|0.95|0.72
+numbers	From one to four and a half seconds, use a playback multiplier of 0.92x.	retime|1|4.5|0.92
+numbers	Run 2.35–4.65 s at 1.12 times the ordinary playback rate.	retime|2.35|4.65|1.12
+numbers	Between 0.28 and 2.78 seconds, expand the time budget by eighteen percent.	retime|0.28|2.78|1/1.18
+numbers	Take away twelve per cent of the playback rate in the closing 1.28 seconds.	retime|7.82|9.1|0.88
+numbers	The isolated excerpt should stop at 5.55 seconds, beginning at 0.55 seconds.	crop|0.55|5.55
+numbers	At 1.8 to 4.8 seconds switch to three hops forward.	replace|1.8|4.8|three hops forward
+numbers	Change what happens from 2.05 to 5.75 seconds into a pair of turns and a hop.	replace|2.05|5.75|a pair of turns and a hop
+compound_target	For the first 1.85 seconds substitute a wrist flick then a wide sidestep.	replace|0|1.85|a wrist flick then a wide sidestep
+compound_target	In the last 2.15 seconds substitute leaning left and then stepping right.	replace|6.95|9.1|leaning left and then stepping right
+compound_target	Between 1.3 and 5.15 seconds use a hop followed by a crouch in place of the original movement.	replace|1.3|5.15|a hop followed by a crouch
+compound_target	Put a tiny bow then two deliberate steps in the marked region in place of the old action.	replace|1.6|4.7|a tiny bow then two deliberate steps	1.6,4.7
+compound_target	Replace the movement from 2.15 to 4.75 seconds with a backward step then waving the right hand.	replace|2.15|4.75|a backward step then waving the right hand
+compound_target	The first 3.85 seconds should instead contain a shuffle and a shoulder roll.	replace|0|3.85|a shuffle and a shoulder roll
+compound_target	Set the action between 1.45 and 5.55 seconds to marching twice before reaching across the body.	replace|1.45|5.55|marching twice before reaching across the body
+compound_target	I'd like the motion in the highlighted range changed to kneeling and then rising slowly.	replace|0.9|4.3|kneeling and then rising slowly	0.9,4.3
+compound_target	For seconds 3.15 through 7.45 give me a turn followed by a slow hand wave in place of the old action.	replace|3.15|7.45|a turn followed by a slow hand wave
+compound_target	For the closing 3.55 seconds the new movement should be two steps back and a gentle bow.	replace|5.55|9.1|two steps back and a gentle bow
+compound_target	In the entire clip swap the existing movement for standing with arms at the sides.	replace|0|9.1|standing with arms at the sides
+compound_target	Across the full recording replace the action with a slow sideways walk.	replace|0|9.1|a slow sideways walk
+compound_target	Could the movement after 5.65 seconds become a foot tap then a small lean?	replace|5.65|9.1|a foot tap then a small lean
+compound_target	Use a shuffle followed by a pause rather than the current movement in the first 2.85 seconds.	replace|0|2.85|a shuffle followed by a pause
+preserve	Retiming the first 1.65 seconds by plus 30% of their duration would be great. Leave the rest untouched.	retime|0|1.65|1/1.3|true
+preserve	Make the selected part run at 0.85x, leaving all the other footage as it was.	retime|1.2|3.8|0.85|true	1.2,3.8
+preserve	From 2.6 to 6.1 seconds reduce the speed 20%; keep everything outside that interval unchanged.	retime|2.6|6.1|0.8|true
+preserve	Use a short sidestep for 1.75 to 4.25 seconds in place of the current action, preserving the rest of the recording.	replace|1.75|4.25|a short sidestep|true
+preserve	From 2.45 to 5.55 seconds, substitute a swaying motion and leave everything before the edit untouched.	replace|2.45|5.55|a swaying motion|true
+preserve	After 4.35 seconds, make the playback speed 28% higher while keeping the earlier motion as it is.	retime|4.35|9.1|1.28|true
+preserve	Use 1.35x playback during the final 1.65 seconds and keep the rest of the take intact.	retime|7.45|9.1|1.35|true
+preserve	Make the leading 2.65 seconds 24 percent longer and do nothing to the surrounding footage.	retime|0|2.65|1/1.24|true
+preserve	Substitute a shoulder shrug in the selected span, leaving the material outside it alone.	replace|1.5|4.5|a shoulder shrug|true	1.5,4.5
+preserve	The leading 2.25 seconds should be replaced by a march, with all later movement left as it is.	replace|0|2.25|a march|true
+preserve	Between 2.05 and 3.55 seconds, trim the time by 16%, preserving everything outside.	retime|2.05|3.55|1/0.84|true
+preserve	Give the final 2.55 seconds a quarter more time and leave the rest intact.	retime|6.55|9.1|0.8|true
+missing	Add a brief shuffle at whatever time seems natural.	-
+missing	Change the movement to a sideways lean when the timing feels appropriate.	-
+missing	Swap the recording for a single hop whenever it seems to fit.	-
+missing	Could you slow the ending down just a touch?	-
+missing	Reduce the playback rate by 35% somewhere in the clip.	-
+missing	Rework the portion I was looking at earlier with a bow.	-
+missing	Export just the selected region.	-
+missing	Give the marked portion 20% more time.	-
+missing	I want a turn in the selected interval in place of the movement there.	-
+missing	Trim off some of the start.	-
+missing	Make it 0.8x at whichever moment you think will work.	-
+missing	Do a new movement near the middle.	-
+ambiguous	Perhaps keep the opening two seconds, or perhaps the last three.	-
+ambiguous	Keep either the first 1.65 seconds or the portion after 6.25 seconds.	-
+ambiguous	Make the closing 1.75 seconds either 20% faster or 30% slower, I'm undecided.	-
+ambiguous	Between 2.35 and 6.85 seconds use either a bow or a stumble, whichever.	-
+ambiguous	Increase the playback rate by 15% or 30% during the opening 2.45 seconds.	-
+ambiguous	Slow the first 1.85 seconds by 20%, then crop the remainder.	-
+ambiguous	Crop the first 2.15 seconds and then replace the last 2.2 seconds with a leap.	-
+ambiguous	Between 1 and 4 seconds change to a hop before you slow the ending by 20%.	-
+ambiguous	In the first 2.2 seconds replace with a bow, and speed up the last 2.4 seconds by 20%.	-
+ambiguous	Keep the last 2.5 seconds and raise its arm by 15 cm.	-
+ambiguous	Don't slow the last 2.25 seconds down by 25 percent.	-
+ambiguous	I don't want you to remove the first 1.55 seconds.	-
+unsupported	How many foot contacts are there from 1.45 to 2.85 seconds?	-
+unsupported	How long is the excerpt if the playback rate is 1.25x?	-
+unsupported	Can you tell me whether the opening 1.45 seconds are slower than the ending?	-
+unsupported	Please draw a plot of wrist elevation during the closing 2.35 seconds.	-
+unsupported	Can you raise the right wrist ten centimeters from 1.35 to 2.65 seconds?	-
+unsupported	Make the robot head toward the doorway after 5.25 seconds.	-
+unsupported	Delete the middle interval between 2.5 and 4.5 seconds and join both sides.	-
+unsupported	Export a single clip made of the first 1.45 seconds and the last 2.3 seconds.	-
+unsupported	Could you rotate the world camera by 90 degrees at 3 seconds?	-
+unsupported	Measure the walking speed across the entire recording without editing.	-
+unsupported	Preserve the gait and change only the left shoulder angle between 2 and 4 seconds.	-
+unsupported	Make the opening 10.25 seconds 25% faster.	-
+unsupported	Extract from 6.05 to 2.15 seconds.	-
+unsupported	Reduce playback speed by 130% between 1.75 and 6.25 seconds.	-
+contrast	From 0.95 to 2.45 seconds, lower the speed by 28 percent.	retime|0.95|2.45|0.72
+contrast	From 0.95 to 2.45 seconds, lower the duration by 28 percent.	retime|0.95|2.45|1/0.72
+contrast	Retain only what is before 6.35 seconds.	crop|0|6.35
+contrast	Remove only what is before 6.35 seconds.	crop|6.35|9.1
+contrast	Replace the action with a squat throughout the clip.	replace|0|9.1|a squat
+contrast	Replace the action with a squat at the ideal moment.	-
+contrast	Substitute a step then a nod in the highlighted region.	replace|2.7|5.8|a step then a nod	2.7,5.8
+contrast	Substitute a step in the highlighted region then trim the end.	-	2.7,5.8

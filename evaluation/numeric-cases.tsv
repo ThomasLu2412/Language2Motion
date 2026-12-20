@@ -1,0 +1,36 @@
+crop	0	1.5		Keep the opening one and a half seconds.
+crop	2.5	9.1		Trim off the first two and a half seconds.
+crop	0	0.5		Keep only the first half a second.
+crop	1.5	9.1		Remove the first a second and a half.
+crop	7.6	9.1		Extract the last one and a half seconds.
+crop	0	2.5		Keep the first two and a half seconds.
+crop	1.25	4.75		Crop between 1.25 and 4.75 seconds.
+crop	0.75	7.25		Crop from .75 to 7.25 seconds.
+crop	1.6	4.2		Crop 1.6s through 4.2s.
+crop	0.5	2.75		Crop from 0.5s through 2.75s.
+replace	1.25	3.75	a short bow	Replace from 1.25s through 3.75s with a short bow.
+replace	1.6	4.2	two small steps	Replace from 1.6s to 4.2s with two small steps.
+retime	0	9.1	2	Make it twice as fast throughout.
+retime	0.5	3.5	2	Make the motion twice as fast from 0.5 to 3.5 seconds.
+retime	2.25	6.5	0.5	Play at half speed between 2.25 and 6.5 seconds.
+retime	0	9.1	0.5	Retime it at half speed throughout.
+retime	1.5	3.75	0.8	Slow down to 80% from 1.5 to 3.75 seconds.
+retime	1.5	3.75	0.2	Slow down by 80% from 1.5 to 3.75 seconds.
+retime	0	9.1	0.72	Reduce the speed to 72 percent throughout.
+retime	0	9.1	0.28	Reduce the speed by 72 percent throughout.
+retime	1.3	4.8	1.25	Increase playback speed by one quarter from 1.3 to 4.8 seconds.
+retime	1.3	4.8	0.75	Reduce playback speed by a quarter from 1.3 to 4.8 seconds.
+retime	0	9.1	1.5	Reduce duration by one third throughout.
+retime	0	9.1	0.75	Increase duration by a third throughout.
+retime	0.75	3.75	0.65	Set the playback speed to 65% from 0.75 to 3.75 seconds.
+reject				Crop between 4.25 and 1.75 seconds.
+reject				Crop from 6.5 to 9.9 seconds.
+reject				Crop from 0.5 frames to 6 seconds.
+reject				Crop 1.75s through 325 milliseconds.
+reject				Don't speed up the motion by one quarter from 0.5 to 4 seconds.
+reject				Play at either half speed or twice the speed from 3 to 5 seconds.
+reject				Slow down to 135% from 3.2 to 6.8 seconds.
+reject				Slow down by 135% from 3.2 to 6.8 seconds.
+reject				Crop 1.1s through 2.2s and 4.4s through 5.5s.
+reject				Keep the first half a second and the last two and a half seconds.
+reject				Replace the first half a second and a half seconds with a bow.

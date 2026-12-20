@@ -1,0 +1,18 @@
+{
+  "current_version": "demo-g1",
+  "previous_version": "demo-g1-previous",
+  "versions": {
+    "demo-g1": {
+      "duration_s": 9.1,
+      "selection_s": [1.4, 3.0],
+      "events": {
+        "wave": [{"start_s": 2.0, "end_s": 3.2}],
+        "footfall": [{"time_s": 1.1}, {"time_s": 2.4}]
+      }
+    },
+    "demo-g1-previous": {"duration_s": 8.0}
+  },
+  "targets": {
+    "B": [1.5, 0.3, 0.0]
+  }
+}

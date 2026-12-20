@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Change the Unitree G1 sitting target in a fixed two-chair scene.">
+  <title>Chair motion editor · Language2Motion</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+  <script type="module" src="./chair-edit.js"></script>
+</head>
+<body class="chair-editor-page">
+  <header>
+    <div class="brand"><span class="mark" aria-hidden="true"></span>Language2Motion</div>
+    <span class="platform">Unitree G1</span>
+  </header>
+  <main>
+    <div class="page-title">
+      <h1>Chair motion editor</h1>
+      <nav class="chair-editor-links" aria-label="Related pages">
+        <a href="./">Motion editor</a>
+        <a href="./chair-demo.html">Compare trials</a>
+      </nav>
+    </div>
+    <div class="workspace">
+      <section class="stage" aria-label="Motion preview">
+        <div class="stage-top">
+          <div class="versions" aria-label="Motion version">
+            <button id="original" type="button" aria-pressed="true" disabled>Original</button>
+            <button id="edited" type="button" aria-pressed="false" disabled>Edited</button>
+          </div>
+          <button id="reset" class="reset" type="button" disabled>Reset view</button>
+        </div>
+        <div id="viewport" aria-label="Interactive G1 model with two chairs">
+          <p id="loading" role="status">Loading robot meshes…</p>
+        </div>
+        <div class="playback">
+          <button id="play" type="button" aria-label="Play" disabled><span class="play-icon"></span></button>
+          <input id="timeline" type="range" min="0" max="1" step="0.001" value="0" aria-label="Playback time" disabled>
+          <output id="time" for="timeline">0.00 / 0.00 s</output>
+        </div>
+        <div class="stage-footer">
+          <span id="track-info">Loading reference</span>
+          <span>Drag to orbit · Scroll to zoom</span>
+        </div>
+      </section>
+      <aside class="editor" aria-label="Edit instruction">
+        <h2>Edit motion</h2>
+        <p id="editing-base" class="note"></p>
+        <form id="edit-form">
+          <label for="instruction">English instruction</label>
+          <p id="chair-edit-help" class="note">Choose Chair A (teal) or Chair B (orange). Edits replay precomputed trajectories.</p>
+          <textarea id="instruction" rows="4" placeholder="Sit on chair B instead of chair A."
+            aria-describedby="chair-edit-help" required maxlength="1500" disabled></textarea>
+          <div class="examples" aria-label="Example instructions">
+            <button id="example-b" type="button" disabled>Switch to Chair B</button>
+            <button id="example-a" type="button" disabled>Return to Chair A</button>
+          </div>
+          <button id="apply" type="submit" disabled>Apply edit</button>
+        </form>
+        <p id="status" role="status" aria-live="polite" hidden></p>
+        <section id="edit-plan" class="note" aria-labelledby="plan-heading" hidden>
+          <h3 id="plan-heading">Edit plan</h3>
+          <dl id="plan-fields"></dl>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

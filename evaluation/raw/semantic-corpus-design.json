@@ -1,0 +1,97 @@
+{
+  "T1": {
+    "size": 12800,
+    "duplicates": 0,
+    "new_families": 0,
+    "contrast_groups": 0,
+    "intent": {
+      "replace": 2767,
+      "retime": 5373,
+      "crop": 2580,
+      "other": 2080
+    },
+    "status": {
+      "ready": 10029,
+      "other": 2080,
+      "incomplete": 691
+    },
+    "ready_scope": {
+      "suffix": 1822,
+      "absolute": 3189,
+      "after": 791,
+      "prefix": 1852,
+      "whole": 733,
+      "selection": 749,
+      "before": 893
+    },
+    "ready_adjustment": {
+      "longer": 958,
+      "shorter": 1000,
+      "speed_down": 987,
+      "speed_up": 971,
+      "factor": 991
+    },
+    "crop_drop": 504,
+    "keep": 2204
+  },
+  "T2": {
+    "size": 12800,
+    "duplicates": 0,
+    "new_families": 18,
+    "contrast_groups": 1314,
+    "intent": {
+      "crop": 3413,
+      "retime": 4943,
+      "replace": 2496,
+      "other": 1948
+    },
+    "status": {
+      "ready": 10022,
+      "other": 1948,
+      "incomplete": 830
+    },
+    "ready_scope": {
+      "prefix": 2017,
+      "suffix": 1914,
+      "before": 1021,
+      "after": 1045,
+      "absolute": 2942,
+      "selection": 645,
+      "whole": 438
+    },
+    "ready_adjustment": {
+      "speed_up": 843,
+      "speed_down": 777,
+      "longer": 998,
+      "shorter": 1037,
+      "factor": 787
+    },
+    "crop_drop": 879,
+    "keep": 2400
+  },
+  "T2_new": 5402,
+  "T2_retained": 7398,
+  "dev_count": 432,
+  "dev_new": 348,
+  "dev_families": 8,
+  "test_count": 216,
+  "test_families": 18,
+  "test_group_count": 54,
+  "test_valid": 162,
+  "test_groups": {
+    "crop_polarity": 36,
+    "range": 36,
+    "retime": 36,
+    "preserve": 24,
+    "compound_target": 24,
+    "unsupported": 36,
+    "missing": 24
+  },
+  "hashes": {
+    "train-t1.jsonl": "d92643785ff3cf785672f5edae9d99c7f2dd01e5068ce6da2b6d80c5a69dfb59",
+    "train-t2.jsonl": "baee229b00122ac1d5d404f728c5a31f2b39209f90c20e0ce77a977783939acc",
+    "development.jsonl": "620219cbd7527abb18514b3147fdc3e6d7d5cde68a5177b3b90b986b402c9ca2",
+    "frozen-test.jsonl": "305f1a7913d3d54b8e07b13f05bf87ff73d0d277df804485148027596d000f14"
+  },
+  "provenance": "Authored English template banks and synthetic numeric/target substitutions. No user recordings."
+}

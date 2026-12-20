@@ -1,0 +1,3555 @@
+{
+  "training_size": 5200,
+  "validation_size": 640,
+  "test_size": 77,
+  "epochs": 18,
+  "seeds": [
+    17,
+    37,
+    71
+  ],
+  "rules": {
+    "correct": 30,
+    "total": 77,
+    "accuracy": 0.38961038961038963,
+    "incorrect_plan": 0,
+    "accepted": 12,
+    "groups": {
+      "canonical": {
+        "total": 12,
+        "accepted": 12,
+        "correct": 12,
+        "incorrect_plan": 0
+      },
+      "paraphrase": {
+        "total": 47,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect_plan": 0
+      },
+      "abstain": {
+        "total": 18,
+        "accepted": 0,
+        "correct": 18,
+        "incorrect_plan": 0
+      }
+    }
+  },
+  "runs": [
+    {
+      "architecture": "parallel",
+      "seed": 17,
+      "selected_epoch": 10,
+      "validation_accuracy": 0.553125,
+      "correct": 41,
+      "total": 77,
+      "accuracy": 0.5324675324675324,
+      "incorrect_plan": 6,
+      "accepted": 30,
+      "groups": {
+        "canonical": {
+          "total": 12,
+          "accepted": 7,
+          "correct": 7,
+          "incorrect_plan": 0
+        },
+        "paraphrase": {
+          "total": 47,
+          "accepted": 22,
+          "correct": 17,
+          "incorrect_plan": 5
+        },
+        "abstain": {
+          "total": 18,
+          "accepted": 1,
+          "correct": 17,
+          "incorrect_plan": 1
+        }
+      },
+      "slot_token_micro_f1": 0.8704819277108434,
+      "intent_acc": 0.7402597665786743,
+      "scope_acc": 0.8644067645072937,
+      "change_acc": 0.800000011920929
+    },
+    {
+      "architecture": "parallel",
+      "seed": 37,
+      "selected_epoch": 16,
+      "validation_accuracy": 0.55,
+      "correct": 43,
+      "total": 77,
+      "accuracy": 0.5584415584415584,
+      "incorrect_plan": 7,
+      "accepted": 33,
+      "groups": {
+        "canonical": {
+          "total": 12,
+          "accepted": 8,
+          "correct": 8,
+          "incorrect_plan": 0
+        },
+        "paraphrase": {
+          "total": 47,
+          "accepted": 24,
+          "correct": 18,
+          "incorrect_plan": 6
+        },
+        "abstain": {
+          "total": 18,
+          "accepted": 1,
+          "correct": 17,
+          "incorrect_plan": 1
+        }
+      },
+      "slot_token_micro_f1": 0.8644578313253012,
+      "intent_acc": 0.7402597665786743,
+      "scope_acc": 0.8813559412956238,
+      "change_acc": 0.8333333134651184
+    },
+    {
+      "architecture": "parallel",
+      "seed": 71,
+      "selected_epoch": 13,
+      "validation_accuracy": 0.5609375,
+      "correct": 39,
+      "total": 77,
+      "accuracy": 0.5064935064935064,
+      "incorrect_plan": 7,
+      "accepted": 29,
+      "groups": {
+        "canonical": {
+          "total": 12,
+          "accepted": 7,
+          "correct": 7,
+          "incorrect_plan": 0
+        },
+        "paraphrase": {
+          "total": 47,
+          "accepted": 21,
+          "correct": 15,
+          "incorrect_plan": 6
+        },
+        "abstain": {
+          "total": 18,
+          "accepted": 1,
+          "correct": 17,
+          "incorrect_plan": 1
+        }
+      },
+      "slot_token_micro_f1": 0.853125,
+      "intent_acc": 0.7402597665786743,
+      "scope_acc": 0.8644067645072937,
+      "change_acc": 0.800000011920929
+    },
+    {
+      "architecture": "hierarchical",
+      "seed": 17,
+      "selected_epoch": 16,
+      "validation_accuracy": 0.5671875,
+      "correct": 48,
+      "total": 77,
+      "accuracy": 0.6233766233766234,
+      "incorrect_plan": 7,
+      "accepted": 38,
+      "groups": {
+        "canonical": {
+          "total": 12,
+          "accepted": 10,
+          "correct": 10,
+          "incorrect_plan": 0
+        },
+        "paraphrase": {
+          "total": 47,
+          "accepted": 27,
+          "correct": 21,
+          "incorrect_plan": 6
+        },
+        "abstain": {
+          "total": 18,
+          "accepted": 1,
+          "correct": 17,
+          "incorrect_plan": 1
+        }
+      },
+      "slot_token_micro_f1": 0.8619631901840491,
+      "intent_acc": 0.7532467246055603,
+      "scope_acc": 0.9152542352676392,
+      "change_acc": 0.8333333134651184
+    },
+    {
+      "architecture": "hierarchical",
+      "seed": 37,
+      "selected_epoch": 12,
+      "validation_accuracy": 0.6640625,
+      "correct": 42,
+      "total": 77,
+      "accuracy": 0.5454545454545454,
+      "incorrect_plan": 10,
+      "accepted": 37,
+      "groups": {
+        "canonical": {
+          "total": 12,
+          "accepted": 7,
+          "correct": 7,
+          "incorrect_plan": 0
+        },
+        "paraphrase": {
+          "total": 47,
+          "accepted": 27,
+          "correct": 20,
+          "incorrect_plan": 7
+        },
+        "abstain": {
+          "total": 18,
+          "accepted": 3,
+          "correct": 15,
+          "incorrect_plan": 3
+        }
+      },
+      "slot_token_micro_f1": 0.8584474885844748,
+      "intent_acc": 0.7142857313156128,
+      "scope_acc": 0.9322034120559692,
+      "change_acc": 0.8333333134651184
+    },
+    {
+      "architecture": "hierarchical",
+      "seed": 71,
+      "selected_epoch": 16,
+      "validation_accuracy": 0.5921875,
+      "correct": 45,
+      "total": 77,
+      "accuracy": 0.5844155844155844,
+      "incorrect_plan": 10,
+      "accepted": 40,
+      "groups": {
+        "canonical": {
+          "total": 12,
+          "accepted": 10,
+          "correct": 10,
+          "incorrect_plan": 0
+        },
+        "paraphrase": {
+          "total": 47,
+          "accepted": 27,
+          "correct": 20,
+          "incorrect_plan": 7
+        },
+        "abstain": {
+          "total": 18,
+          "accepted": 3,
+          "correct": 15,
+          "incorrect_plan": 3
+        }
+      },
+      "slot_token_micro_f1": 0.8654434250764526,
+      "intent_acc": 0.7272727489471436,
+      "scope_acc": 0.9322034120559692,
+      "change_acc": 0.7666666507720947
+    }
+  ],
+  "parallel": {
+    "selected_seed": 71,
+    "validation_accuracy": 0.5609375,
+    "correct": 39,
+    "total": 77,
+    "accuracy": 0.5064935064935064,
+    "incorrect_plan": 7,
+    "accepted": 29,
+    "groups": {
+      "canonical": {
+        "total": 12,
+        "accepted": 7,
+        "correct": 7,
+        "incorrect_plan": 0
+      },
+      "paraphrase": {
+        "total": 47,
+        "accepted": 21,
+        "correct": 15,
+        "incorrect_plan": 6
+      },
+      "abstain": {
+        "total": 18,
+        "accepted": 1,
+        "correct": 17,
+        "incorrect_plan": 1
+      }
+    },
+    "slot_token_micro_f1": 0.853125,
+    "intent_acc": 0.7402597665786743,
+    "scope_acc": 0.8644067645072937,
+    "change_acc": 0.800000011920929
+  },
+  "hierarchical": {
+    "selected_seed": 37,
+    "validation_accuracy": 0.6640625,
+    "correct": 42,
+    "total": 77,
+    "accuracy": 0.5454545454545454,
+    "incorrect_plan": 10,
+    "accepted": 37,
+    "groups": {
+      "canonical": {
+        "total": 12,
+        "accepted": 7,
+        "correct": 7,
+        "incorrect_plan": 0
+      },
+      "paraphrase": {
+        "total": 47,
+        "accepted": 27,
+        "correct": 20,
+        "incorrect_plan": 7
+      },
+      "abstain": {
+        "total": 18,
+        "accepted": 3,
+        "correct": 15,
+        "incorrect_plan": 3
+      }
+    },
+    "slot_token_micro_f1": 0.8584474885844748,
+    "intent_acc": 0.7142857313156128,
+    "scope_acc": 0.9322034120559692,
+    "change_acc": 0.8333333134651184
+  },
+  "hybrid": {
+    "correct": 47,
+    "total": 77,
+    "accuracy": 0.6103896103896104,
+    "incorrect_plan": 9,
+    "accepted": 41,
+    "groups": {
+      "canonical": {
+        "total": 12,
+        "accepted": 12,
+        "correct": 12,
+        "incorrect_plan": 0
+      },
+      "paraphrase": {
+        "total": 47,
+        "accepted": 26,
+        "correct": 20,
+        "incorrect_plan": 6
+      },
+      "abstain": {
+        "total": 18,
+        "accepted": 3,
+        "correct": 15,
+        "incorrect_plan": 3
+      }
+    }
+  },
+  "examples": [
+    {
+      "instruction": "Crop from 1.4 to 3 seconds.",
+      "group": "canonical",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "1.4"
+          ],
+          "end": [
+            "3"
+          ]
+        },
+        "intent_confidence": 0.999984860420227,
+        "scope_confidence": 0.9999960660934448,
+        "change_confidence": 0.9785597920417786
+      }
+    },
+    {
+      "instruction": "Cut between 2 and 4 seconds.",
+      "group": "canonical",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 4.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 4.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hierarchical": null,
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 4.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "other",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {},
+        "intent_confidence": 0.9225010871887207,
+        "scope_confidence": 0.9998856782913208,
+        "change_confidence": 0.6358857154846191
+      }
+    },
+    {
+      "instruction": "Extract the current selection.",
+      "group": "canonical",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "selection",
+        "change": "longer",
+        "spans": {},
+        "intent_confidence": 0.9994710087776184,
+        "scope_confidence": 0.9999829530715942,
+        "change_confidence": 0.8239234089851379
+      }
+    },
+    {
+      "instruction": "Slow down by 20% from 2 to 4 seconds.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 4.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 4.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": null,
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 4.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "20"
+          ],
+          "start": [
+            "2"
+          ],
+          "end": [
+            "4"
+          ]
+        },
+        "intent_confidence": 0.6725659370422363,
+        "scope_confidence": 0.9999945163726807,
+        "change_confidence": 0.9999991655349731
+      }
+    },
+    {
+      "instruction": "Speed up by 30% from 4 to 5 seconds.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 4.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "speed_factor": 1.3
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 4.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "speed_factor": 1.3
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": null,
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 4.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "speed_factor": 1.3
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "speed_up",
+        "spans": {
+          "amount": [
+            "30"
+          ],
+          "start": [
+            "4"
+          ],
+          "end": [
+            "5"
+          ]
+        },
+        "intent_confidence": 0.7212892174720764,
+        "scope_confidence": 0.9999552965164185,
+        "change_confidence": 0.8010056018829346
+      }
+    },
+    {
+      "instruction": "Set playback speed to 0.8x between 1.4 and 3 seconds.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {
+          "amount": [
+            "0.8x"
+          ],
+          "start": [
+            "1.4"
+          ],
+          "end": [
+            "3"
+          ]
+        },
+        "intent_confidence": 0.9999797344207764,
+        "scope_confidence": 0.999890923500061,
+        "change_confidence": 0.9999979734420776
+      }
+    },
+    {
+      "instruction": "Make this clip 20% longer.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": null,
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "whole",
+        "change": "longer",
+        "spans": {
+          "amount": [
+            "20"
+          ]
+        },
+        "intent_confidence": 0.5600427389144897,
+        "scope_confidence": 0.8233518004417419,
+        "change_confidence": 0.9984671473503113
+      }
+    },
+    {
+      "instruction": "Make the current selection 25% shorter.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 1.3333333333333333
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 1.3333333333333333
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 1.3333333333333333
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 1.3333333333333333
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "selection",
+        "change": "shorter",
+        "spans": {
+          "amount": [
+            "25%"
+          ]
+        },
+        "intent_confidence": 0.9927379488945007,
+        "scope_confidence": 0.9999819993972778,
+        "change_confidence": 0.9998772144317627
+      }
+    },
+    {
+      "instruction": "Replace the motion from 2 to 5 seconds with a person walks forward with both hands raised above their head.",
+      "group": "canonical",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "prompt": "a person walks forward with both hands raised above their head"
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "prompt": "a person walks forward with both hands raised above their head"
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "prompt": "a person walks forward with both hands raised above their head"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "prompt": "a person walks forward with both hands raised above their head"
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "2"
+          ],
+          "end": [
+            "5"
+          ],
+          "target": [
+            "a person walks forward with both hands raised above their head"
+          ]
+        },
+        "intent_confidence": 0.9988784193992615,
+        "scope_confidence": 0.9999381303787231,
+        "change_confidence": 0.946179211139679
+      }
+    },
+    {
+      "instruction": "Replace the segment between 1 and 3 seconds with a brief wave.",
+      "group": "canonical",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a brief wave"
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a brief wave"
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a brief wave"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a brief wave"
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "1"
+          ],
+          "end": [
+            "3"
+          ],
+          "target": [
+            "a brief wave"
+          ]
+        },
+        "intent_confidence": 0.997308611869812,
+        "scope_confidence": 0.9996607303619385,
+        "change_confidence": 0.9995154142379761
+      }
+    },
+    {
+      "instruction": "Reduce the speed by 15 percent from 0.5 to 3.5 seconds.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.5,
+          "end_s": 3.5
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.5,
+          "end_s": 3.5
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.5,
+          "end_s": 3.5
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.5,
+          "end_s": 3.5
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "15 percent"
+          ],
+          "start": [
+            "0.5"
+          ],
+          "end": [
+            "3.5"
+          ]
+        },
+        "intent_confidence": 0.9982976317405701,
+        "scope_confidence": 0.9999322891235352,
+        "change_confidence": 0.9996848106384277
+      }
+    },
+    {
+      "instruction": "Play this clip at 1.2x.",
+      "group": "canonical",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 1.2
+        },
+        "preserve_outside": false
+      },
+      "rules": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 1.2
+        },
+        "preserve_outside": false
+      },
+      "hierarchical": null,
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 1.2
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "whole",
+        "change": "factor",
+        "spans": {
+          "amount": [
+            "1.2x"
+          ]
+        },
+        "intent_confidence": 0.7354749441146851,
+        "scope_confidence": 0.47562745213508606,
+        "change_confidence": 0.9999997615814209
+      }
+    },
+    {
+      "instruction": "All I need for the export is the opening two seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "prefix",
+        "change": "factor",
+        "spans": {
+          "length": [
+            "two"
+          ]
+        },
+        "intent_confidence": 0.988828718662262,
+        "scope_confidence": 0.9999706745147705,
+        "change_confidence": 0.7977063059806824
+      }
+    },
+    {
+      "instruction": "Just the tail, please. Retain the final three seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "suffix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "three"
+          ]
+        },
+        "intent_confidence": 0.941498339176178,
+        "scope_confidence": 0.9999403953552246,
+        "change_confidence": 0.9735002517700195
+      }
+    },
+    {
+      "instruction": "The excerpt I need starts at 1.5 seconds and ends at 4.25 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.5,
+          "end_s": 4.25
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.5,
+          "end_s": 4.25
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.5,
+          "end_s": 4.25
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {
+          "start": [
+            "1.5"
+          ],
+          "end": [
+            "4.25"
+          ]
+        },
+        "intent_confidence": 0.9862723350524902,
+        "scope_confidence": 0.9281343221664429,
+        "change_confidence": 0.999846339225769
+      }
+    },
+    {
+      "instruction": "Ditch everything except the part from two to five seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "two"
+          ],
+          "end": [
+            "five"
+          ]
+        },
+        "intent_confidence": 0.9998698234558105,
+        "scope_confidence": 0.999977707862854,
+        "change_confidence": 0.9390776753425598
+      }
+    },
+    {
+      "instruction": "I only want the interval spanning 3.2 through 6.4 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 3.2,
+          "end_s": 6.4
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 3.2,
+          "end_s": 6.4
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 3.2,
+          "end_s": 6.4
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "3.2"
+          ],
+          "end": [
+            "6.4"
+          ]
+        },
+        "intent_confidence": 0.958747386932373,
+        "scope_confidence": 0.9999802112579346,
+        "change_confidence": 0.9903253316879272
+      }
+    },
+    {
+      "instruction": "The recording only needs its opening four and a half seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 4.5
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "suffix",
+        "change": "factor",
+        "spans": {
+          "length": [
+            "four",
+            "half"
+          ]
+        },
+        "intent_confidence": 0.6826725006103516,
+        "scope_confidence": 0.8488587141036987,
+        "change_confidence": 0.9916784763336182
+      }
+    },
+    {
+      "instruction": "Can I get a clip of the trailing one and a half seconds only?",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 7.6,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 7.6,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 7.6,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "suffix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "one and a half"
+          ]
+        },
+        "intent_confidence": 0.99405837059021,
+        "scope_confidence": 0.9593720436096191,
+        "change_confidence": 0.9433320164680481
+      }
+    },
+    {
+      "instruction": "Discard what comes after 5.6 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 5.6
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 5.6,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 5.6,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "after",
+        "change": "factor",
+        "spans": {
+          "length": [
+            "5.6"
+          ]
+        },
+        "intent_confidence": 0.9661058187484741,
+        "scope_confidence": 0.9950770735740662,
+        "change_confidence": 0.9920926690101624
+      }
+    },
+    {
+      "instruction": "Drop the beginning and retain the material after 4 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 4.0,
+          "end_s": 9.1
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "after",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "4"
+          ]
+        },
+        "intent_confidence": 0.45190560817718506,
+        "scope_confidence": 0.9995162487030029,
+        "change_confidence": 0.9893715381622314
+      }
+    },
+    {
+      "instruction": "Export nothing but the highlighted part.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "selection",
+        "change": "factor",
+        "spans": {},
+        "intent_confidence": 0.9991227984428406,
+        "scope_confidence": 0.9846549034118652,
+        "change_confidence": 0.5883826613426208
+      }
+    },
+    {
+      "instruction": "Retain the opening 1.75 seconds and discard the remainder.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 1.75
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "opening",
+            "1.75"
+          ],
+          "keep": [
+            "remainder"
+          ]
+        },
+        "intent_confidence": 0.8602809309959412,
+        "scope_confidence": 0.9984403252601624,
+        "change_confidence": 0.6486949920654297
+      }
+    },
+    {
+      "instruction": "Only the bit between 0.75 and 2.75 seconds belongs in the new clip.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.75,
+          "end_s": 2.75
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {
+          "start": [
+            "0."
+          ],
+          "amount": [
+            "75"
+          ],
+          "end": [
+            "2.75"
+          ]
+        },
+        "intent_confidence": 0.9159504771232605,
+        "scope_confidence": 0.9997697472572327,
+        "change_confidence": 0.9993183612823486
+      }
+    },
+    {
+      "instruction": "Let the first two seconds breathe for 25 percent more time.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "two"
+          ],
+          "amount": [
+            "25 percent more"
+          ]
+        },
+        "intent_confidence": 0.9785776138305664,
+        "scope_confidence": 0.9999104738235474,
+        "change_confidence": 0.9999712705612183
+      }
+    },
+    {
+      "instruction": "I need the final two and a half seconds to last 40% longer.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 6.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.7142857142857143
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "suffix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "two and a half"
+          ],
+          "amount": [
+            "40%"
+          ]
+        },
+        "intent_confidence": 0.5309473872184753,
+        "scope_confidence": 0.988237202167511,
+        "change_confidence": 0.9920850396156311
+      }
+    },
+    {
+      "instruction": "From 0.7 to 3.7 seconds, bump up the time spent there by 35%.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.7,
+          "end_s": 3.7
+        },
+        "parameters": {
+          "speed_factor": 0.7407407407407407
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.7,
+          "end_s": 3.7
+        },
+        "parameters": {
+          "speed_factor": 1.5384615384615383
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.7,
+          "end_s": 3.7
+        },
+        "parameters": {
+          "speed_factor": 1.5384615384615383
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "shorter",
+        "spans": {
+          "start": [
+            "0.7"
+          ],
+          "end": [
+            "3.7"
+          ],
+          "amount": [
+            "35%"
+          ]
+        },
+        "intent_confidence": 0.8731057643890381,
+        "scope_confidence": 0.9999871253967285,
+        "change_confidence": 0.8854286074638367
+      }
+    },
+    {
+      "instruction": "During the opening three seconds, increase how long it runs by twenty-five percent.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "three"
+          ],
+          "amount": [
+            "twenty-five percent"
+          ]
+        },
+        "intent_confidence": 0.8792762160301208,
+        "scope_confidence": 0.9998102784156799,
+        "change_confidence": 0.8264561891555786
+      }
+    },
+    {
+      "instruction": "Shave 18% off how long the bit between 2 and 6 seconds lasts.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 6.0
+        },
+        "parameters": {
+          "speed_factor": 1.2195121951219512
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 6.0
+        },
+        "parameters": {
+          "speed_factor": 1.2195121951219512
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 6.0
+        },
+        "parameters": {
+          "speed_factor": 1.2195121951219512
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "shorter",
+        "spans": {
+          "amount": [
+            "18%"
+          ],
+          "start": [
+            "2"
+          ],
+          "end": [
+            "6"
+          ]
+        },
+        "intent_confidence": 0.9916051626205444,
+        "scope_confidence": 0.9999797344207764,
+        "change_confidence": 0.9353146553039551
+      }
+    },
+    {
+      "instruction": "For the final three seconds, knock 25% off the time the segment takes.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 6.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 1.3333333333333333
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "suffix",
+        "change": "shorter",
+        "spans": {
+          "length": [
+            "three"
+          ],
+          "amount": [
+            "25%"
+          ]
+        },
+        "intent_confidence": 0.9998601675033569,
+        "scope_confidence": 0.9996564388275146,
+        "change_confidence": 0.7286726236343384
+      }
+    },
+    {
+      "instruction": "The opening 2.75 seconds ought to take 12 percent less time.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.75
+        },
+        "parameters": {
+          "speed_factor": 1.1363636363636365
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "retime",
+        "scope": "prefix",
+        "change": "shorter",
+        "spans": {
+          "length": [
+            "2."
+          ],
+          "end": [
+            "75"
+          ],
+          "amount": [
+            "12 percent"
+          ]
+        },
+        "intent_confidence": 0.9998852014541626,
+        "scope_confidence": 0.9927484393119812,
+        "change_confidence": 0.9890186786651611
+      }
+    },
+    {
+      "instruction": "Between 1.1 and 2.6 seconds, dial the playback rate back by 25%.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.1,
+          "end_s": 2.6
+        },
+        "parameters": {
+          "speed_factor": 0.75
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "start": [
+            "1.1"
+          ],
+          "end": [
+            "2.6"
+          ],
+          "amount": [
+            "25%"
+          ]
+        },
+        "intent_confidence": 0.999994158744812,
+        "scope_confidence": 0.9998076558113098,
+        "change_confidence": 0.5019975900650024
+      }
+    },
+    {
+      "instruction": "Bump the playback rate up 20 percent between 1.7 and 5.4 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.7,
+          "end_s": 5.4
+        },
+        "parameters": {
+          "speed_factor": 1.2
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.7,
+          "end_s": 5.4
+        },
+        "parameters": {
+          "speed_factor": 1.2
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.7,
+          "end_s": 5.4
+        },
+        "parameters": {
+          "speed_factor": 1.2
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "speed_up",
+        "spans": {
+          "amount": [
+            "20 percent"
+          ],
+          "start": [
+            "1.7"
+          ],
+          "end": [
+            "5.4"
+          ]
+        },
+        "intent_confidence": 0.9999841451644897,
+        "scope_confidence": 0.9999834299087524,
+        "change_confidence": 0.9705983400344849
+      }
+    },
+    {
+      "instruction": "Ease off the speed by 18% in the opening two and a half seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.5
+        },
+        "parameters": {
+          "speed_factor": 0.8200000000000001
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.5
+        },
+        "parameters": {
+          "speed_factor": 0.8200000000000001
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.5
+        },
+        "parameters": {
+          "speed_factor": 0.8200000000000001
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "prefix",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "18%"
+          ],
+          "length": [
+            "two and a half"
+          ]
+        },
+        "intent_confidence": 0.9997511506080627,
+        "scope_confidence": 0.9889624714851379,
+        "change_confidence": 0.999915599822998
+      }
+    },
+    {
+      "instruction": "The closing 2.25 seconds should move 15% quicker.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 6.85,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 1.15
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 6.85,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 6.85,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "suffix",
+        "change": "speed_down",
+        "spans": {
+          "length": [
+            "2.25"
+          ],
+          "amount": [
+            "15%"
+          ]
+        },
+        "intent_confidence": 0.9925892353057861,
+        "scope_confidence": 0.7909350395202637,
+        "change_confidence": 0.997171938419342
+      }
+    },
+    {
+      "instruction": "Across the entire clip, show the action 30 percent more slowly.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.7
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "whole",
+        "change": "speed_down",
+        "spans": {},
+        "intent_confidence": 0.9951236844062805,
+        "scope_confidence": 0.9665446281433105,
+        "change_confidence": 0.9904453754425049
+      }
+    },
+    {
+      "instruction": "The whole piece should take twenty percent more time to play.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "whole",
+        "change": "longer",
+        "spans": {
+          "amount": [
+            "twenty percent more"
+          ]
+        },
+        "intent_confidence": 0.9945265650749207,
+        "scope_confidence": 0.9998427629470825,
+        "change_confidence": 0.9991216063499451
+      }
+    },
+    {
+      "instruction": "I want the marked portion to run 15% quicker.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 1.15
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.85
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "selection",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "15%"
+          ]
+        },
+        "intent_confidence": 0.9996132254600525,
+        "scope_confidence": 0.9911884069442749,
+        "change_confidence": 0.8190613985061646
+      }
+    },
+    {
+      "instruction": "For the portion between 2.2 and 3.8 seconds, aim for playback at 1.35x.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.2,
+          "end_s": 3.8
+        },
+        "parameters": {
+          "speed_factor": 1.35
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.2,
+          "end_s": 3.8
+        },
+        "parameters": {
+          "speed_factor": 1.35
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.2,
+          "end_s": 3.8
+        },
+        "parameters": {
+          "speed_factor": 1.35
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {
+          "start": [
+            "2.2"
+          ],
+          "end": [
+            "3.8"
+          ],
+          "amount": [
+            "1.35x"
+          ]
+        },
+        "intent_confidence": 0.9999983310699463,
+        "scope_confidence": 0.9999933242797852,
+        "change_confidence": 0.9999986886978149
+      }
+    },
+    {
+      "instruction": "Run the trailing two seconds at 0.75 times the original rate.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 7.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.75
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 7.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.75
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 7.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 0.75
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "suffix",
+        "change": "factor",
+        "spans": {
+          "length": [
+            "two"
+          ],
+          "amount": [
+            "0.75 times"
+          ]
+        },
+        "intent_confidence": 0.9862421751022339,
+        "scope_confidence": 0.8268160820007324,
+        "change_confidence": 0.9999657869338989
+      }
+    },
+    {
+      "instruction": "Use 1.25x rate on the opening 3.25 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.25
+        },
+        "parameters": {
+          "speed_factor": 1.25
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "retime",
+        "scope": "prefix",
+        "change": "factor",
+        "spans": {
+          "amount": [
+            "1.25x"
+          ],
+          "length": [
+            "3"
+          ]
+        },
+        "intent_confidence": 0.628145694732666,
+        "scope_confidence": 0.8580646514892578,
+        "change_confidence": 0.9999359846115112
+      }
+    },
+    {
+      "instruction": "Beyond 3.4 seconds, push up the playback speed by 15%.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 3.4,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "speed_factor": 1.15
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "retime",
+        "scope": "before",
+        "change": "speed_up",
+        "spans": {
+          "length": [
+            "3.4"
+          ],
+          "amount": [
+            "up",
+            "15%"
+          ]
+        },
+        "intent_confidence": 0.9999984502792358,
+        "scope_confidence": 0.9196032285690308,
+        "change_confidence": 0.9946625828742981
+      }
+    },
+    {
+      "instruction": "Stretch the part before 2.2 seconds so it takes 10% more time.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.2
+        },
+        "parameters": {
+          "speed_factor": 0.9090909090909091
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.2
+        },
+        "parameters": {
+          "speed_factor": 0.9090909090909091
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.2
+        },
+        "parameters": {
+          "speed_factor": 0.9090909090909091
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "before",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "2.2"
+          ],
+          "amount": [
+            "10%"
+          ]
+        },
+        "intent_confidence": 0.98964524269104,
+        "scope_confidence": 0.987004816532135,
+        "change_confidence": 0.9978044629096985
+      }
+    },
+    {
+      "instruction": "I need 25% extra time in the opening three seconds. Leave everything outside that opening alone.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": true
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "amount": [
+            "25% extra"
+          ],
+          "length": [
+            "opening",
+            "three",
+            "opening"
+          ],
+          "keep": [
+            "everything outside that"
+          ]
+        },
+        "intent_confidence": 0.8815720677375793,
+        "scope_confidence": 0.9999920129776001,
+        "change_confidence": 0.949475109577179
+      }
+    },
+    {
+      "instruction": "The movement from 2.5 to 4.75 seconds needs a 20% drop in speed. Keep the rest of the motion as it was.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 2.5,
+          "end_s": 4.75
+        },
+        "parameters": {
+          "speed_factor": 0.8
+        },
+        "preserve_outside": true
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.5,
+          "end_s": 4.75
+        },
+        "parameters": {
+          "prompt": "a"
+        },
+        "preserve_outside": true
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.5,
+          "end_s": 4.75
+        },
+        "parameters": {
+          "prompt": "a"
+        },
+        "preserve_outside": true
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "start": [
+            "2.5"
+          ],
+          "end": [
+            "4.75"
+          ],
+          "target": [
+            "a"
+          ],
+          "amount": [
+            "20%"
+          ],
+          "keep": [
+            "the rest"
+          ]
+        },
+        "intent_confidence": 0.8651256561279297,
+        "scope_confidence": 0.9999905824661255,
+        "change_confidence": 0.9997919201850891
+      }
+    },
+    {
+      "instruction": "Could the span between 3 and 6.5 seconds finish 20% sooner?",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 3.0,
+          "end_s": 6.5
+        },
+        "parameters": {
+          "speed_factor": 1.25
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 3.0,
+          "end_s": 6.5
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 3.0,
+          "end_s": 6.5
+        },
+        "parameters": {
+          "speed_factor": 0.8333333333333334
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "3"
+          ],
+          "end": [
+            "6.5"
+          ],
+          "amount": [
+            "20%"
+          ]
+        },
+        "intent_confidence": 0.9994906187057495,
+        "scope_confidence": 0.9999752044677734,
+        "change_confidence": 0.9971017241477966
+      }
+    },
+    {
+      "instruction": "Pick up the pace by 25% through the first one and a half seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "retime",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 1.5
+        },
+        "parameters": {
+          "speed_factor": 1.25
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "prefix",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "25"
+          ],
+          "length": [
+            "one",
+            "a"
+          ]
+        },
+        "intent_confidence": 0.511924147605896,
+        "scope_confidence": 0.9998010993003845,
+        "change_confidence": 0.9971707463264465
+      }
+    },
+    {
+      "instruction": "For the opening three seconds, put in a small bow instead of the existing movement.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a small bow"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a small bow"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a small bow"
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "factor",
+        "spans": {
+          "length": [
+            "three"
+          ],
+          "target": [
+            "a small bow"
+          ]
+        },
+        "intent_confidence": 0.9999990463256836,
+        "scope_confidence": 0.9999582767486572,
+        "change_confidence": 0.7196150422096252
+      }
+    },
+    {
+      "instruction": "Make the ending two seconds consist of a pair of side steps instead.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 7.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a pair of side steps"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "two"
+          ],
+          "target": [
+            "a",
+            "pair of side steps"
+          ]
+        },
+        "intent_confidence": 0.9999949932098389,
+        "scope_confidence": 0.7071893811225891,
+        "change_confidence": 0.7155016660690308
+      }
+    },
+    {
+      "instruction": "Where the clip is between 1.5 and 4 seconds, trade the original movement for a careful crouch.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.5,
+          "end_s": 4.0
+        },
+        "parameters": {
+          "prompt": "a careful crouch"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.5,
+          "end_s": 4.0
+        },
+        "parameters": {
+          "prompt": "a careful crouch"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.5,
+          "end_s": 4.0
+        },
+        "parameters": {
+          "prompt": "a careful crouch"
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {
+          "start": [
+            "1.5"
+          ],
+          "end": [
+            "4"
+          ],
+          "target": [
+            "a careful crouch"
+          ]
+        },
+        "intent_confidence": 0.9998651742935181,
+        "scope_confidence": 0.9999446868896484,
+        "change_confidence": 0.9506376385688782
+      }
+    },
+    {
+      "instruction": "Use an exaggerated shrug as a stand-in for what happens from 2.3 to 5.6 seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.3,
+          "end_s": 5.6
+        },
+        "parameters": {
+          "prompt": "an exaggerated shrug"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "target": [
+            "exaggerated shrug",
+            "a stand-"
+          ],
+          "start": [
+            "2.3"
+          ],
+          "end": [
+            "5.6"
+          ]
+        },
+        "intent_confidence": 0.8780779838562012,
+        "scope_confidence": 0.9999986886978149,
+        "change_confidence": 0.5631791353225708
+      }
+    },
+    {
+      "instruction": "At two through five seconds, change the action into a slow pivot to the right.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 2.0,
+          "end_s": 5.0
+        },
+        "parameters": {
+          "prompt": "a slow pivot to the right"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "speed_up",
+        "spans": {
+          "start": [
+            "two"
+          ],
+          "end": [
+            "five"
+          ],
+          "target": [
+            "a slow",
+            "vot",
+            "right"
+          ]
+        },
+        "intent_confidence": 0.9999144077301025,
+        "scope_confidence": 0.9939427971839905,
+        "change_confidence": 0.8422032594680786
+      }
+    },
+    {
+      "instruction": "For the first 2.65 seconds, have the actor perform a step forward and a light bow instead.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.65
+        },
+        "parameters": {
+          "prompt": "a step forward and a light bow"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "factor",
+        "spans": {
+          "length": [
+            "2.65"
+          ],
+          "target": [
+            "a step forward and",
+            "a light bow"
+          ]
+        },
+        "intent_confidence": 0.9999958276748657,
+        "scope_confidence": 0.9998195767402649,
+        "change_confidence": 0.6609677076339722
+      }
+    },
+    {
+      "instruction": "Trade the last three and a half seconds for standing with its arms crossed.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 5.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "standing with its arms crossed"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 5.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "standing with its arms crossed"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 5.6,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "standing with its arms crossed"
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "suffix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "three and a half"
+          ],
+          "target": [
+            "standing with its arms crossed"
+          ]
+        },
+        "intent_confidence": 0.9308135509490967,
+        "scope_confidence": 0.9900597333908081,
+        "change_confidence": 0.9984285235404968
+      }
+    },
+    {
+      "instruction": "In the marked portion I'd like a slow crouch followed by a rise in place of the old movement.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 1.4,
+          "end_s": 3.0
+        },
+        "parameters": {
+          "prompt": "a slow crouch followed by a rise"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "selection",
+        "change": "speed_down",
+        "spans": {
+          "target": [
+            "marked",
+            "a slow crouch followed by",
+            "a rise"
+          ]
+        },
+        "intent_confidence": 0.9996008276939392,
+        "scope_confidence": 0.9970827698707581,
+        "change_confidence": 0.6420100331306458
+      }
+    },
+    {
+      "instruction": "What happens from 0.5 to 4.5 seconds should instead be a sequence of two hops.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.5,
+          "end_s": 4.5
+        },
+        "parameters": {
+          "prompt": "a sequence of two hops"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {},
+        "intent_confidence": 0.8553702235221863,
+        "scope_confidence": 0.9237836599349976,
+        "change_confidence": 0.9999979734420776
+      }
+    },
+    {
+      "instruction": "From 3 through 5.5 seconds, sub in a left arm circling overhead and leave the surrounding trajectory untouched.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 3.0,
+          "end_s": 5.5
+        },
+        "parameters": {
+          "prompt": "a left arm circling overhead"
+        },
+        "preserve_outside": true
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 3.0,
+          "end_s": 5.5
+        },
+        "parameters": {
+          "prompt": "a left arm circling overhead"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "start": [
+            "3"
+          ],
+          "end": [
+            "5.5"
+          ],
+          "target": [
+            "a left arm circling overhead"
+          ]
+        },
+        "intent_confidence": 0.9998241066932678,
+        "scope_confidence": 0.999922513961792,
+        "change_confidence": 0.47179099917411804
+      }
+    },
+    {
+      "instruction": "Have one hand waving at shoulder height take over the initial two and a half seconds.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.5
+        },
+        "parameters": {
+          "prompt": "one hand waving at shoulder height"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.5
+        },
+        "parameters": {
+          "prompt": "one hand waving at shoulder height"
+        },
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.5
+        },
+        "parameters": {
+          "prompt": "one hand waving at shoulder height"
+        },
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "target": [
+            "one hand waving at shoulder height"
+          ],
+          "length": [
+            "two and a half"
+          ]
+        },
+        "intent_confidence": 0.9986164569854736,
+        "scope_confidence": 0.9206400513648987,
+        "change_confidence": 0.4739457368850708
+      }
+    },
+    {
+      "instruction": "For the ending four seconds, show a turn followed by a salute instead of the current action.",
+      "group": "paraphrase",
+      "expected": {
+        "operation": "replace",
+        "scope": {
+          "start_s": 5.1,
+          "end_s": 9.1
+        },
+        "parameters": {
+          "prompt": "a turn followed by a salute"
+        },
+        "preserve_outside": false
+      },
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "suffix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "four"
+          ],
+          "target": [
+            "a turn followed by",
+            "a salute"
+          ]
+        },
+        "intent_confidence": 0.9999922513961792,
+        "scope_confidence": 0.984809935092926,
+        "change_confidence": 0.993000864982605
+      }
+    },
+    {
+      "instruction": "Don't trim from 1.5 to 3.5 seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {},
+        "intent_confidence": 0.8280375003814697,
+        "scope_confidence": 0.9999924898147583,
+        "change_confidence": 0.9994795918464661
+      }
+    },
+    {
+      "instruction": "Please do not speed up the opening two seconds by 25%.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "prefix",
+        "change": "speed_down",
+        "spans": {},
+        "intent_confidence": 0.8004142045974731,
+        "scope_confidence": 0.9999990463256836,
+        "change_confidence": 0.9976444840431213
+      }
+    },
+    {
+      "instruction": "The last two seconds should not be replaced with a squat.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {},
+        "intent_confidence": 0.9322379231452942,
+        "scope_confidence": 0.9977503418922424,
+        "change_confidence": 0.9211953282356262
+      }
+    },
+    {
+      "instruction": "We would rather not crop the closing three seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "suffix",
+        "change": "longer",
+        "spans": {},
+        "intent_confidence": 0.8980525135993958,
+        "scope_confidence": 0.976360559463501,
+        "change_confidence": 0.9899124503135681
+      }
+    },
+    {
+      "instruction": "Can you smooth the motion from 2 to 5 seconds?",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {},
+        "intent_confidence": 0.9831588268280029,
+        "scope_confidence": 0.9998750686645508,
+        "change_confidence": 0.5915799736976624
+      }
+    },
+    {
+      "instruction": "Please lift the right hand by 12 cm during the opening two seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "speed_down",
+        "spans": {
+          "target": [
+            "lift",
+            "right hand"
+          ],
+          "amount": [
+            "12"
+          ],
+          "length": [
+            "two"
+          ]
+        },
+        "intent_confidence": 0.9940032362937927,
+        "scope_confidence": 0.9999760389328003,
+        "change_confidence": 0.7632414102554321
+      }
+    },
+    {
+      "instruction": "Count the steps between 1 and 4 seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.0,
+          "end_s": 4.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 1.0,
+          "end_s": 4.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "1"
+          ],
+          "end": [
+            "4"
+          ]
+        },
+        "intent_confidence": 0.9029650092124939,
+        "scope_confidence": 0.9996882677078247,
+        "change_confidence": 0.9926854372024536
+      }
+    },
+    {
+      "instruction": "Show me the playback rate between 2 and 4 seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "other",
+        "scope": "absolute",
+        "change": "factor",
+        "spans": {},
+        "intent_confidence": 0.9018344283103943,
+        "scope_confidence": 0.9996440410614014,
+        "change_confidence": 0.991432785987854
+      }
+    },
+    {
+      "instruction": "Could you slow down the first two seconds?",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "prefix",
+        "change": "speed_up",
+        "spans": {
+          "length": [
+            "two"
+          ]
+        },
+        "intent_confidence": 0.7040513157844543,
+        "scope_confidence": 0.9974579215049744,
+        "change_confidence": 0.9968552589416504
+      }
+    },
+    {
+      "instruction": "Could you make the opening two seconds a bit longer?",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "hybrid": {
+        "operation": "crop",
+        "scope": {
+          "start_s": 0.0,
+          "end_s": 2.0
+        },
+        "parameters": {},
+        "preserve_outside": false
+      },
+      "predicted": {
+        "intent": "crop",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "two"
+          ]
+        },
+        "intent_confidence": 0.6544253826141357,
+        "scope_confidence": 0.9993488192558289,
+        "change_confidence": 0.9999997615814209
+      }
+    },
+    {
+      "instruction": "Please decrease the speed by 25 percent.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "retime",
+        "scope": "selection",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "25 percent"
+          ]
+        },
+        "intent_confidence": 0.9993676543235779,
+        "scope_confidence": 0.601417601108551,
+        "change_confidence": 0.9997081160545349
+      }
+    },
+    {
+      "instruction": "Crop from 8 to 15 seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "8"
+          ],
+          "end": [
+            "15"
+          ]
+        },
+        "intent_confidence": 0.9999781847000122,
+        "scope_confidence": 0.9994730353355408,
+        "change_confidence": 0.9783771634101868
+      }
+    },
+    {
+      "instruction": "Crop from 4 to 2 seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "absolute",
+        "change": "longer",
+        "spans": {
+          "start": [
+            "4"
+          ],
+          "end": [
+            "2"
+          ]
+        },
+        "intent_confidence": 0.9999446868896484,
+        "scope_confidence": 0.9999904632568359,
+        "change_confidence": 0.9936961531639099
+      }
+    },
+    {
+      "instruction": "Slow down by 120% from 2 to 4 seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "retime",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "120"
+          ],
+          "start": [
+            "2"
+          ],
+          "end": [
+            "4"
+          ]
+        },
+        "intent_confidence": 0.7039918303489685,
+        "scope_confidence": 0.9999936819076538,
+        "change_confidence": 0.99955815076828
+      }
+    },
+    {
+      "instruction": "Put in a bow at some point.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "selection",
+        "change": "longer",
+        "spans": {
+          "target": [
+            "a bow"
+          ]
+        },
+        "intent_confidence": 0.852867603302002,
+        "scope_confidence": 0.9789788126945496,
+        "change_confidence": 0.9987667798995972
+      }
+    },
+    {
+      "instruction": "Trim the opening half.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "crop",
+        "scope": "prefix",
+        "change": "speed_up",
+        "spans": {},
+        "intent_confidence": 0.9999607801437378,
+        "scope_confidence": 0.9992546439170837,
+        "change_confidence": 0.6571160554885864
+      }
+    },
+    {
+      "instruction": "Keep either the initial two seconds or the final three seconds.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "prefix",
+        "change": "longer",
+        "spans": {
+          "length": [
+            "two",
+            "three"
+          ]
+        },
+        "intent_confidence": 0.6210333704948425,
+        "scope_confidence": 0.9991100430488586,
+        "change_confidence": 0.998981773853302
+      }
+    },
+    {
+      "instruction": "Increase speed by 20% between 1 and 3 seconds, then swap the last two seconds for a bow.",
+      "group": "abstain",
+      "expected": null,
+      "rules": null,
+      "hierarchical": null,
+      "hybrid": null,
+      "predicted": {
+        "intent": "replace",
+        "scope": "absolute",
+        "change": "speed_down",
+        "spans": {
+          "amount": [
+            "20%"
+          ],
+          "start": [
+            "1"
+          ],
+          "end": [
+            "3"
+          ],
+          "length": [
+            "two"
+          ],
+          "target": [
+            "a bow"
+          ]
+        },
+        "intent_confidence": 0.9994314312934875,
+        "scope_confidence": 0.9997580647468567,
+        "change_confidence": 0.997319757938385
+      }
+    }
+  ]
+}

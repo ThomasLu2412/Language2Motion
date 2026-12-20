@@ -1,0 +1,10 @@
+{"command":{"text":"Include the first 2.25 seconds in the excerpt, with the rest removed.","intent":"crop","scope":"prefix","change":"","spans":[["length",18,22]],"group":"crop_polarity"},"status":"ready","remove":false}
+{"command":{"text":"Cut the first 2.25 seconds off the clip, leaving what follows.","intent":"crop","scope":"prefix","change":"","spans":[["length",14,18]],"group":"crop_polarity"},"status":"ready","remove":true}
+{"command":{"text":"Include the last 2.25 seconds in the excerpt, with the rest removed.","intent":"crop","scope":"suffix","change":"","spans":[["length",17,21]],"group":"crop_polarity"},"status":"ready","remove":false}
+{"command":{"text":"Cut the last 2.25 seconds off the clip, leaving what precedes them.","intent":"crop","scope":"suffix","change":"","spans":[["length",13,17]],"group":"crop_polarity"},"status":"ready","remove":true}
+{"command":{"text":"Include the first 1.6 seconds in the excerpt, with the rest removed.","intent":"crop","scope":"prefix","change":"","spans":[["length",18,21]],"group":"crop_polarity"},"status":"ready","remove":false}
+{"command":{"text":"Cut the first 1.6 seconds off the clip, leaving what follows.","intent":"crop","scope":"prefix","change":"","spans":[["length",14,17]],"group":"crop_polarity"},"status":"ready","remove":true}
+{"command":{"text":"Include the last 1.6 seconds in the excerpt, with the rest removed.","intent":"crop","scope":"suffix","change":"","spans":[["length",17,20]],"group":"crop_polarity"},"status":"ready","remove":false}
+{"command":{"text":"Cut the last 1.6 seconds off the clip, leaving what precedes them.","intent":"crop","scope":"suffix","change":"","spans":[["length",13,16]],"group":"crop_polarity"},"status":"ready","remove":true}
+{"command":{"text":"Include the first 3.2 seconds in the excerpt, with the rest removed.","intent":"crop","scope":"prefix","change":"","spans":[["length",18,21]],"group":"crop_polarity"},"status":"ready","remove":false}
+{"command":{"text":"Cut the first 3.2 seconds off the clip, leaving what follows.","intent":"crop","scope":"prefix","change":"","spans":[["length",14,17]],"group":"crop_polarity"},"status":"ready","remove":true}

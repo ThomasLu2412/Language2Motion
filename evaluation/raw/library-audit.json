@@ -1,0 +1,1601 @@
+{
+  "summary": {
+    "inputs": 1186,
+    "indexed": 1173,
+    "categories": {
+      "Dance": 6,
+      "Squat & lunge": 4,
+      "Kick": 2,
+      "Jump": 2,
+      "Walking & turning": 53,
+      "Chair & sitting": 328,
+      "Table & objects": 148,
+      "Other": 517,
+      "Gesture": 19,
+      "Running": 94
+    },
+    "formats": {
+      "converted_csv": 13,
+      "sonic_npz": 1160
+    },
+    "skipped_counts": {
+      "duplicate": 13,
+      "incompatible": 301
+    },
+    "scene_metadata_count": 580,
+    "min_duration_s": 1.8666666666666667,
+    "max_duration_s": 137.36666666666667
+  },
+  "excluded": [
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/dance_in_da_party_001__A464",
+      "status": "duplicate",
+      "of": "sonic-dance_in_da_party_001__a464"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/dance_in_da_party_001__A464_M",
+      "status": "duplicate",
+      "of": "sonic-dance_in_da_party_001__a464_m"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/forward_lunge_R_001__A359_M",
+      "status": "duplicate",
+      "of": "sonic-forward_lunge_r_001__a359_m"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/macarena_001__A545",
+      "status": "duplicate",
+      "of": "sonic-macarena_001__a545"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/macarena_001__A545_M",
+      "status": "duplicate",
+      "of": "sonic-macarena_001__a545_m"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/neutral_kick_R_001__A543",
+      "status": "duplicate",
+      "of": "sonic-neutral_kick_r_001__a543"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/neutral_kick_R_001__A543_M",
+      "status": "duplicate",
+      "of": "sonic-neutral_kick_r_001__a543_m"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/squat_001__A359",
+      "status": "duplicate",
+      "of": "sonic-squat_001__a359"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/tired_forward_lunge_R_001__A359_M",
+      "status": "duplicate",
+      "of": "sonic-tired_forward_lunge_r_001__a359_m"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/tired_one_leg_jumping_R_001__A359",
+      "status": "duplicate",
+      "of": "sonic-tired_one_leg_jumping_r_001__a359"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/tired_one_leg_jumping_R_001__A359_M",
+      "status": "duplicate",
+      "of": "sonic-tired_one_leg_jumping_r_001__a359_m"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/walking_quip_360_R_002__A428",
+      "status": "duplicate",
+      "of": "sonic-walking_quip_360_r_002__a428"
+    },
+    {
+      "source": "Projects/HMG_plus_TYwork/gear_sonic_deploy/reference/example/walking_quip_360_R_002__A428_M",
+      "status": "duplicate",
+      "of": "sonic-walking_quip_360_r_002__a428_m"
+    },
+    {
+      "source": "Data/arctic_sonic/s01__box_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__capsulemachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__espressomachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__ketchup_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__laptop_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__laptop_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__laptop_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__microwave_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__mixer_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__scissors_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__waffleiron_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s01__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__box_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__capsulemachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__espressomachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__ketchup_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__ketchup_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__ketchup_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__laptop_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__microwave_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__microwave_use_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__mixer_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__mixer_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__mixer_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__scissors_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__waffleiron_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s02__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__box_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__capsulemachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__espressomachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__espressomachine_use_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__ketchup_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__laptop_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__microwave_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__mixer_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__notebook_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__scissors_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s04__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__box_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__capsulemachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__espressomachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__ketchup_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__laptop_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__microwave_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__mixer_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__notebook_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__phone_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__phone_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__scissors_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__scissors_use_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__waffleiron_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s05__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__box_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__box_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__capsulemachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__espressomachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__espressomachine_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__espressomachine_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__ketchup_grab_01_retake2/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__laptop_use_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__laptop_use_02_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__microwave_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__mixer_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__notebook_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__scissors_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__waffleiron_grab_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__waffleiron_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s06__waffleiron_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__box_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__espressomachine_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__ketchup_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__laptop_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__microwave_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__mixer_grab_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__scissors_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__waffleiron_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s07__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__box_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__box_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__capsulemachine_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__capsulemachine_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__espressomachine_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__ketchup_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__ketchup_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__laptop_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__laptop_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__microwave_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__microwave_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__mixer_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__mixer_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__notebook_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__notebook_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__phone_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__phone_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__phone_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__scissors_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__scissors_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__waffleiron_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s08__waffleiron_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__capsulemachine_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__capsulemachine_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__espressomachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__espressomachine_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__espressomachine_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__ketchup_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__ketchup_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__laptop_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__laptop_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__microwave_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__microwave_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__microwave_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__microwave_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__mixer_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__mixer_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__notebook_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__notebook_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__phone_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__scissors_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__scissors_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__waffleiron_use_03/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s09__waffleiron_use_04/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__box_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__box_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__capsulemachine_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__capsulemachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__espressomachine_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__ketchup_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__ketchup_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__ketchup_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__laptop_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__laptop_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__mixer_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__mixer_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__notebook_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__notebook_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__phone_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__phone_use_01_retake/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__phone_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__scissors_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__waffleiron_grab_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__waffleiron_use_01/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    },
+    {
+      "source": "Data/arctic_sonic/s10__waffleiron_use_02/episode.npz",
+      "status": "incompatible",
+      "reason": "Grounding robot_state/latent export lacks absolute root position and wxyz pose."
+    }
+  ]
+}

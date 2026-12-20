@@ -1,0 +1,754 @@
+{
+ "rows": [
+  {
+   "instruction": "Remove the interior between 0.85 and 4.25 seconds and save both remaining sides together.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Remove from 2 to 5 seconds and leave the rest in the exported copy.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Delete from 0 to 2 seconds and export the remainder.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Discard after 6 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 6.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 6.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Export the first 1.8 seconds and the last 1.7 seconds in one clip.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Keep from 1 to 2 seconds and from 5 to 6 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Keep between 1 and 2 seconds together with the section from 4 to 5 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Stitch the first two seconds together with the final one and a half seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Join a little from the beginning with some of the ending.",
+   "gold": null,
+   "selection_s": null,
+   "group": "set",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Crop from 1 to 4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 4.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 4.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Retain the last three seconds and throw away the beginning.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Keep the first two seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Crop the last 1.2 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 7.9,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 7.8999999999999995,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Extract from 2.5 to 5 seconds to a separate clip.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.5,
+     "end_s": 5.0
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "set",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Crop until the cut ends at 3.5 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "End the export at 2.2 seconds, including all the footage that leads up to it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Start the export at 2.2 seconds, including all the footage that follows.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.2,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Replace from 2 to 4 seconds with a bow.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "prompt": "a bow"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "prompt": "a bow"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "After the 1.6-second mark, replace the movement with turning the torso right while moving sideways but leave all other footage alone.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.6,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Before 2.5 seconds, replace the movement with a nod.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {
+     "prompt": "a nod"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {
+     "prompt": "a nod"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Replace from 1 to 3 seconds with a wave then a step.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave then a step"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave then a step"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Replace from 1 to 3 seconds with a wave, then crop the last second.",
+   "gold": null,
+   "selection_s": null,
+   "group": "bounds",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "In the part between 1.65 and 5 seconds, drop in one forward hop followed by steady walking.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.65,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "one forward hop followed by steady walking"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.65,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "prompt": "one forward hop followed by steady walking"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Replace from 0 to 1 second with a pause.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.0
+    },
+    "parameters": {
+     "prompt": "a pause"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "bounds",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.0
+    },
+    "parameters": {
+     "prompt": "a pause"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Between 2.05 and 3.55 seconds, trim the time by 16%, preserving everything outside.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.05,
+     "end_s": 3.55
+    },
+    "parameters": {
+     "speed_factor": 1.1904761904761905
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Shorten the duration by 20% from 1 to 4 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Reduce the playback speed by 20% from 1 to 4 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 4.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Increase the playback speed by 25% from 2 to 5 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Increase the duration by 25% from 2 to 5 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Play the whole clip at 1.25x.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Slow down from 1 to 3 seconds by 20%.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Speed up between 1.05 and 3.7 seconds by 20%, but leave all other footage intact.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.05,
+     "end_s": 3.7
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "direction",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.05,
+     "end_s": 3.7
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "For footage prior to 4.85 seconds don't slow playback by 27%.",
+   "gold": null,
+   "selection_s": null,
+   "group": "negation",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For review, do not export the first 2 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "negation",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "During the opening 2 seconds, do not replace the movement with a bow.",
+   "gold": null,
+   "selection_s": null,
+   "group": "negation",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, do not discard material prior to 1.8 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "negation",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Replace from 1 to 3 seconds with a wave and do not change the rest.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "negation",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Do not change the rest; replace from 1 to 3 seconds with a wave.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "negation",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Replace from 1 to 3 seconds with a wave, leaving the surrounding motion untouched.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "negation",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Replace from 1 to 3 seconds with a wave, with all other footage preserved.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "negation",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a wave"
+    },
+    "preserve_outside": true
+   }
+  }
+ ]
+}

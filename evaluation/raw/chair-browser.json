@@ -1,0 +1,107 @@
+{
+  "browser": "156.0.8078.4",
+  "commands": [
+    {
+      "instruction": "Sit on chair B instead of chair A.",
+      "target": "B"
+    },
+    {
+      "instruction": "Walk to chair B and sit down.",
+      "target": "B"
+    },
+    {
+      "instruction": "Sit on the orange chair.",
+      "target": "B"
+    },
+    {
+      "instruction": "Change the sitting target to chair B.",
+      "target": "B"
+    },
+    {
+      "instruction": "Switch from chair A to chair B.",
+      "target": "B"
+    },
+    {
+      "instruction": "Sit on chair A instead of chair B.",
+      "target": "A"
+    },
+    {
+      "instruction": "Sit on the teal chair.",
+      "target": "A"
+    },
+    {
+      "instruction": "Return to chair A.",
+      "target": "A"
+    }
+  ],
+  "error_cases": [
+    "Make the robot dance.",
+    "Sit on chair C.",
+    "Sit on chair A or chair B.",
+    "Switch from chair B to chair B."
+  ],
+  "initial_root_m": [
+    0.031361,
+    -0.200717,
+    0.785984
+  ],
+  "rendered_seated_root_m": {
+    "A": [
+      -0.002773,
+      0.850861,
+      0.503425
+    ],
+    "B": [
+      0.716909,
+      0.872281,
+      0.503425
+    ]
+  },
+  "fixed_rendered_chairs": [
+    {
+      "position": [
+        -0.0019894417316199155,
+        0.8135198369040797,
+        0.34072759760209687
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.6965095112463449,
+        0.7175475599173743
+      ],
+      "size": [
+        0.36,
+        0.38,
+        0.025
+      ]
+    },
+    {
+      "position": [
+        0.7176918866342231,
+        0.8349391179745438,
+        0.34072759760209687
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.6965095112463449,
+        0.7175475599173743
+      ],
+      "size": [
+        0.36,
+        0.38,
+        0.025
+      ]
+    }
+  ],
+  "seated_root_shift_m": 0.7200006927246668,
+  "connection_plus_seated_motion_route_verified": true,
+  "play_pause_seek_orbit_zoom_reset": true,
+  "original_and_edited_restored_at_same_playhead": true,
+  "chair_page_post_requests": 0,
+  "chair_demo_playback": true,
+  "main_editor_crop_frames": 100,
+  "page_errors": [],
+  "http_errors": []
+}

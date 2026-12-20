@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preview and edit Unitree G1 motion with English instructions.">
+  <title>Language2Motion</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="mark" aria-hidden="true"></span><span id="version-name">Language2Motion</span></div>
+    <span class="platform">Unitree G1</span>
+  </header>
+  <main>
+    <div class="page-title">
+      <h1>Motion editor</h1>
+      <button id="sample" type="button" aria-haspopup="dialog" disabled>Loading G1 motion…</button>
+      <dialog id="motion-library" aria-labelledby="library-title">
+        <div class="library-top">
+          <h2 id="library-title">Motion library</h2>
+          <button id="library-close" type="button">Close</button>
+        </div>
+        <div class="library-filters">
+          <label>Search motions<input id="motion-search" type="search" placeholder="e.g. walking, sit, dance"></label>
+          <label>Category<select id="motion-category"><option value="">All categories</option></select></label>
+        </div>
+        <p id="library-summary" class="note" aria-live="polite"></p>
+        <ul id="motion-results" aria-label="Matching motions"></ul>
+      </dialog>
+    </div>
+    <div class="workspace">
+      <section class="stage" aria-label="Motion preview">
+        <div class="stage-top">
+          <div class="versions" aria-label="Motion version">
+            <button id="original" type="button" aria-pressed="true" disabled>Original</button>
+            <button id="edited" type="button" aria-pressed="false" disabled>Edited</button>
+            <select id="version-history" aria-label="Motion history" hidden></select>
+          </div>
+          <button id="reset" class="reset" type="button" disabled>Reset view</button>
+        </div>
+        <div id="viewport" aria-label="Interactive G1 model">
+          <p id="loading" role="status">Loading robot meshes…</p>
+        </div>
+        <div class="playback">
+          <button id="play" type="button" aria-label="Play" disabled><span class="play-icon"></span></button>
+          <input id="timeline" type="range" min="0" max="1" step="0.001" value="0" aria-label="Playback time" disabled>
+          <output id="time" for="timeline">0.00 / 0.00 s</output>
+        </div>
+        <div class="stage-footer">
+          <span id="track-info">Loading reference</span>
+          <span>Drag to orbit · Scroll to zoom</span>
+        </div>
+      </section>
+      <aside class="editor" aria-label="Edit instruction">
+        <h2>Edit motion</h2>
+        <p id="editing-base" class="note"></p>
+        <form id="edit-form">
+          <fieldset id="selection" class="selection" hidden>
+            <legend>Time selection</legend>
+            <div class="selection-fields">
+              <label>Start (s)<input id="selection-start" type="number" min="0" step="any" inputmode="decimal"></label>
+              <label>End (s)<input id="selection-end" type="number" min="0" step="any" inputmode="decimal"></label>
+            </div>
+            <div class="selection-actions">
+              <button id="selection-start-here" type="button">Set start at playhead</button>
+              <button id="selection-end-here" type="button">Set end at playhead</button>
+              <button id="clear-selection" type="button">Clear selection</button>
+            </div>
+          </fieldset>
+          <label for="instruction">English instruction</label>
+          <p class="note">Crop, change playback speed, or replace one continuous interval per edit. To crop a selection, set both time bounds and enter “Crop this section.”</p>
+          <textarea id="instruction" rows="4" placeholder="Slow down by 20% from 2 to 4 seconds" required maxlength="1500" disabled></textarea>
+          <div class="examples" aria-label="Example instructions">
+            <button id="example-crop" type="button" disabled>Crop example</button>
+            <button id="example-speed" type="button" disabled>Slow an interval</button>
+            <button id="example-replace" type="button" disabled>Replace a segment</button>
+            <button id="example-neural" type="button" hidden disabled>Conversational edit</button>
+          </div>
+          <p id="offline-note" class="note" hidden>Offline mode replays the bundled Kimodo replacement. The local server can generate new replacements.</p>
+          <details id="boundary-options">
+            <summary>Advanced · Boundary constraints</summary>
+            <label for="boundary-mode">Replacement endpoints</label>
+            <select id="boundary-mode">
+              <option value="auto">Auto</option>
+              <option value="both">Preserve both</option>
+              <option value="start">Preserve start</option>
+              <option value="end">Preserve end</option>
+              <option value="free">Free both</option>
+            </select>
+            <p class="note">Auto keeps endpoints next to retained motion. Explicit settings cannot free those endpoints.</p>
+          </details>
+          <button id="apply" type="submit" disabled>Apply edit</button>
+        </form>
+        <p id="status" role="status" aria-live="polite" hidden></p>
+        <p id="edit-plan" class="note" hidden></p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

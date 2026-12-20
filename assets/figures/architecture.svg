@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="690" viewBox="0 0 1440 690" role="img" aria-labelledby="title description">
+<title id="title">Language2Motion architecture</title>
+<desc id="description">English requests are parsed by rules and optionally a hierarchical neural decoder. Valid plans go to deterministic motion edits or constrained Kimodo replacement. Both flow into version history and the Three.js viewer. A separate two-chair prototype generates fixed-scene replay data.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#586d87"/></marker></defs>
+<rect width="1440" height="690" fill="#f5f8fc" rx="22"/>
+<g font-family="system-ui, sans-serif" fill="#172941">
+<text x="60" y="65" font-size="39" font-weight="700">Language2Motion</text>
+<text x="60" y="103" font-size="20" fill="#455b75">Structured editing, conditional replacement, and scene interaction</text>
+<rect x="60" y="165" width="216" height="82" fill="#e5eef9" stroke="#b9c8d9" rx="12"/>
+<text x="76" y="197" font-size="19" font-weight="650">English instruction</text>
+<text x="76" y="222" font-size="15" fill="#435870">Track, version, selection</text>
+<rect x="310" y="165" width="223" height="82" fill="#e5eef9" stroke="#b9c8d9" rx="12"/>
+<text x="326" y="197" font-size="19" font-weight="650">Rule-based parser</text>
+<text x="326" y="222" font-size="15" fill="#435870">Direct structured plan</text>
+<rect x="312" y="282" width="220" height="87" fill="#eeeafd" stroke="#b9c8d9" rx="12"/>
+<text x="328" y="314" font-size="19" font-weight="650">Neural fallback</text>
+<text x="328" y="339" font-size="15" fill="#435870">DistilBERT + seven heads</text>
+<rect x="582" y="282" width="217" height="87" fill="#eeeafd" stroke="#b9c8d9" rx="12"/>
+<text x="598" y="314" font-size="19" font-weight="650">Structured decoder</text>
+<text x="598" y="339" font-size="15" fill="#435870">Bind scopes and arguments</text>
+<rect x="582" y="165" width="217" height="82" fill="#e5eef9" stroke="#b9c8d9" rx="12"/>
+<text x="598" y="197" font-size="19" font-weight="650">Execution validation</text>
+<text x="598" y="222" font-size="15" fill="#435870">Plan and interval checks</text>
+<rect x="851" y="127" width="234" height="82" fill="#daf3ec" stroke="#b9c8d9" rx="12"/>
+<text x="867" y="159" font-size="19" font-weight="650">Deterministic editing</text>
+<text x="867" y="184" font-size="15" fill="#435870">Crop, global/local retime</text>
+<rect x="851" y="241" width="234" height="84" fill="#fff0db" stroke="#b9c8d9" rx="12"/>
+<text x="867" y="273" font-size="19" font-weight="650">Kimodo replacement</text>
+<text x="867" y="298" font-size="15" fill="#435870">Endpoint constraints</text>
+<rect x="851" y="362" width="234" height="82" fill="#fff0db" stroke="#b9c8d9" rx="12"/>
+<text x="867" y="394" font-size="19" font-weight="650">Boundary processing</text>
+<text x="867" y="419" font-size="15" fill="#435870">World recovery + blending</text>
+<rect x="1135" y="207" width="245" height="86" fill="#daf3ec" stroke="#b9c8d9" rx="12"/>
+<text x="1151" y="239" font-size="19" font-weight="650">Version history</text>
+<text x="1151" y="264" font-size="15" fill="#435870">Original, parents and results</text>
+<rect x="1135" y="384" width="245" height="85" fill="#daf3ec" stroke="#b9c8d9" rx="12"/>
+<text x="1151" y="416" font-size="19" font-weight="650">Three.js viewer</text>
+<text x="1151" y="441" font-size="15" fill="#435870">Interactive playback</text>
+<rect x="60" y="535" width="277" height="88" fill="#eeeafd" stroke="#b9c8d9" rx="12"/>
+<text x="76" y="567" font-size="19" font-weight="650">Chair retargeting prototype</text>
+<text x="76" y="592" font-size="15" fill="#435870">Rigid target + seated tail</text>
+<rect x="399" y="535" width="245" height="88" fill="#eeeafd" stroke="#b9c8d9" rx="12"/>
+<text x="415" y="567" font-size="19" font-weight="650">Precomputed A/B trajectories</text>
+<text x="415" y="592" font-size="15" fill="#435870">Fixed scene and source pose</text>
+<rect x="720" y="535" width="296" height="88" fill="#eeeafd" stroke="#b9c8d9" rx="12"/>
+<text x="736" y="567" font-size="19" font-weight="650">Chair language edit page</text>
+<text x="736" y="592" font-size="15" fill="#435870">English selection and replay</text>
+<path d="M276 206H310" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M533 206H582" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M418 247V282" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M532 325H582" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M691 282V247" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M799 186H826V168H851" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M799 220H826V283H851" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M967 325V362" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1085 168H1113V235H1135" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1085 403H1113V265H1135" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1257 293V384" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M337 578H399" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M644 578H720" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1016 579H1258V469" fill="none" stroke="#586d87" stroke-width="2.5" marker-end="url(#arrow)"/>
+</g></svg>

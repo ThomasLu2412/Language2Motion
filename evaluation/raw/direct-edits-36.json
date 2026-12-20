@@ -1,0 +1,2516 @@
+[
+  {
+    "source": "walk-turn",
+    "id": "prefix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 0.82
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 41,
+    "expected_frames": 41,
+    "fps": 50.0,
+    "duration_s": 0.82,
+    "sampling": {
+      "first_stop": [
+        0,
+        41
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/walk-turn-prefix-crop.npz",
+    "sha256": "05cebfe0c3aafda8f08e98d70da00d822f756ea1cf27a6462a58072f204aa40a"
+  },
+  {
+    "source": "walk-turn",
+    "id": "mid-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 2.548,
+        "end_s": 5.824
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 164,
+    "expected_frames": 164,
+    "fps": 50.0,
+    "duration_s": 3.28,
+    "sampling": {
+      "first_stop": [
+        128,
+        292
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/walk-turn-mid-crop.npz",
+    "sha256": "02b58eb054b12efd95baf45a3bc99e6c14c6716f34fbd0840309ecbb82cd2920"
+  },
+  {
+    "source": "walk-turn",
+    "id": "suffix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 8.48,
+        "end_s": 9.1
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 31,
+    "expected_frames": 31,
+    "fps": 50.0,
+    "duration_s": 0.62,
+    "sampling": {
+      "first_stop": [
+        424,
+        455
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/walk-turn-suffix-crop.npz",
+    "sha256": "e282deb0d370f98b59fdf3de75a6bccc4e18088dc0d96484191cb4a721a882f3"
+  },
+  {
+    "source": "walk-turn",
+    "id": "whole-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 9.1
+      },
+      "parameters": {
+        "speed_factor": 0.8
+      },
+      "preserve_outside": false
+    },
+    "frames": 455,
+    "expected_frames": 455,
+    "fps": 40.0,
+    "duration_s": 11.375,
+    "sampling": {
+      "global_clock_ratio": 0.8
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/walk-turn-whole-rate.npz",
+    "sha256": "d265f83b134fb9344c0a5dbd4e5a58da09edcc8d48e54c7eb91be1ebe41c20a0"
+  },
+  {
+    "source": "walk-turn",
+    "id": "mid-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 2.002,
+        "end_s": 5.096
+      },
+      "parameters": {
+        "speed_factor": 1.3
+      },
+      "preserve_outside": false
+    },
+    "frames": 419,
+    "expected_frames": 419,
+    "fps": 50.0,
+    "duration_s": 8.38,
+    "sampling": {
+      "source_anchors": [
+        100,
+        255
+      ],
+      "edited_anchors": [
+        100,
+        219
+      ],
+      "measured_local_ratio": 1.3025210084033614,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.011996055601738434,
+          "external_step_rotation_rad": 0.006414072182086853,
+          "root_linear": {
+            "dv": 0.08738880076989264,
+            "accel_window_max": 4.3694400384946315,
+            "external_speed": 0.5998027800869217
+          },
+          "root_angular": {
+            "dv": 0.20087480016323056,
+            "accel_window_max": 14.996308689369167,
+            "external_speed": 0.32070360910434265
+          },
+          "joint": {
+            "dv": 0.4989478796807651,
+            "accel_window_max": 24.947393984038257,
+            "external_speed": 0.7847010512466429
+          }
+        },
+        {
+          "external_step_root_m": 0.01446538644488968,
+          "external_step_rotation_rad": 0.026138292314521076,
+          "root_linear": {
+            "dv": 0.05198158327714772,
+            "accel_window_max": 2.599079163857386,
+            "external_speed": 0.7232693222444841
+          },
+          "root_angular": {
+            "dv": 0.17709830832943757,
+            "accel_window_max": 8.854915416471878,
+            "external_speed": 1.3069146157260538
+          },
+          "joint": {
+            "dv": 0.43984982742937995,
+            "accel_window_max": 21.992491371469,
+            "external_speed": 1.1958771963680486
+          }
+        }
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.011996055601738434,
+          "external_step_rotation_rad": 0.006414072182086853,
+          "root_linear": {
+            "dv": 0.08669755372499503,
+            "accel_window_max": 4.334877686249752,
+            "external_speed": 0.5998027800869217
+          },
+          "root_angular": {
+            "dv": 0.20072991848812105,
+            "accel_window_max": 15.529956046181505,
+            "external_speed": 0.32070360910434265
+          },
+          "joint": {
+            "dv": 0.5002256579978072,
+            "accel_window_max": 25.011282899890357,
+            "external_speed": 0.7847010512466429
+          }
+        },
+        {
+          "external_step_root_m": 0.01446538644488968,
+          "external_step_rotation_rad": 0.026138292314521076,
+          "root_linear": {
+            "dv": 0.051308118701905985,
+            "accel_window_max": 2.565405935095299,
+            "external_speed": 0.7232693222444841
+          },
+          "root_angular": {
+            "dv": 0.1789658506967545,
+            "accel_window_max": 8.948292534837725,
+            "external_speed": 1.3069146157260538
+          },
+          "joint": {
+            "dv": 0.44047607192927063,
+            "accel_window_max": 22.023803596463527,
+            "external_speed": 1.1958771963680486
+          }
+        }
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/walk-turn-mid-rate.npz",
+    "sha256": "702bfb84a18f15b45759c77f3e43404e8d6d61f59949e39d49ee11244dbbf7a7"
+  },
+  {
+    "source": "walk-turn",
+    "id": "boundary-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 8.559999999999999,
+        "end_s": 9.08
+      },
+      "parameters": {
+        "speed_factor": 0.8
+      },
+      "preserve_outside": false
+    },
+    "frames": 462,
+    "expected_frames": 462,
+    "fps": 50.0,
+    "duration_s": 9.24,
+    "sampling": {
+      "source_anchors": [
+        428,
+        454
+      ],
+      "edited_anchors": [
+        428,
+        461
+      ],
+      "measured_local_ratio": 0.7878787878787878,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.0013114709299103416,
+          "external_step_rotation_rad": 0.009337083608753526,
+          "root_linear": {
+            "dv": 0.009613662153423961,
+            "accel_window_max": 1.284396745558054,
+            "external_speed": 0.06557354649551707
+          },
+          "root_angular": {
+            "dv": 0.05176181675220908,
+            "accel_window_max": 8.524099658439644,
+            "external_speed": 0.4668541804376763
+          },
+          "joint": {
+            "dv": 0.05912858504112516,
+            "accel_window_max": 5.341601327446601,
+            "external_speed": 0.25806516869407836
+          }
+        },
+        null
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.0013114709299103416,
+          "external_step_rotation_rad": 0.009337083608753526,
+          "root_linear": {
+            "dv": 0.009747211109921508,
+            "accel_window_max": 1.2477615510403752,
+            "external_speed": 0.06557354649551707
+          },
+          "root_angular": {
+            "dv": 0.053839284639806584,
+            "accel_window_max": 8.45583655337247,
+            "external_speed": 0.4668541804376763
+          },
+          "joint": {
+            "dv": 0.05950999733456755,
+            "accel_window_max": 5.093922114641712,
+            "external_speed": 0.25806516869407836
+          }
+        },
+        null
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/walk-turn-boundary-rate.npz",
+    "sha256": "10f8afefcf6ae76db369ad243d784ddb8513b1ef7176fdbf2395a9a668fb58a3"
+  },
+  {
+    "source": "squat",
+    "id": "prefix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 0.82
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 41,
+    "expected_frames": 41,
+    "fps": 50.0,
+    "duration_s": 0.82,
+    "sampling": {
+      "first_stop": [
+        0,
+        41
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/squat-prefix-crop.npz",
+    "sha256": "687e3a23aa799644efdc2e2affcd8a50941281f1ba38e5dd60889999130e5fd7"
+  },
+  {
+    "source": "squat",
+    "id": "mid-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 2.3744000000000005,
+        "end_s": 5.4272
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 153,
+    "expected_frames": 153,
+    "fps": 50.0,
+    "duration_s": 3.06,
+    "sampling": {
+      "first_stop": [
+        119,
+        272
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/squat-mid-crop.npz",
+    "sha256": "17d7ee158d9f329e2f1b3aef26e0101ad123f42ec6e1164af2eb2f47b593a19b"
+  },
+  {
+    "source": "squat",
+    "id": "suffix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 7.86,
+        "end_s": 8.48
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 31,
+    "expected_frames": 31,
+    "fps": 50.0,
+    "duration_s": 0.62,
+    "sampling": {
+      "first_stop": [
+        393,
+        424
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/squat-suffix-crop.npz",
+    "sha256": "c6ee935de1115c785940c4f893adc776f3609412a74b2e513b17af29214cc36e"
+  },
+  {
+    "source": "squat",
+    "id": "whole-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 8.48
+      },
+      "parameters": {
+        "speed_factor": 1.2
+      },
+      "preserve_outside": false
+    },
+    "frames": 424,
+    "expected_frames": 424,
+    "fps": 60.0,
+    "duration_s": 7.066666666666666,
+    "sampling": {
+      "global_clock_ratio": 1.2
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/squat-whole-rate.npz",
+    "sha256": "e8af1da0bc503d6da0d515606a77b42c367d6758e6606d089c6f2ec0ab40563f"
+  },
+  {
+    "source": "squat",
+    "id": "mid-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 1.8656000000000001,
+        "end_s": 4.748800000000001
+      },
+      "parameters": {
+        "speed_factor": 0.75
+      },
+      "preserve_outside": false
+    },
+    "frames": 472,
+    "expected_frames": 472,
+    "fps": 50.0,
+    "duration_s": 9.44,
+    "sampling": {
+      "source_anchors": [
+        93,
+        237
+      ],
+      "edited_anchors": [
+        93,
+        285
+      ],
+      "measured_local_ratio": 0.75,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.016933197866912227,
+          "external_step_rotation_rad": 0.01391850327536103,
+          "root_linear": {
+            "dv": 0.04110042578854982,
+            "accel_window_max": 6.338115847789582,
+            "external_speed": 0.8466598933456114
+          },
+          "root_angular": {
+            "dv": 0.05203581704362314,
+            "accel_window_max": 11.681872913171318,
+            "external_speed": 0.6959251637680516
+          },
+          "joint": {
+            "dv": 0.11729238591273972,
+            "accel_window_max": 8.225667460602477,
+            "external_speed": 1.743613983991989
+          }
+        },
+        {
+          "external_step_root_m": 0.009744599632617028,
+          "external_step_rotation_rad": 0.00290444632782696,
+          "root_linear": {
+            "dv": 0.05525803109051111,
+            "accel_window_max": 3.6085055771049355,
+            "external_speed": 0.48722998163085135
+          },
+          "root_angular": {
+            "dv": 0.04195038516069176,
+            "accel_window_max": 10.203448605541332,
+            "external_speed": 0.14522231639134797
+          },
+          "joint": {
+            "dv": 0.06037881493623066,
+            "accel_window_max": 7.5234377029845225,
+            "external_speed": 1.5591956835950322
+          }
+        }
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.016933197866912227,
+          "external_step_rotation_rad": 0.01391850327536103,
+          "root_linear": {
+            "dv": 0.04213107482631692,
+            "accel_window_max": 6.732460416174985,
+            "external_speed": 0.8466598933456114
+          },
+          "root_angular": {
+            "dv": 0.0528680720444079,
+            "accel_window_max": 11.746746658134137,
+            "external_speed": 0.6959251637680516
+          },
+          "joint": {
+            "dv": 0.11575983924954665,
+            "accel_window_max": 8.605539708572067,
+            "external_speed": 1.743613983991989
+          }
+        },
+        {
+          "external_step_root_m": 0.009744599632617028,
+          "external_step_rotation_rad": 0.00290444632782696,
+          "root_linear": {
+            "dv": 0.054553986241386423,
+            "accel_window_max": 3.066345813140556,
+            "external_speed": 0.48722998163085135
+          },
+          "root_angular": {
+            "dv": 0.04178783528658295,
+            "accel_window_max": 9.750459223315255,
+            "external_speed": 0.14522231639134797
+          },
+          "joint": {
+            "dv": 0.0594071047260069,
+            "accel_window_max": 7.5182271494274975,
+            "external_speed": 1.5591956835950322
+          }
+        }
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/squat-mid-rate.npz",
+    "sha256": "012b4c5258faf391d282d74f963d35e9979daa2009d06b659324163fbb9d5888"
+  },
+  {
+    "source": "squat",
+    "id": "boundary-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 7.94,
+        "end_s": 8.46
+      },
+      "parameters": {
+        "speed_factor": 1.25
+      },
+      "preserve_outside": false
+    },
+    "frames": 419,
+    "expected_frames": 419,
+    "fps": 50.0,
+    "duration_s": 8.38,
+    "sampling": {
+      "source_anchors": [
+        397,
+        423
+      ],
+      "edited_anchors": [
+        397,
+        418
+      ],
+      "measured_local_ratio": 1.2380952380952381,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.0004814322382226164,
+          "external_step_rotation_rad": 0.004172443224211723,
+          "root_linear": {
+            "dv": 0.0032272279126210938,
+            "accel_window_max": 0.41007621242889014,
+            "external_speed": 0.024071611911130816
+          },
+          "root_angular": {
+            "dv": 0.057783579660579586,
+            "accel_window_max": 4.770651499130875,
+            "external_speed": 0.20862216121058613
+          },
+          "joint": {
+            "dv": 0.09762116079253849,
+            "accel_window_max": 8.785872096233815,
+            "external_speed": 0.2584353670949803
+          }
+        },
+        null
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.0004814322382226164,
+          "external_step_rotation_rad": 0.004172443224211723,
+          "root_linear": {
+            "dv": 0.0030937441310383007,
+            "accel_window_max": 0.41007621242889014,
+            "external_speed": 0.024071611911130816
+          },
+          "root_angular": {
+            "dv": 0.05926900890596043,
+            "accel_window_max": 4.92336724604848,
+            "external_speed": 0.20862216121058613
+          },
+          "joint": {
+            "dv": 0.09786251861386437,
+            "accel_window_max": 8.785872096233815,
+            "external_speed": 0.2584353670949803
+          }
+        },
+        null
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/squat-boundary-rate.npz",
+    "sha256": "fbc0be4ef5eccb2a81e5e977c8972d25e0aea6571775f9874d9c24754dc19b0e"
+  },
+  {
+    "source": "gestures",
+    "id": "prefix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 0.82
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 41,
+    "expected_frames": 41,
+    "fps": 50.0,
+    "duration_s": 0.82,
+    "sampling": {
+      "first_stop": [
+        0,
+        41
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/gestures-prefix-crop.npz",
+    "sha256": "c9dfb99f367e8ad4528b2ee763b995f0f88cfaae826bafa5f949b618a9ca80ca"
+  },
+  {
+    "source": "gestures",
+    "id": "mid-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 7.700000000000001,
+        "end_s": 17.6
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 494,
+    "expected_frames": 494,
+    "fps": 50.0,
+    "duration_s": 9.88,
+    "sampling": {
+      "first_stop": [
+        386,
+        880
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/gestures-mid-crop.npz",
+    "sha256": "bc357d739351a8752d0358c9a4bc5ce83ad351c00ce35b3255ba5592b51f1227"
+  },
+  {
+    "source": "gestures",
+    "id": "suffix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 26.88,
+        "end_s": 27.5
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 31,
+    "expected_frames": 31,
+    "fps": 50.0,
+    "duration_s": 0.62,
+    "sampling": {
+      "first_stop": [
+        1344,
+        1375
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/gestures-suffix-crop.npz",
+    "sha256": "203f05a7e1848b67dfeeaa084111b7ca86a15a9817093340f5a7e7f36c1be47e"
+  },
+  {
+    "source": "gestures",
+    "id": "whole-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 27.5
+      },
+      "parameters": {
+        "speed_factor": 0.8
+      },
+      "preserve_outside": false
+    },
+    "frames": 1375,
+    "expected_frames": 1375,
+    "fps": 40.0,
+    "duration_s": 34.375,
+    "sampling": {
+      "global_clock_ratio": 0.8
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/gestures-whole-rate.npz",
+    "sha256": "b858f6dfbb1c178ae2ac0c1c9d63bbce23fd49b84259b8aee812076f23fec93b"
+  },
+  {
+    "source": "gestures",
+    "id": "mid-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 6.05,
+        "end_s": 15.400000000000002
+      },
+      "parameters": {
+        "speed_factor": 1.3
+      },
+      "preserve_outside": false
+    },
+    "frames": 1267,
+    "expected_frames": 1267,
+    "fps": 50.0,
+    "duration_s": 25.34,
+    "sampling": {
+      "source_anchors": [
+        303,
+        770
+      ],
+      "edited_anchors": [
+        303,
+        662
+      ],
+      "measured_local_ratio": 1.3008356545961002,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.0020693677778490624,
+          "external_step_rotation_rad": 0.003912276420531198,
+          "root_linear": {
+            "dv": 0.04257143995685491,
+            "accel_window_max": 2.9154705880868073,
+            "external_speed": 0.10346838889245312
+          },
+          "root_angular": {
+            "dv": 0.3443191273455066,
+            "accel_window_max": 18.756179263506173,
+            "external_speed": 0.1956138210265599
+          },
+          "joint": {
+            "dv": 1.4781466732609496,
+            "accel_window_max": 87.2387013989046,
+            "external_speed": 1.1792600104843658
+          }
+        },
+        {
+          "external_step_root_m": 0.006497767385802556,
+          "external_step_rotation_rad": 0.03190075937204035,
+          "root_linear": {
+            "dv": 0.03741877870802246,
+            "accel_window_max": 1.8709389354011232,
+            "external_speed": 0.3248883692901278
+          },
+          "root_angular": {
+            "dv": 0.25638336230613057,
+            "accel_window_max": 12.819168115306528,
+            "external_speed": 1.5950379686020175
+          },
+          "joint": {
+            "dv": 0.897296565552173,
+            "accel_window_max": 44.864828277608645,
+            "external_speed": 1.7165504959576383
+          }
+        }
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.0020693677778490624,
+          "external_step_rotation_rad": 0.003912276420531198,
+          "root_linear": {
+            "dv": 0.042809133037457925,
+            "accel_window_max": 2.9154705880868073,
+            "external_speed": 0.10346838889245312
+          },
+          "root_angular": {
+            "dv": 0.3452189418107746,
+            "accel_window_max": 18.756179263506173,
+            "external_speed": 0.1956138210265599
+          },
+          "joint": {
+            "dv": 1.4815149686337243,
+            "accel_window_max": 87.88323457599883,
+            "external_speed": 1.1792600104843658
+          }
+        },
+        {
+          "external_step_root_m": 0.006497767385802556,
+          "external_step_rotation_rad": 0.03190075937204035,
+          "root_linear": {
+            "dv": 0.037036611269004864,
+            "accel_window_max": 1.8518305634502432,
+            "external_speed": 0.3248883692901278
+          },
+          "root_angular": {
+            "dv": 0.255187071428138,
+            "accel_window_max": 12.759353571406901,
+            "external_speed": 1.5950379686020175
+          },
+          "joint": {
+            "dv": 0.8977264994760865,
+            "accel_window_max": 44.88632497380433,
+            "external_speed": 1.7165504959576383
+          }
+        }
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/gestures-mid-rate.npz",
+    "sha256": "53bff29b823e173055855e96d164cd637c5106dfb1dca69ca8b3858a48a9df62"
+  },
+  {
+    "source": "gestures",
+    "id": "boundary-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 26.96,
+        "end_s": 27.48
+      },
+      "parameters": {
+        "speed_factor": 0.8
+      },
+      "preserve_outside": false
+    },
+    "frames": 1382,
+    "expected_frames": 1382,
+    "fps": 50.0,
+    "duration_s": 27.64,
+    "sampling": {
+      "source_anchors": [
+        1348,
+        1374
+      ],
+      "edited_anchors": [
+        1348,
+        1381
+      ],
+      "measured_local_ratio": 0.7878787878787878,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.002223878818640994,
+          "external_step_rotation_rad": 0.026290890837112703,
+          "root_linear": {
+            "dv": 0.01430113631848931,
+            "accel_window_max": 1.5147008780613525,
+            "external_speed": 0.11119394093204969
+          },
+          "root_angular": {
+            "dv": 0.05823050857373042,
+            "accel_window_max": 4.196359136671427,
+            "external_speed": 1.3145445418556354
+          },
+          "joint": {
+            "dv": 0.0981636239600269,
+            "accel_window_max": 7.0039307159721265,
+            "external_speed": 0.39076548461387606
+          }
+        },
+        null
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.002223878818640994,
+          "external_step_rotation_rad": 0.026290890837112703,
+          "root_linear": {
+            "dv": 0.014371823405555663,
+            "accel_window_max": 1.320842100132289,
+            "external_speed": 0.11119394093204969
+          },
+          "root_angular": {
+            "dv": 0.05381633317276178,
+            "accel_window_max": 3.553390178153474,
+            "external_speed": 1.3145445418556354
+          },
+          "joint": {
+            "dv": 0.09653744422275878,
+            "accel_window_max": 7.0039307159721265,
+            "external_speed": 0.39076548461387606
+          }
+        },
+        null
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/gestures-boundary-rate.npz",
+    "sha256": "5f76447077a2cb2695d12e63de9ea87fcfc1fa48943bf9a39fa33eb3b8a282e7"
+  },
+  {
+    "source": "lunge",
+    "id": "prefix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 0.82
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 41,
+    "expected_frames": 41,
+    "fps": 50.0,
+    "duration_s": 0.82,
+    "sampling": {
+      "first_stop": [
+        0,
+        41
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/lunge-prefix-crop.npz",
+    "sha256": "a2cd92b495b64d8db286871dd8a988a6f9934b79a2162593c315eed2cfaf9ac6"
+  },
+  {
+    "source": "lunge",
+    "id": "mid-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 2.2344000000000004,
+        "end_s": 5.107200000000001
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 144,
+    "expected_frames": 144,
+    "fps": 50.0,
+    "duration_s": 2.88,
+    "sampling": {
+      "first_stop": [
+        112,
+        256
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/lunge-mid-crop.npz",
+    "sha256": "6cd94d20bcf034620baaeabf378239e950a4906456730f20c53b774c0978a56d"
+  },
+  {
+    "source": "lunge",
+    "id": "suffix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 7.36,
+        "end_s": 7.98
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 31,
+    "expected_frames": 31,
+    "fps": 50.0,
+    "duration_s": 0.62,
+    "sampling": {
+      "first_stop": [
+        368,
+        399
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/lunge-suffix-crop.npz",
+    "sha256": "80330e38cdfe85c73137cd8f7ef7239360204b97f4426683ea0732905cc69f8d"
+  },
+  {
+    "source": "lunge",
+    "id": "whole-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 7.98
+      },
+      "parameters": {
+        "speed_factor": 1.2
+      },
+      "preserve_outside": false
+    },
+    "frames": 399,
+    "expected_frames": 399,
+    "fps": 60.0,
+    "duration_s": 6.65,
+    "sampling": {
+      "global_clock_ratio": 1.2
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/lunge-whole-rate.npz",
+    "sha256": "a46570339b37a2fe4a0f58cbe607bd9d0d909c3a9dbc555521d5c997a6101d12"
+  },
+  {
+    "source": "lunge",
+    "id": "mid-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 1.7556,
+        "end_s": 4.468800000000001
+      },
+      "parameters": {
+        "speed_factor": 0.75
+      },
+      "preserve_outside": false
+    },
+    "frames": 444,
+    "expected_frames": 444,
+    "fps": 50.0,
+    "duration_s": 8.88,
+    "sampling": {
+      "source_anchors": [
+        88,
+        223
+      ],
+      "edited_anchors": [
+        88,
+        268
+      ],
+      "measured_local_ratio": 0.75,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.01401495679622311,
+          "external_step_rotation_rad": 0.007500449142686864,
+          "root_linear": {
+            "dv": 0.0702998044093995,
+            "accel_window_max": 3.514990220469975,
+            "external_speed": 0.7007478398111555
+          },
+          "root_angular": {
+            "dv": 0.13734168129375302,
+            "accel_window_max": 7.989660811024717,
+            "external_speed": 0.3750224571343432
+          },
+          "joint": {
+            "dv": 0.1808256228029333,
+            "accel_window_max": 22.705084256121616,
+            "external_speed": 1.3339665497861164
+          }
+        },
+        {
+          "external_step_root_m": 0.01817477895326372,
+          "external_step_rotation_rad": 0.014642587038132319,
+          "root_linear": {
+            "dv": 0.052028958282870866,
+            "accel_window_max": 9.477999854927166,
+            "external_speed": 0.9087389476631861
+          },
+          "root_angular": {
+            "dv": 0.36538776958443436,
+            "accel_window_max": 29.672064136067636,
+            "external_speed": 0.732129351906616
+          },
+          "joint": {
+            "dv": 0.7085254041146727,
+            "accel_window_max": 66.57637790408532,
+            "external_speed": 1.4348408821129817
+          }
+        }
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.01401495679622311,
+          "external_step_rotation_rad": 0.007500449142686864,
+          "root_linear": {
+            "dv": 0.06923737154587549,
+            "accel_window_max": 3.461868577293775,
+            "external_speed": 0.7007478398111555
+          },
+          "root_angular": {
+            "dv": 0.1374151443048712,
+            "accel_window_max": 7.773433878704441,
+            "external_speed": 0.3750224571343432
+          },
+          "joint": {
+            "dv": 0.18039466708914975,
+            "accel_window_max": 21.76117720137242,
+            "external_speed": 1.3339665497861164
+          }
+        },
+        {
+          "external_step_root_m": 0.01817477895326372,
+          "external_step_rotation_rad": 0.014642587038132319,
+          "root_linear": {
+            "dv": 0.050757868582539105,
+            "accel_window_max": 9.477999854927166,
+            "external_speed": 0.9087389476631861
+          },
+          "root_angular": {
+            "dv": 0.3658005646331624,
+            "accel_window_max": 29.672064136067636,
+            "external_speed": 0.732129351906616
+          },
+          "joint": {
+            "dv": 0.7071139504030692,
+            "accel_window_max": 66.57637790408532,
+            "external_speed": 1.4348408821129817
+          }
+        }
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/lunge-mid-rate.npz",
+    "sha256": "23ae0447316a0153e8fb242df584d5c3e92b7c0c3b895a02f99894a6436beedc"
+  },
+  {
+    "source": "lunge",
+    "id": "boundary-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 7.44,
+        "end_s": 7.960000000000001
+      },
+      "parameters": {
+        "speed_factor": 1.25
+      },
+      "preserve_outside": false
+    },
+    "frames": 394,
+    "expected_frames": 394,
+    "fps": 50.0,
+    "duration_s": 7.88,
+    "sampling": {
+      "source_anchors": [
+        372,
+        398
+      ],
+      "edited_anchors": [
+        372,
+        393
+      ],
+      "measured_local_ratio": 1.2380952380952381,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.004377809269486294,
+          "external_step_rotation_rad": 0.006313245836283225,
+          "root_linear": {
+            "dv": 0.02065066584883014,
+            "accel_window_max": 1.7920414336729173,
+            "external_speed": 0.21889046347431473
+          },
+          "root_angular": {
+            "dv": 0.08129273671555864,
+            "accel_window_max": 12.132509268738309,
+            "external_speed": 0.31566229181416133
+          },
+          "joint": {
+            "dv": 0.16059190515091304,
+            "accel_window_max": 17.473336867728005,
+            "external_speed": 0.9089918115408279
+          }
+        },
+        null
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.004377809269486294,
+          "external_step_rotation_rad": 0.006313245836283225,
+          "root_linear": {
+            "dv": 0.02024029334411002,
+            "accel_window_max": 1.7920414336729173,
+            "external_speed": 0.21889046347431473
+          },
+          "root_angular": {
+            "dv": 0.08358982604560064,
+            "accel_window_max": 12.132509268738309,
+            "external_speed": 0.31566229181416133
+          },
+          "joint": {
+            "dv": 0.15836284721469882,
+            "accel_window_max": 17.473336867728005,
+            "external_speed": 0.9089918115408279
+          }
+        },
+        null
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/lunge-boundary-rate.npz",
+    "sha256": "a94e503f6cb63a3856f65afbc00f87acde2545d1f459386a175e9fa546da8215"
+  },
+  {
+    "source": "kick",
+    "id": "prefix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 0.82
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 41,
+    "expected_frames": 41,
+    "fps": 50.0,
+    "duration_s": 0.82,
+    "sampling": {
+      "first_stop": [
+        0,
+        41
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/kick-prefix-crop.npz",
+    "sha256": "9a837f20b71b7b44b239ea362e7760adabd22156a24bfbd6127c6a56c2550d44"
+  },
+  {
+    "source": "kick",
+    "id": "mid-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.924,
+        "end_s": 2.112
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 59,
+    "expected_frames": 59,
+    "fps": 50.0,
+    "duration_s": 1.18,
+    "sampling": {
+      "first_stop": [
+        47,
+        106
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/kick-mid-crop.npz",
+    "sha256": "c40c687ff70d6dfe68ca431ecbb0be60f4379f3b526bb57190a909b8761e01ba"
+  },
+  {
+    "source": "kick",
+    "id": "suffix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 2.6799999999999997,
+        "end_s": 3.3
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 31,
+    "expected_frames": 31,
+    "fps": 50.0,
+    "duration_s": 0.62,
+    "sampling": {
+      "first_stop": [
+        134,
+        165
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/kick-suffix-crop.npz",
+    "sha256": "5611a4a0735a3f012058afef11010ef2113cc85710b2be477ca794e65cd85368"
+  },
+  {
+    "source": "kick",
+    "id": "whole-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 3.3
+      },
+      "parameters": {
+        "speed_factor": 0.8
+      },
+      "preserve_outside": false
+    },
+    "frames": 165,
+    "expected_frames": 165,
+    "fps": 40.0,
+    "duration_s": 4.125,
+    "sampling": {
+      "global_clock_ratio": 0.8
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/kick-whole-rate.npz",
+    "sha256": "fc37d43f746cf68bf3cfacc45e9496cb405ee1dec8d5fd91671d13fa41583948"
+  },
+  {
+    "source": "kick",
+    "id": "mid-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.726,
+        "end_s": 1.848
+      },
+      "parameters": {
+        "speed_factor": 1.3
+      },
+      "preserve_outside": false
+    },
+    "frames": 152,
+    "expected_frames": 152,
+    "fps": 50.0,
+    "duration_s": 3.04,
+    "sampling": {
+      "source_anchors": [
+        36,
+        92
+      ],
+      "edited_anchors": [
+        36,
+        79
+      ],
+      "measured_local_ratio": 1.302325581395349,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.0056449907883006694,
+          "external_step_rotation_rad": 0.04071507539587976,
+          "root_linear": {
+            "dv": 0.07568016582963137,
+            "accel_window_max": 15.028456757099205,
+            "external_speed": 0.28224953941503345
+          },
+          "root_angular": {
+            "dv": 0.4958346790560499,
+            "accel_window_max": 57.15111976979314,
+            "external_speed": 2.0357537697939883
+          },
+          "joint": {
+            "dv": 0.539284261217173,
+            "accel_window_max": 96.57222147359369,
+            "external_speed": 3.6826693261864403
+          }
+        },
+        {
+          "external_step_root_m": 0.004837760432266153,
+          "external_step_rotation_rad": 0.04119591654523434,
+          "root_linear": {
+            "dv": 0.040531376734574756,
+            "accel_window_max": 3.850307617580722,
+            "external_speed": 0.24188802161330766
+          },
+          "root_angular": {
+            "dv": 0.2899672586871022,
+            "accel_window_max": 18.10923179493208,
+            "external_speed": 2.059795827261717
+          },
+          "joint": {
+            "dv": 0.25823106533383633,
+            "accel_window_max": 26.32904746286357,
+            "external_speed": 0.8096987738105722
+          }
+        }
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.0056449907883006694,
+          "external_step_rotation_rad": 0.04071507539587976,
+          "root_linear": {
+            "dv": 0.0760622040094062,
+            "accel_window_max": 15.028456757099205,
+            "external_speed": 0.28224953941503345
+          },
+          "root_angular": {
+            "dv": 0.5057262852821549,
+            "accel_window_max": 57.15111976979314,
+            "external_speed": 2.0357537697939883
+          },
+          "joint": {
+            "dv": 0.5408746639426995,
+            "accel_window_max": 96.57222147359369,
+            "external_speed": 3.6826693261864403
+          }
+        },
+        {
+          "external_step_root_m": 0.004837760432266153,
+          "external_step_rotation_rad": 0.04119591654523434,
+          "root_linear": {
+            "dv": 0.04130255929470968,
+            "accel_window_max": 4.440456834562459,
+            "external_speed": 0.24188802161330766
+          },
+          "root_angular": {
+            "dv": 0.28555097526323775,
+            "accel_window_max": 16.374093208721458,
+            "external_speed": 2.059795827261717
+          },
+          "joint": {
+            "dv": 0.2584849469599208,
+            "accel_window_max": 27.056136233524732,
+            "external_speed": 0.8096987738105722
+          }
+        }
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/kick-mid-rate.npz",
+    "sha256": "3943ee8369a1cb6ff6927e20c9f56f0ccb11e6494f7435ba0b5f4451902ec60f"
+  },
+  {
+    "source": "kick",
+    "id": "boundary-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 2.76,
+        "end_s": 3.28
+      },
+      "parameters": {
+        "speed_factor": 0.8
+      },
+      "preserve_outside": false
+    },
+    "frames": 172,
+    "expected_frames": 172,
+    "fps": 50.0,
+    "duration_s": 3.44,
+    "sampling": {
+      "source_anchors": [
+        138,
+        164
+      ],
+      "edited_anchors": [
+        138,
+        171
+      ],
+      "measured_local_ratio": 0.7878787878787878,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.0019401002551414658,
+          "external_step_rotation_rad": 0.007647985535599851,
+          "root_linear": {
+            "dv": 0.007936781463536756,
+            "accel_window_max": 0.5575896788858212,
+            "external_speed": 0.0970050127570733
+          },
+          "root_angular": {
+            "dv": 0.09700972165488396,
+            "accel_window_max": 5.456926450942887,
+            "external_speed": 0.3823992767799926
+          },
+          "joint": {
+            "dv": 0.09766611534307486,
+            "accel_window_max": 5.006974381489948,
+            "external_speed": 0.30656779190659067
+          }
+        },
+        null
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.0019401002551414658,
+          "external_step_rotation_rad": 0.007647985535599851,
+          "root_linear": {
+            "dv": 0.0077221847591549,
+            "accel_window_max": 0.5575896788858212,
+            "external_speed": 0.0970050127570733
+          },
+          "root_angular": {
+            "dv": 0.09793907681130005,
+            "accel_window_max": 5.160228913385045,
+            "external_speed": 0.3823992767799926
+          },
+          "joint": {
+            "dv": 0.0982324491321621,
+            "accel_window_max": 4.959054219304316,
+            "external_speed": 0.30656779190659067
+          }
+        },
+        null
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/kick-boundary-rate.npz",
+    "sha256": "fe983ef20aeefb5d164e1b0496d4ec4274ae5c9b617e0f64259ec2bf7b5ed13b"
+  },
+  {
+    "source": "one-leg-jump",
+    "id": "prefix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 0.82
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 41,
+    "expected_frames": 41,
+    "fps": 50.0,
+    "duration_s": 0.82,
+    "sampling": {
+      "first_stop": [
+        0,
+        41
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/one-leg-jump-prefix-crop.npz",
+    "sha256": "e9723d65985d26c27d65426c80dfccdbf533ddd8ae2ba51052e225cbccf6bd9d"
+  },
+  {
+    "source": "one-leg-jump",
+    "id": "mid-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 2.8000000000000003,
+        "end_s": 6.4
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 179,
+    "expected_frames": 179,
+    "fps": 50.0,
+    "duration_s": 3.58,
+    "sampling": {
+      "first_stop": [
+        141,
+        320
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/one-leg-jump-mid-crop.npz",
+    "sha256": "4e102e677823c2195ed1bf70dfe8f3074ea8cda9c73afa88854c10385f45e22f"
+  },
+  {
+    "source": "one-leg-jump",
+    "id": "suffix-crop",
+    "plan": {
+      "operation": "crop",
+      "scope": {
+        "start_s": 9.38,
+        "end_s": 10.0
+      },
+      "parameters": {},
+      "preserve_outside": false
+    },
+    "frames": 31,
+    "expected_frames": 31,
+    "fps": 50.0,
+    "duration_s": 0.62,
+    "sampling": {
+      "first_stop": [
+        469,
+        500
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/one-leg-jump-suffix-crop.npz",
+    "sha256": "501d7543e426d0ea6043f87b0a987a84f7af1a167125c2c288cc9477710e112a"
+  },
+  {
+    "source": "one-leg-jump",
+    "id": "whole-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 0.0,
+        "end_s": 10.0
+      },
+      "parameters": {
+        "speed_factor": 1.2
+      },
+      "preserve_outside": false
+    },
+    "frames": 500,
+    "expected_frames": 500,
+    "fps": 60.0,
+    "duration_s": 8.333333333333334,
+    "sampling": {
+      "global_clock_ratio": 1.2
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/one-leg-jump-whole-rate.npz",
+    "sha256": "8ff3db8ca5803665d4d50a28892f348837d731f1d60f97c26c81122589fda5bb"
+  },
+  {
+    "source": "one-leg-jump",
+    "id": "mid-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 2.2,
+        "end_s": 5.6000000000000005
+      },
+      "parameters": {
+        "speed_factor": 0.75
+      },
+      "preserve_outside": false
+    },
+    "frames": 557,
+    "expected_frames": 557,
+    "fps": 50.0,
+    "duration_s": 11.14,
+    "sampling": {
+      "source_anchors": [
+        110,
+        280
+      ],
+      "edited_anchors": [
+        110,
+        337
+      ],
+      "measured_local_ratio": 0.748898678414097,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.005353424137876607,
+          "external_step_rotation_rad": 0.01260951577969365,
+          "root_linear": {
+            "dv": 0.07232551417031106,
+            "accel_window_max": 3.616275708515553,
+            "external_speed": 0.26767120689383034
+          },
+          "root_angular": {
+            "dv": 0.14780136699676064,
+            "accel_window_max": 10.566272028264654,
+            "external_speed": 0.6304757889846825
+          },
+          "joint": {
+            "dv": 0.7219972390457289,
+            "accel_window_max": 36.09986195228644,
+            "external_speed": 1.3194843265849914
+          }
+        },
+        {
+          "external_step_root_m": 0.028525840951670465,
+          "external_step_rotation_rad": 0.02115988293209024,
+          "root_linear": {
+            "dv": 0.21829508125470795,
+            "accel_window_max": 20.367510586716346,
+            "external_speed": 1.4262920475835232
+          },
+          "root_angular": {
+            "dv": 0.9312055333024255,
+            "accel_window_max": 46.56027666512127,
+            "external_speed": 1.057994146604512
+          },
+          "joint": {
+            "dv": 6.0217639849277065,
+            "accel_window_max": 301.08819924638533,
+            "external_speed": 2.7021474536388457
+          }
+        }
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.005353424137876607,
+          "external_step_rotation_rad": 0.01260951577969365,
+          "root_linear": {
+            "dv": 0.07252493977442773,
+            "accel_window_max": 3.626246988721386,
+            "external_speed": 0.26767120689383034
+          },
+          "root_angular": {
+            "dv": 0.14758951153471014,
+            "accel_window_max": 10.566272028264654,
+            "external_speed": 0.6304757889846825
+          },
+          "joint": {
+            "dv": 0.7210428358235871,
+            "accel_window_max": 36.05214179117935,
+            "external_speed": 1.3194843265849914
+          }
+        },
+        {
+          "external_step_root_m": 0.028525840951670465,
+          "external_step_rotation_rad": 0.02115988293209024,
+          "root_linear": {
+            "dv": 0.21972363271949347,
+            "accel_window_max": 20.367510586716346,
+            "external_speed": 1.4262920475835232
+          },
+          "root_angular": {
+            "dv": 0.9293741125640514,
+            "accel_window_max": 46.46870562820257,
+            "external_speed": 1.057994146604512
+          },
+          "joint": {
+            "dv": 6.0112925140839915,
+            "accel_window_max": 300.56462570419967,
+            "external_speed": 2.7021474536388457
+          }
+        }
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/one-leg-jump-mid-rate.npz",
+    "sha256": "19c7825d142620f90571de16a22e344addc2168b75a3b4b43baa2ed089c00216"
+  },
+  {
+    "source": "one-leg-jump",
+    "id": "boundary-rate",
+    "plan": {
+      "operation": "retime",
+      "scope": {
+        "start_s": 9.46,
+        "end_s": 9.98
+      },
+      "parameters": {
+        "speed_factor": 1.25
+      },
+      "preserve_outside": false
+    },
+    "frames": 495,
+    "expected_frames": 495,
+    "fps": 50.0,
+    "duration_s": 9.9,
+    "sampling": {
+      "source_anchors": [
+        473,
+        499
+      ],
+      "edited_anchors": [
+        473,
+        494
+      ],
+      "measured_local_ratio": 1.2380952380952381,
+      "source_seams": [
+        {
+          "external_step_root_m": 0.0006335810918895426,
+          "external_step_rotation_rad": 0.0023698613325270246,
+          "root_linear": {
+            "dv": 0.0025874698065861098,
+            "accel_window_max": 0.12937349032930548,
+            "external_speed": 0.031679054594477125
+          },
+          "root_angular": {
+            "dv": 0.014748060692218548,
+            "accel_window_max": 1.4488217670704102,
+            "external_speed": 0.11849306662635123
+          },
+          "joint": {
+            "dv": 0.03965978702535551,
+            "accel_window_max": 2.415680456717217,
+            "external_speed": 0.09310942811256168
+          }
+        },
+        null
+      ],
+      "edited_seams": [
+        {
+          "external_step_root_m": 0.0006335810918895426,
+          "external_step_rotation_rad": 0.0023698613325270246,
+          "root_linear": {
+            "dv": 0.002400759684162716,
+            "accel_window_max": 0.1200379842081358,
+            "external_speed": 0.031679054594477125
+          },
+          "root_angular": {
+            "dv": 0.014166361749180748,
+            "accel_window_max": 1.0951795372826862,
+            "external_speed": 0.11849306662635123
+          },
+          "joint": {
+            "dv": 0.039738273937250254,
+            "accel_window_max": 2.276023879109287,
+            "external_speed": 0.09310942811256168
+          }
+        },
+        null
+      ]
+    },
+    "preserved": {
+      "exact": true,
+      "qpos_allclose_atol_1e-9": true,
+      "root_translation_m": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "root_rotation_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "joints_abs_rad": {
+        "mean": 0.0,
+        "rms": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "file": "outputs/motion-quality/metrics/direct/one-leg-jump-boundary-rate.npz",
+    "sha256": "d014f094cb0d97ab00785d1a5ae39f1a6185012a12e113fc13e438f892e11731"
+  }
+]

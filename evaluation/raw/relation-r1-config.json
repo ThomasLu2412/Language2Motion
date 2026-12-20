@@ -1,0 +1,26 @@
+{
+  "selection_sha256": "1e39bc40ae5df305d76dab0033442be4db1c7fa232c8128fd191e9e84d55b5c8",
+  "development_t0": {
+    "total": 160,
+    "valid_gold": 125,
+    "reject_gold": 35,
+    "correct": 122,
+    "accepted": 99,
+    "correct_plan": 90,
+    "incorrect_plan": 9,
+    "missed_valid": 29,
+    "correct_reject": 32,
+    "rejected": 61,
+    "high_impact": 8,
+    "strict_only": 0,
+    "different_trajectory_operation": 5,
+    "different_prompt_physical_effect_unknown": 1,
+    "parsed": 119,
+    "validated": 99,
+    "direct_completed": 75,
+    "kimodo_dispatchable": 24,
+    "kimodo_dispatched": 0,
+    "kimodo_completed": 0
+  },
+  "auxiliary_weight": 0.2
+}

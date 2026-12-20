@@ -1,0 +1,4357 @@
+{
+ "rows": [
+  {
+   "instruction": "For the archive copy I want only the leading 3.2 seconds included.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want the leading 3.2 seconds omitted.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.2,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want only the trailing 3.2 seconds included.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.9,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.8999999999999995,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want the trailing 3.2 seconds omitted.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 5.9
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.8999999999999995,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want only the leading 4.15 seconds included.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want the leading 4.15 seconds omitted.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 4.15,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want only the trailing 4.15 seconds included.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 4.95,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 4.949999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want the trailing 4.15 seconds omitted.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.95
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 4.949999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want only the leading 3.4 seconds included.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.4
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.4
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want the leading 3.4 seconds omitted.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.4,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.4
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want only the trailing 3.4 seconds included.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.7,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.699999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the archive copy I want the trailing 3.4 seconds omitted.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 5.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 5.699999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The opening material preceding 1.95 seconds stays in the deliverable; lose the tail.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.95
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.95
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The opening material preceding 1.95 seconds goes in the bin; leave the tail.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.95,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The material following 1.95 seconds stays in the deliverable; lose the lead-in.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.95,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The material following 1.95 seconds goes in the bin; leave the lead-in.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.95
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The opening material preceding 3.85 seconds stays in the deliverable; lose the tail.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.85
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.85
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The opening material preceding 3.85 seconds goes in the bin; leave the tail.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.85,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The material following 3.85 seconds stays in the deliverable; lose the lead-in.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.85,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The material following 3.85 seconds goes in the bin; leave the lead-in.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.85
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The opening material preceding 3.65 seconds stays in the deliverable; lose the tail.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.65
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.65
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The opening material preceding 3.65 seconds goes in the bin; leave the tail.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.65,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The material following 3.65 seconds stays in the deliverable; lose the lead-in.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.65,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The material following 3.65 seconds goes in the bin; leave the lead-in.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.65
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Get rid of the introduction. What I want saved is what happens after 4.1 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 4.1,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Get rid of the conclusion. What I want saved is what happens before 4.1 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The introduction should stay. What I want gone is what happens after 4.1 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The conclusion should stay. What I want gone is what happens before 4.1 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 4.1,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Get rid of the introduction. What I want saved is what happens after 3.4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.4,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Get rid of the conclusion. What I want saved is what happens before 3.4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.4
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The introduction should stay. What I want gone is what happens after 3.4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.4
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The conclusion should stay. What I want gone is what happens before 3.4 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.4,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Get rid of the introduction. What I want saved is what happens after 3.7 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.7,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Get rid of the conclusion. What I want saved is what happens before 3.7 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The introduction should stay. What I want gone is what happens after 3.7 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The conclusion should stay. What I want gone is what happens before 3.7 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 3.7,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "crop_polarity",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "End the export at 2.2 seconds, including all the footage that leads up to it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Start the export at 2.2 seconds, including all the footage that comes next.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.2,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "I only need a self-contained cut of the beginning, 2.2 seconds of it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "I only need a self-contained cut of the ending, 2.2 seconds of it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 6.9,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "End the export at two and a half seconds, including all the footage that leads up to it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Start the export at two and a half seconds, including all the footage that comes next.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.5,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I only need a self-contained cut of the beginning, two and a half seconds of it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "I only need a self-contained cut of the ending, two and a half seconds of it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 6.6,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.5
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "End the export at 2.35 seconds, including all the footage that leads up to it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.35
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Start the export at 2.35 seconds, including all the footage that comes next.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "I only need a self-contained cut of the beginning, 2.35 seconds of it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.35
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.35
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "I only need a self-contained cut of the ending, 2.35 seconds of it.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 6.75,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.35
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The deliverable is the window bracketed by 1.85 seconds at its start and 5.1 at its end.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.85,
+     "end_s": 5.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Deliver up to 5.1 seconds with 1.85 seconds as the starting point for the excerpt.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.85,
+     "end_s": 5.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I'd like a separate file for a working inspection that contains just the picked passage.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.85,
+     "end_s": 5.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": [
+    1.85,
+    5.1
+   ],
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.85,
+     "end_s": 5.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "With the lead-in and tail both gone, leave the stretch from 1.85 through 5.1 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.85,
+     "end_s": 5.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The deliverable is the window bracketed by 1.1 seconds at its start and 3.55 at its end.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.55
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Deliver up to 3.55 seconds with 1.1 seconds as the starting point for the excerpt.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.55
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I'd like a separate file for a short review that contains just the picked passage.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.55
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": [
+    1.1,
+    3.55
+   ],
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.55
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "With the lead-in and tail both gone, leave the stretch from 1.1 through 3.55 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.55
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The deliverable is the window bracketed by 2.8 seconds at its start and 5.75 at its end.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.8,
+     "end_s": 5.75
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Deliver up to 5.75 seconds with 2.8 seconds as the starting point for the excerpt.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.8,
+     "end_s": 5.75
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I'd like a separate file for a rough preview that contains just the picked passage.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.8,
+     "end_s": 5.75
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": [
+    2.8,
+    5.75
+   ],
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.8,
+     "end_s": 5.75
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "With the lead-in and tail both gone, leave the stretch from 2.8 through 5.75 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.8,
+     "end_s": 5.75
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Play back at 40 per cent below the normal speed until the three and a half-second point.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.5
+    },
+    "parameters": {
+     "speed_factor": 0.6
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Play back at 40 per cent below the normal speed past the three and a half-second point.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.5,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.5,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allow 40 per cent more time for the material that precedes three and a half seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.5
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.5
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allow 40 per cent more time for the material that follows three and a half seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.5,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Play back at 25% below the normal speed until the 1.8-second point.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.8
+    },
+    "parameters": {
+     "speed_factor": 0.75
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Play back at 25% below the normal speed past the 1.8-second point.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.8,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.75
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.8,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.75
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allow 25% more time for the material that precedes 1.8 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.8
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.8
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allow 25% more time for the material that follows 1.8 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.8,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Play back at thirty-five percent below the normal speed until the 3.65-second point.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.65
+    },
+    "parameters": {
+     "speed_factor": 0.65
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Play back at thirty-five percent below the normal speed past the 3.65-second point.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.65,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.65
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.65,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.65
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allow thirty-five percent more time for the material that precedes 3.65 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.65
+    },
+    "parameters": {
+     "speed_factor": 0.7407407407407407
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.65
+    },
+    "parameters": {
+     "speed_factor": 0.7407407407407407
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allow thirty-five percent more time for the material that follows 3.65 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.65,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.7407407407407407
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "range",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "For 2–5.25 seconds, push the rate of playback 20 percent higher.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2–5.25 seconds, push the rate of playback 20 percent lower.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2–5.25 seconds, push the running time 20 percent higher.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 0.8333333333333334
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 0.8333333333333334
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2–5.25 seconds, push the running time 20 percent lower.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 5.25
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 3.25–5.95 seconds, push the rate of playback twenty-eight% higher.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 1.28
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 1.28
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 3.25–5.95 seconds, push the rate of playback twenty-eight% lower.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 0.72
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 0.72
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 3.25–5.95 seconds, push the running time twenty-eight% higher.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 0.78125
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 0.78125
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 3.25–5.95 seconds, push the running time twenty-eight% lower.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 1.3888888888888888
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 3.25,
+     "end_s": 5.95
+    },
+    "parameters": {
+     "speed_factor": 1.3888888888888888
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2.7–4.5 seconds, push the rate of playback 18 per cent higher.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 1.18
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 1.18
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2.7–4.5 seconds, push the rate of playback 18 per cent lower.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 0.82
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 0.8200000000000001
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2.7–4.5 seconds, push the running time 18 per cent higher.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 0.847457627118644
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 0.8474576271186441
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For 2.7–4.5 seconds, push the running time 18 per cent lower.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 1.2195121951219512
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.5
+    },
+    "parameters": {
+     "speed_factor": 1.2195121951219512
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Set the leading 3.35 seconds to a factor of 1.25x relative to the source.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.35
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.35
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Set the trailing 3.35 seconds to a factor of 1.25x relative to the source.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 5.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 5.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The initial 3.35 seconds ought to pass 12 per cent more quickly.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.35
+    },
+    "parameters": {
+     "speed_factor": 1.12
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.35
+    },
+    "parameters": {
+     "speed_factor": 1.12
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The closing 3.35 seconds ought to pass 12 per cent more slowly.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 5.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.88
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 5.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.88
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Set the leading 4.15 seconds to a factor of 1.45x relative to the source.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Set the trailing 4.15 seconds to a factor of 1.45x relative to the source.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 4.95,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 4.949999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The initial 4.15 seconds ought to pass 55 per cent more quickly.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {
+     "speed_factor": 1.55
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.15
+    },
+    "parameters": {
+     "speed_factor": 1.55
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The closing 4.15 seconds ought to pass 55 per cent more slowly.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 4.95,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.45
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 4.949999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.44999999999999996
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Set the leading 1.9 seconds to a factor of 0.52× relative to the source.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.9
+    },
+    "parameters": {
+     "speed_factor": 0.52
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.9
+    },
+    "parameters": {
+     "speed_factor": 0.52
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Set the trailing 1.9 seconds to a factor of 0.52× relative to the source.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 7.2,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.52
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 7.199999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.52
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The initial 1.9 seconds ought to pass 20 percent more quickly.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.9
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.9
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The closing 1.9 seconds ought to pass 20 percent more slowly.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 7.2,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 7.199999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allocate 55 per cent additional time to the portion that starts at 1.3 and ends at 4.6 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.3,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "speed_factor": 0.6451612903225806
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.3,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "speed_factor": 0.6451612903225806
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allocate 55 per cent less time to the portion that starts at 1.3 and ends at 4.6 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.3,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "speed_factor": 2.2222222222222223
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.3,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "speed_factor": 2.2222222222222223
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "I want the selected interval played with a speed multiplier of 1.45x.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.3,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   },
+   "selection_s": [
+    1.3,
+    4.6
+   ],
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.3,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Let the recording as a whole occupy 55 per cent more time.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6451612903225806
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.6451612903225806
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allocate 40% additional time to the portion that starts at 2.6 and ends at 4.45 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.6,
+     "end_s": 4.45
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.6,
+     "end_s": 4.45
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allocate 40% less time to the portion that starts at 2.6 and ends at 4.45 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.6,
+     "end_s": 4.45
+    },
+    "parameters": {
+     "speed_factor": 1.6666666666666667
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.6,
+     "end_s": 4.45
+    },
+    "parameters": {
+     "speed_factor": 1.6666666666666667
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "I want the selected interval played with a speed multiplier of 0.83×.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.6,
+     "end_s": 4.45
+    },
+    "parameters": {
+     "speed_factor": 0.83
+    },
+    "preserve_outside": false
+   },
+   "selection_s": [
+    2.6,
+    4.45
+   ],
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.6,
+     "end_s": 4.45
+    },
+    "parameters": {
+     "speed_factor": 0.83
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Let the recording as a whole occupy 40% more time.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.7142857142857143
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allocate 12 percent additional time to the portion that starts at 0.75 and ends at 2.1 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.75,
+     "end_s": 2.1
+    },
+    "parameters": {
+     "speed_factor": 0.8928571428571429
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.75,
+     "end_s": 2.1
+    },
+    "parameters": {
+     "speed_factor": 0.8928571428571428
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Allocate 12 percent less time to the portion that starts at 0.75 and ends at 2.1 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.75,
+     "end_s": 2.1
+    },
+    "parameters": {
+     "speed_factor": 1.1363636363636365
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.75,
+     "end_s": 2.1
+    },
+    "parameters": {
+     "speed_factor": 1.1363636363636365
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "I want the selected interval played with a speed multiplier of 1.45 times.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.75,
+     "end_s": 2.1
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   },
+   "selection_s": [
+    0.75,
+    2.1
+   ],
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.75,
+     "end_s": 2.1
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Let the recording as a whole occupy 12 percent more time.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8928571428571429
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "retime",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 0.8928571428571428
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The pace of the beginning should drop by 18 per cent for 2.55 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.55
+    },
+    "parameters": {
+     "speed_factor": 0.82
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.55
+    },
+    "parameters": {
+     "speed_factor": 0.8200000000000001
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The pace of the beginning should drop by 18 per cent for 2.55 seconds. Keep the rest of the motion as it was.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.55
+    },
+    "parameters": {
+     "speed_factor": 0.82
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.55
+    },
+    "parameters": {
+     "speed_factor": 0.8200000000000001
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Reduce the time needed for the ending 2.55 seconds by 18 per cent, without changing the rest of the motion.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.55,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.2195121951219512
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.55,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.2195121951219512
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Play back 18 per cent faster over the segment starting at 1.05 and ending at 3.7 seconds; leave the rest of the motion intact.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.05,
+     "end_s": 3.7
+    },
+    "parameters": {
+     "speed_factor": 1.18
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.05,
+     "end_s": 3.7
+    },
+    "parameters": {
+     "speed_factor": 1.18
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "The pace of the beginning should drop by forty-five percent for 3.15 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.15
+    },
+    "parameters": {
+     "speed_factor": 0.55
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.15
+    },
+    "parameters": {
+     "speed_factor": 0.55
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The pace of the beginning should drop by forty-five percent for 3.15 seconds. Keep all other footage as it was.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.15
+    },
+    "parameters": {
+     "speed_factor": 0.55
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.15
+    },
+    "parameters": {
+     "speed_factor": 0.55
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Reduce the time needed for the ending 3.15 seconds by forty-five percent, without changing all other footage.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 5.95,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.8181818181818181
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 5.949999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.8181818181818181
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Play back forty-five percent faster over the segment starting at 1.1 and ending at 3.95 seconds; leave all other footage intact.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.95
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 1.1,
+     "end_s": 3.95
+    },
+    "parameters": {
+     "speed_factor": 1.45
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "The pace of the beginning should drop by 20 percent for 2.65 seconds.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.65
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.65
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The pace of the beginning should drop by 20 percent for 2.65 seconds. Keep all other footage as it was.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.65
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.65
+    },
+    "parameters": {
+     "speed_factor": 0.8
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Reduce the time needed for the ending 2.65 seconds by 20 percent, without changing all other footage.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.45,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 6.449999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "speed_factor": 1.25
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Play back 20 percent faster over the segment starting at 2.85 and ending at 5.1 seconds; leave all other footage intact.",
+   "gold": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.85,
+     "end_s": 5.1
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "completed",
+   "actual": {
+    "operation": "retime",
+    "scope": {
+     "start_s": 2.85,
+     "end_s": 5.1
+    },
+    "parameters": {
+     "speed_factor": 1.2
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "What I'd rather see from 1.35 to 3.05 seconds is a shallow bow followed by looking leftward in place of this motion.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.35,
+     "end_s": 3.05
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.35,
+     "end_s": 3.05
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "What I'd rather see from 1.35 to 3.05 seconds is a shallow bow followed by looking leftward, with everything outside this slice preserved.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.35,
+     "end_s": 3.05
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.35,
+     "end_s": 3.05
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Up until 0.85 seconds the revised movement is a shallow bow followed by looking leftward. Keep everything outside this slice as before.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 0.85
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 0.85
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "After the 0.85-second mark, replace the movement with a shallow bow followed by looking leftward but leave everything outside this slice alone.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.85,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.85,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "What I'd rather see from 2.35 to 4.35 seconds is reaching forward with both hands before stepping back in place of this motion.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.35
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.35
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "What I'd rather see from 2.35 to 4.35 seconds is reaching forward with both hands before stepping back, with everything outside this slice preserved.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.35
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.35
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "Up until 1.75 seconds the revised movement is reaching forward with both hands before stepping back. Keep everything outside this slice as before.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.75
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.75
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "After the 1.75-second mark, replace the movement with reaching forward with both hands before stepping back but leave everything outside this slice alone.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "reaching forward with both hands before stepping back"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "What I'd rather see from 0.95 to 3.3 seconds is turning the torso right while moving sideways in place of this motion.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 3.3
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 3.3
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "What I'd rather see from 0.95 to 3.3 seconds is turning the torso right while moving sideways, with all other footage preserved.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 3.3
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Up until 1.6 seconds the revised movement is turning the torso right while moving sideways. Keep all other footage as before.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.6
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.6
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": true
+   }
+  },
+  {
+   "instruction": "After the 1.6-second mark, replace the movement with turning the torso right while moving sideways but leave all other footage alone.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.6,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": true
+   },
+   "selection_s": null,
+   "group": "preserve",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "The opening 3 seconds need a new movement, namely a slight lean backward with the left hand raised.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.0
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The ending 3 seconds need a new movement, namely a slight lean backward with the left hand raised.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.1,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the section extending from 0.95 to 4.1 seconds, the substitute action is a slight lean backward with the left hand raised.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 4.1
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 4.1
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Use a slight lean backward with the left hand raised in substitution for the original action within the selection.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 4.1
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": [
+    0.95,
+    4.1
+   ],
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.95,
+     "end_s": 4.1
+    },
+    "parameters": {
+     "prompt": "a slight lean backward with the left hand raised"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The opening 4.1 seconds need a new movement, namely two steps forward while opening the left hand.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.1
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 4.1
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The ending 4.1 seconds need a new movement, namely two steps forward while opening the left hand.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.0,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the section extending from 2.35 to 4.7 seconds, the substitute action is two steps forward while opening the left hand.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.7
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.7
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Use two steps forward while opening the left hand in substitution for the original action within the selection.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.7
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": [
+    2.35,
+    4.7
+   ],
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.35,
+     "end_s": 4.7
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The opening 3.8 seconds need a new movement, namely a gradual rise from kneeling with the right hand steady.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.8
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.8
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "The ending 3.8 seconds need a new movement, namely a gradual rise from kneeling with the right hand steady.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.3,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.3,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the section extending from 2.7 to 4.8 seconds, the substitute action is a gradual rise from kneeling with the right hand steady.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.8
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.8
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Use a gradual rise from kneeling with the right hand steady in substitution for the original action within the selection.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.8
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": [
+    2.7,
+    4.8
+   ],
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.7,
+     "end_s": 4.8
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "At 2 through 4.6 seconds swap the existing sequence for walking backward with the palms turned outward.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "prompt": "walking backward with the palms turned outward"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.0,
+     "end_s": 4.6
+    },
+    "parameters": {
+     "prompt": "walking backward with the palms turned outward"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "At 2 through 4.6 seconds swap the sequence for walking backward with the palms turned outward, and then retime the ending to 0.8x.",
+   "gold": null,
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the closing 3.2 seconds I'd prefer the movement to be walking backward with the palms turned outward.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.9,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "walking backward with the palms turned outward"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.8999999999999995,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "walking backward with the palms turned outward"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the closing 3.2 seconds swap in walking backward with the palms turned outward, then extract the initial section.",
+   "gold": null,
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "At 2.3 through 5.05 seconds swap the existing sequence for two steps forward while opening the left hand.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.3,
+     "end_s": 5.05
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.3,
+     "end_s": 5.05
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "At 2.3 through 5.05 seconds swap the sequence for two steps forward while opening the left hand, and then retime the ending to 0.8x.",
+   "gold": null,
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the closing 3.25 seconds I'd prefer the movement to be two steps forward while opening the left hand.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.85,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.85,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "two steps forward while opening the left hand"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the closing 3.25 seconds swap in two steps forward while opening the left hand, then extract the initial section.",
+   "gold": null,
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "At 3.2 through 6.45 seconds swap the existing sequence for turning the torso right while moving sideways.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 3.2,
+     "end_s": 6.45
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 3.2,
+     "end_s": 6.45
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "At 3.2 through 6.45 seconds swap the sequence for turning the torso right while moving sideways, and then retime the ending to 0.8x.",
+   "gold": null,
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the closing 2.45 seconds I'd prefer the movement to be turning the torso right while moving sideways.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.65,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.6499999999999995,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "turning the torso right while moving sideways"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the closing 2.45 seconds swap in turning the torso right while moving sideways, then extract the initial section.",
+   "gold": null,
+   "selection_s": null,
+   "group": "compound_target",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The leading 3.2 seconds should make up the entire exported excerpt.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 3.2
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Make the exported excerpt out of the leading 3.2 seconds plus the final 2.4 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Take out 0.85 to 2.4 seconds in the middle and connect the fragments.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Could you list the turns that occur in the leading 3.2 seconds?",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The leading 1.05 seconds should make up the entire exported excerpt.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.05
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.05
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Make the exported excerpt out of the leading 1.05 seconds plus the final 4.1 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Take out 1.3 to 4.1 seconds in the middle and connect the fragments.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Could you list the turns that occur in the leading 1.05 seconds?",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "The leading 2.7 seconds should make up the entire exported excerpt.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.7
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Make the exported excerpt out of the leading 2.7 seconds plus the final 4.65 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Take out 2.95 to 4.65 seconds in the middle and connect the fragments.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Could you list the turns that occur in the leading 2.7 seconds?",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Hold the left knee fixed and shift only the right shoulder between 2.85 and 4.65 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.85,
+     "end_s": 4.65
+    },
+    "parameters": {
+     "prompt": "only the right shoulder"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Rotate the scene to face a new direction after 3.25 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I only wanted to view motion after 3.25 seconds, without making an edit.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I haven't picked between trimming before 3.25 seconds and trimming after it.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Hold the left knee fixed and shift only the right shoulder between one and 3.1 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 1.0,
+     "end_s": 3.1
+    },
+    "parameters": {
+     "prompt": "only the right shoulder"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Rotate the scene to face a new direction after 2.4 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I only wanted to view motion after 2.4 seconds, without making an edit.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I haven't picked between trimming before 2.4 seconds and trimming after it.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Hold the left knee fixed and shift only the right shoulder between 2.95 and 6.05 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 2.95,
+     "end_s": 6.05
+    },
+    "parameters": {
+     "prompt": "only the right shoulder"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Rotate the scene to face a new direction after 2.05 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I only wanted to view motion after 2.05 seconds, without making an edit.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "I haven't picked between trimming before 2.05 seconds and trimming after it.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Show a gradual rise from kneeling with the right hand steady instead for the final 2.8 seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.3,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "missing",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.3,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a gradual rise from kneeling with the right hand steady"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Show a gradual rise from kneeling with the right hand steady instead at whichever instant will look good.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Can the ending 2.8 seconds go a little slower?",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Turn the rate down by 12% at a suitable time.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Show briskly marching forward then planting the right foot instead for the final 3.35 seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "briskly marching forward then planting the right foot"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "missing",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 5.75,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "marching forward then planting the right foot"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Show briskly marching forward then planting the right foot instead at whichever instant will look good.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Can the ending 3.35 seconds go a little slower?",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Turn the rate down by twenty-two% at a suitable time.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Show a shallow bow followed by looking leftward instead for the final 2.4 seconds.",
+   "gold": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.7,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "missing",
+   "status": "dispatchable",
+   "actual": {
+    "operation": "replace",
+    "scope": {
+     "start_s": 6.699999999999999,
+     "end_s": 9.1
+    },
+    "parameters": {
+     "prompt": "a shallow bow followed by looking leftward"
+    },
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "Show a shallow bow followed by looking leftward instead at whichever instant will look good.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Can the ending 2.4 seconds go a little slower?",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Turn the rate down by 18% at a suitable time.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "In the span from 1.5 to 4.85 seconds swap in a different action, which I'll decide later.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Can you give me an excerpt of the useful bit for an initial comparison?",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Give the leading 4.15 seconds a bit more time.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "What if the pace were changed by 22% during 1.5 to 4.85 seconds? Just tell me.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "In the span from 3.1 to 5.85 seconds swap in a different action, which I'll decide later.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Can you give me an excerpt of the useful bit for a technical preview?",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Give the leading 1.75 seconds a bit more time.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "What if the pace were changed by thirty-five percent during 3.1 to 5.85 seconds? Just tell me.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "In the span from 2.7 to 5.8 seconds swap in a different action, which I'll decide later.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "Can you give me an excerpt of the useful bit for a technical walkthrough?",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "needs_clarification",
+   "actual": null
+  },
+  {
+   "instruction": "Give the leading 2.7 seconds a bit more time.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "What if the pace were changed by fifty-five per cent during 2.7 to 5.8 seconds? Just tell me.",
+   "gold": null,
+   "selection_s": null,
+   "group": "missing",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, retain all material prior to 1.8 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.8
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 1.8
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the shorter copy, discard all material prior to 1.8 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 1.8,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, do not discard material prior to 1.8 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "How much material occurs prior to 1.8 seconds in this copy?",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, retain all material prior to 2.95 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.95
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.95
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the shorter copy, discard all material prior to 2.95 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.95,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, do not discard material prior to 2.95 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "How much material occurs prior to 2.95 seconds in this copy?",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, retain all material prior to 2.25 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.25
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "completed",
+   "actual": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 0.0,
+     "end_s": 2.25
+    },
+    "parameters": {},
+    "preserve_outside": false
+   }
+  },
+  {
+   "instruction": "For the shorter copy, discard all material prior to 2.25 seconds.",
+   "gold": {
+    "operation": "crop",
+    "scope": {
+     "start_s": 2.25,
+     "end_s": 9.1
+    },
+    "parameters": {},
+    "preserve_outside": false
+   },
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "For the shorter copy, do not discard material prior to 2.25 seconds.",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  },
+  {
+   "instruction": "How much material occurs prior to 2.25 seconds in this copy?",
+   "gold": null,
+   "selection_s": null,
+   "group": "unsupported",
+   "status": "unsupported",
+   "actual": null
+  }
+ ]
+}
