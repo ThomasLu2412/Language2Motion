@@ -1,3 +1,3 @@
 # Slides
 
-Reserved for the course defense presentation.
+Reserved for the Language2Motion presentation.

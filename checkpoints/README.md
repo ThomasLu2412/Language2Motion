@@ -1,15 +1,13 @@
 # T0 checkpoint
 
-The pinned artifact is `structured.pt` from the **v1.0.0** release. Download it in this checkout after signing into GitHub:
+Download [structured.pt (112.4 MiB)](https://github.com/ThomasLu2412/Language2Motion/releases/download/v1.0.0/structured.pt) into this directory. Alternatively, run the following from the repository root with the GitHub CLI.
 
 ```bash
 gh release download v1.0.0 --pattern structured.pt --dir checkpoints
 ```
 
-Size: 117,863,477 bytes (112.40 MiB).
+The launcher reads `checkpoints/structured.pt` by default. Set `L2M_T0_PATH` to use another location. Point `L2M_ENCODER_DIR` at a local [DistilBERT base](https://huggingface.co/distilbert/distilbert-base-uncased) with its tokenizer and configuration.
 
-SHA-256: `ca3e567a4f870c1e6ceef5ed80b4d650a35446494d80ec6e220c4ec700bc5119`.
+T0 contains seven prediction heads trained for Language2Motion and four encoder layers fine-tuned on synthetic edit instructions. The base model supplies the frozen embeddings and first two layers. See the [training record](../evaluation/raw/t0-finetuning.json) for the selected epoch and thresholds.
 
-The checkpoint contains the project-trained seven prediction heads and the selected fine-tuned tail of four DistilBERT layers. It does not contain the complete encoder or tokenizer. The frozen embeddings and first two layers are loaded from the separately installed [DistilBERT base](https://huggingface.co/distilbert/distilbert-base-uncased). The exact original state is retained, so loading the release uses the same T0 as the evaluated version. The selected epoch, thresholds and evidence are in [the T0 evaluation record](../evaluation/raw/t0-finetuning.json).
-
-The derived encoder tensors were modified by supervised training for Language2Motion. The upstream Apache 2.0 terms are retained in [licenses/DistilBERT-Apache-2.0.txt](../licenses/DistilBERT-Apache-2.0.txt). See [the component notices](../THIRD_PARTY.md).
+The modified encoder tensors retain the [upstream Apache 2.0 terms](../licenses/DistilBERT-Apache-2.0.txt). See also the [component notices](../THIRD_PARTY.md).

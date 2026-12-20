@@ -104,7 +104,7 @@ def main():
             "motion_id": motion_id, "name": "Walking turn" if key == WALK else display,
             "category": category(key), "frames": len(motion.qpos), "fps": motion.fps,
             "duration_s": motion.duration, "format": format_name, "file": filename,
-            "source": relative, "has_scene": has_scene, "robot_sha256": fingerprint,
+            "source": relative, "has_scene": has_scene,
             "scene": str(path.with_name("scene.json").relative_to(workspace)) if sidecar else None,
             "contacts": str(path.with_name("contacts.npz").relative_to(workspace))
             if sidecar and path.with_name("contacts.npz").exists() else None,

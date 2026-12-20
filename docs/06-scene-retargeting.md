@@ -20,8 +20,8 @@
 
 优化方案在 B 座面本身最大约 5.6 mm 重叠，连接接缝的根线速度跳变约 0.0469 m/s，仍有小幅几何重叠。网页测试核对两条实际轨迹在三维渲染中的初始根位置相同，坐下时根位置相距约 0.72 m，椅子位置不变。
 
-## 最终网页
+## 双椅交互页面
 
-`/chair-demo.html` 是三个既有试验结果的对照播放。最终 `/chair-edit.html` 以固定场景、单视口进行语言交互。`web/chair-edit.js` 从句式识别 A/B、teal/orange 和 source/target 方向，构造计划，选择已有轨迹 `original_A` 或 `connector_and_sit_B`；立即从头播放，保留 Original / Edited 对比。无法识别、目标不存在或含歧义时提示并保留当前视图。该页面的 Execution 会显示 Precomputed trajectory，运行期间不调用 Kimodo。
+`/chair-demo.html` 是三个既有试验结果的对照播放。`/chair-edit.html` 以固定场景、单视口进行语言交互。`web/chair-edit.js` 从句式识别 A/B、teal/orange 和 source/target 方向，构造计划，选择已有轨迹 `original_A` 或 `connector_and_sit_B`；立即从头播放，保留 Original / Edited 对比。无法识别、目标不存在或含歧义时提示并保留当前视图。该页面的 Execution 会显示 Precomputed trajectory，运行期间不调用 Kimodo。
 
-源码 `scripts/chair_prototype.py`、`scripts/render_chair.py`、`web/chair-edit.js`。证据 [几何报告](../evaluation/raw/chairs-geometry.json)、[真实浏览器验收](../evaluation/raw/chair-browser.json)、[两椅关键帧](../assets/figures/frames-chair-ab.png)。
+源码 `scripts/chair_prototype.py`、`scripts/render_chair.py`、`web/chair-edit.js`。证据 [几何报告](../evaluation/raw/chairs-geometry.json)、[浏览器测试](../evaluation/raw/chair-browser.json)、[两椅关键帧](../assets/figures/frames-chair-ab.png)。
